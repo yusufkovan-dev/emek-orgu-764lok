@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   gridTileHtml, categoriesHtml, gridHtml, renderGrid, renderCategories,
-  detailRowsHtml, galleryHtml, exportFileName,
+  detailRowsHtml, galleryHtml, exportFileName, renderModel,
 } from "../js/render.js";
 
 const NOW = Date.parse("2026-12-22T12:00:00Z");
@@ -16,14 +16,21 @@ const rec = (over = {}) => ({
   ...over,
 });
 
-test("gridTileHtml: link, cover, 1 şiş pill, escaped title, no heart", () => {
+test("gridTileHtml: link, cover, 1 şiş pill, no heart, no title text", () => {
   const html = gridTileHtml(rec({ tunisian: true, title: "<b>" }), { favourite: false, now: NOW });
   assert.match(html, /href="#model-ravelry%3A1"/);
   assert.ok(html.includes("https://p/1.jpg"));
   assert.ok(html.includes("1 şiş"));
   assert.ok(!html.includes('class="fav"'));
-  assert.ok(html.includes("&lt;b&gt;"));
+  assert.ok(!html.includes("&lt;b&gt;"));
   assert.ok(!html.includes("<b>"));
+});
+
+test("gridTileHtml: the record title never reaches the tile (no title/aria-label, alt stays empty)", () => {
+  const html = gridTileHtml(rec({ title: "Zz Designer Name" }), { now: NOW });
+  assert.ok(!html.includes("Zz Designer Name"));
+  assert.ok(!/\stitle=/.test(html));
+  assert.ok(html.includes('alt=""'));
 });
 
 test("gridTileHtml: favourite shows heart, no 1 şiş when not tunisian", () => {
@@ -249,4 +256,27 @@ test("categoriesHtml: some new -> Yeni gelenler with only the new ones, newest f
   assert.ok(!html.includes("Bugünün seçkisi"));
   assert.ok(!html.includes("o%3A1"));
   assert.ok(html.indexOf("b%3A1") < html.indexOf("a%3A1"));
+});
+
+test("renderModel: no source title, designer or model-title anywhere in the detail screen", async () => {
+  const root = {
+    innerHTML: "",
+    querySelector(sel) {
+      return sel === ".heart" ? { addEventListener() {}, getAttribute: () => "false" } : null;
+    },
+  };
+  const record = full({
+    title: "Zz Designer Name",
+    designer: "Zz Designer Name",
+    author: "Zz Designer Name",
+    pattern_author: "Zz Designer Name",
+    copyright_holder: "Zz Designer Name",
+    sourceUrl: "https://src.example/zz",
+  });
+  await renderModel(root, record, { favorites: null, heading: "Patik" });
+  assert.ok(root.innerHTML.includes("Patik"));
+  assert.ok(!root.innerHTML.includes("Zz Designer Name"));
+  assert.ok(!root.innerHTML.includes("src.example"));
+  assert.ok(!root.innerHTML.includes('class="model-title"'));
+  assert.ok(!detailRowsHtml(record).includes("Zz Designer Name"));
 });

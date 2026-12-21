@@ -30,7 +30,7 @@ export function gridTileHtml(record, { favourite = false, now = Date.now() } = {
     (isNew(record, now) ? '<span class="new">YENİ</span>' : "") +
     (record.tunisian ? '<span class="tun">1 şiş</span>' : "") +
     (favourite ? `<span class="fav">${HEART_FILLED}</span>` : "");
-  return `<a class="thumb" href="#model-${encodeURIComponent(record.id)}" title="${escapeHtml(record.title)}">${photo}${badges}</a>`;
+  return `<a class="thumb" href="#model-${encodeURIComponent(record.id)}">${photo}${badges}</a>`;
 }
 
 /** Categories screen: strip ("Yeni gelenler" when some item is new, else "Bugünün seçkisi") then 2-column tiles. */
@@ -280,8 +280,8 @@ function wireGallery(root) {
 }
 
 /**
- * Model screen: back arrow, gallery with the heart on it, detail block, then the source
- * title small. Nothing about the source is shown.
+ * Model screen: back arrow, gallery with the heart on it, detail block.
+ * Nothing about the source (title, designer, link) is shown.
  */
 export async function renderModel(root, record, { favorites, backHash = "#kategoriler", heading = "" } = {}) {
   let saved = false;
@@ -293,8 +293,7 @@ export async function renderModel(root, record, { favorites, backHash = "#katego
   root.innerHTML =
     titlebar(heading, backHash) +
     `<div class="gwrap">${galleryHtml(record.photos)}${heartHtml(saved)}</div>` +
-    detailRowsHtml(record) +
-    (record.title ? `<p class="model-title">${escapeHtml(record.title)}</p>` : "");
+    detailRowsHtml(record);
   wireGallery(root);
 
   const btn = root.querySelector(".heart");

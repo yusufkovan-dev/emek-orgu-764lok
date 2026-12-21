@@ -122,7 +122,6 @@ button:focus-visible,a:focus-visible{outline:4px solid #FFFFFF;outline-offset:2p
 .meter{display:inline-flex;align-items:center;gap:8px;margin-right:12px;vertical-align:middle}
 .meter i{display:block;width:16px;height:16px;border-radius:8px;border:3px solid #fff;background:transparent}
 .meter i.on{background:#fff}
-.model-title{font-size:16px;color:var(--text-2);padding:16px 20px 28px;line-height:1.35;overflow-wrap:anywhere}
 
 /* ---------- hidden export button (long-press on the Beğendiklerim title) ---------- */
 .backup{display:block;margin:0 16px 14px;min-height:56px;padding:0 24px;border:0;border-radius:16px;background:var(--surface-2);color:var(--text);font-size:20px;font-weight:700;cursor:pointer}
