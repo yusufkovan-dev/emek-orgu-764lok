@@ -96,6 +96,18 @@ body{overflow:hidden;overscroll-behavior:none}
 .gallery{position:relative;background:#000}
 .gtrack{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .gtrack::-webkit-scrollbar{display:none}
+.gtrack{overscroll-behavior-x:contain}
+/* previous / next model */
+.model{min-height:100%}
+.model.from-right{animation:model-in .18s ease-out}
+.model.from-left{animation:model-in .18s ease-out;--from:-28px}
+@keyframes model-in{from{transform:translateX(var(--from,28px));opacity:.4}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.model{animation:none!important}}
+.mnav{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:8px 12px 4px}
+.mstep{min-height:60px;border:0;border-radius:16px;background:var(--surface-2);color:#fff;font:inherit;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 6px;cursor:pointer;white-space:nowrap}
+.mstep svg{width:26px;height:26px;flex:none}
+.mstep:active{background:#3a3a3a}
+.mstep[disabled]{opacity:.35;cursor:default}
 .slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
 .slide img{display:block;width:100%;aspect-ratio:1/1;max-height:62vh;object-fit:contain;background:#000}
 .model-fail{aspect-ratio:4/3;max-height:60vh;display:flex;align-items:center;justify-content:center;background:#141414;font-size:24px;font-weight:700;text-align:center;padding:24px}
@@ -147,3 +159,6 @@ body.viewer-open,body.viewer-open .view{overflow:hidden}
 .viewer-close svg{width:36px;height:36px}
 .viewer-count{position:absolute;left:12px;top:12px;z-index:2;min-height:64px;display:flex;align-items:center;padding:0 20px;border-radius:32px;background:rgba(0,0,0,.72);font-size:20px;font-weight:700}
 .viewer-count:empty{display:none}
+
+/* already opened on this phone */
+.thumb.seen img{opacity:.6}

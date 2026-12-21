@@ -67,8 +67,12 @@ export async function stripRecords(loader, index, fresh, now = Date.now(), salt 
   return [];
 }
 
+/** The order a category is shown in during this visit: dealt by the visit's salt, never-opened first. */
+const categoryOrder = (list, key, salt, seenAtStart) =>
+  unseenFirst(dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: key + "|" + salt }), (id) => seenAtStart.has(id));
+
 const views = {
-  async kategoriler({ loader, view, favorites, salt }) {
+  async kategoriler({ loader, view, favorites, seen, nav, salt }) {
     const [index, fresh, ids] = await Promise.all([
       loader.loadIndex(),
       loader.loadNew().catch(() => []),
@@ -76,40 +80,54 @@ const views = {
     ]);
     if (!((index && index.categories) || []).length) return emptyHtml(COPY.loadFail);
     const strip = await stripRecords(loader, index, fresh, Date.now(), salt);
-    return () => renderCategories(view, index, strip, (r) => ids.has(r.id));
+    return () => {
+      nav.list = strip;
+      renderCategories(view, index, strip, (r) => ids.has(r.id), (r) => seen.has(r.id));
+    };
   },
-  async kat({ loader, view, favorites, seenAtStart, salt }, route) {
+  async kat({ loader, view, favorites, seen, seenAtStart, nav, salt }, route) {
     const [list, index, ids] = await Promise.all([
       loader.loadCategory(route.key),
       loader.loadIndex().catch(() => null),
       favIds(favorites),
     ]);
-    return () =>
-      renderGrid(view, unseenFirst(dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: route.key + "|" + salt }), (id) => seenAtStart.has(id)), {
+    return () => {
+      nav.list = categoryOrder(list, route.key, salt, seenAtStart);
+      return renderGrid(view, nav.list, {
         title: nameOf(index, route.key),
         backHash: "#kategoriler",
         emptyText: COPY.emptyCategory,
         isFavourite: (r) => ids.has(r.id),
+        isSeen: (r) => seen.has(r.id),
       });
+    };
   },
-  async yeni({ loader, view, favorites, seenAtStart, salt }) {
+  async yeni({ loader, view, favorites, seen, seenAtStart, nav, salt }) {
     const [list, ids] = await Promise.all([loader.loadNew(), favIds(favorites)]);
-    return () =>
-      renderGrid(view, unseenFirst(dailyInterleave(asList(list), { dayKey: dayKeyOf(), salt: "yeni|" + salt }), (id) => seenAtStart.has(id)), {
+    return () => {
+      nav.list = unseenFirst(dailyInterleave(asList(list), { dayKey: dayKeyOf(), salt: "yeni|" + salt }), (id) => seenAtStart.has(id));
+      return renderGrid(view, nav.list, {
         title: "Yeni",
         backHash: "#kategoriler",
         emptyText: COPY.noNew,
         isFavourite: (r) => ids.has(r.id),
+        isSeen: (r) => seen.has(r.id),
       });
+    };
   },
-  async begendiklerim({ view, favorites }) {
-    return () => renderFavorites(view, favorites);
+  async begendiklerim({ view, favorites, nav }) {
+    const saved = await favorites.list();
+    return () => {
+      nav.list = saved;
+      return renderFavorites(view, favorites, saved);
+    };
   },
-  async model({ loader, view, favorites, backHash, seen }, route) {
+  async model({ loader, view, favorites, backHash, seen, seenAtStart, nav, salt, step }, route) {
     seen.add(route.id); // opened once: it goes behind the never-opened ones in the grids
     const find = (list) => (Array.isArray(list) ? list.find((r) => r && r.id === route.id) : undefined);
-    // a saved model is found locally first, so it opens offline too
-    let hit = find(await favorites.list().catch(() => []));
+    // the list she came from has it; else a saved model is found locally, so it opens offline too
+    let hit = find(nav.list);
+    if (!hit) hit = find(await favorites.list().catch(() => []));
     if (!hit) hit = find(await loader.loadNew().catch(() => []));
     let index = null;
     if (!hit) {
@@ -127,7 +145,28 @@ const views = {
     }
     if (!index) index = await loader.loadIndex().catch(() => null);
     const heading = nameOf(index, (hit.categories || [])[0]);
-    return () => renderModel(view, hit, { favorites, backHash, heading: hit.categories && hit.categories[0] ? heading : "" });
+    const cat = (hit.categories || [])[0];
+    let list = nav.list;
+    if (!find(list)) {
+      // opened without a list (the app was reloaded on this screen): walk through its category from here on
+      const rest = cat ? categoryOrder(await loader.loadCategory(cat).catch(() => []), cat, salt, seenAtStart) : [];
+      list = [hit, ...rest.filter((r) => r && r.id !== hit.id)];
+    }
+    return () => {
+      nav.list = list;
+      const at = list.findIndex((r) => r && r.id === hit.id);
+      const enter = nav.dir;
+      nav.dir = 0;
+      return renderModel(view, hit, {
+        favorites,
+        backHash,
+        heading: cat ? heading : "",
+        prev: at > 0,
+        next: at >= 0 && at < list.length - 1,
+        enter,
+        onStep: (dir) => step(list[at + dir], dir),
+      });
+    };
   },
 };
 
@@ -170,6 +209,14 @@ function boot(doc = document, win = window) {
   // every opening of the app deals the grids and the strip anew; within one visit the order stays
   const visitSalt = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   let lastRoute = { name: "kategoriler" };
+  // the list the open model came from, in the order shown; dir: which way the last step went (for the slide-in)
+  const nav = { list: [], dir: 0 };
+  const step = (record, dir) => {
+    if (!record) return;
+    nav.dir = dir;
+    // replace, not push: the phone's back key returns to the list, not through every model passed
+    win.location.replace("#model-" + encodeURIComponent(record.id));
+  };
   const scrollMemo = new Map(); // hash of a grid -> scrollTop when a model was opened from it
 
   // a photo that fails to open becomes the dark card and stays in the grid
@@ -215,6 +262,20 @@ function boot(doc = document, win = window) {
     }
   }
 
+  /** After stepping through models the last one may sit far down the list: bring its tile into view. */
+  function showTile(id, grid) {
+    const at = nav.list.findIndex((r) => r && r.id === id);
+    if (at < 0 || !grid || typeof grid.more !== "function") return;
+    const tiles = view.querySelector(".thumbs");
+    if (!tiles) return;
+    while (tiles.children.length <= at && grid.more());
+    const tile = tiles.children[at];
+    if (!tile) return;
+    const t = tile.getBoundingClientRect();
+    const v = view.getBoundingClientRect();
+    if (t.top < v.top || t.bottom > v.bottom) view.scrollTop += t.top - v.top - (v.height - t.height) / 2;
+  }
+
   async function render() {
     const mine = ++token;
     stopCovers();
@@ -227,12 +288,15 @@ function boot(doc = document, win = window) {
     let html;
     try {
       const favorites = await favoritesReady;
-      html = await views[route.name]({ loader, view, favorites, backHash: lastHash, seen, seenAtStart, salt: visitSalt }, route);
+      html = await views[route.name]({ loader, view, favorites, backHash: lastHash, seen, seenAtStart, nav, step, salt: visitSalt }, route);
     } catch {
       html = emptyHtml(COPY.loadFail);
       usedCache = false;
     }
     if (mine !== token) return; // a newer route took over
+    // photos of the old screen still on their way are dropped: a removed <img> keeps downloading and
+    // would hold up the photos of the new screen (stepping quickly through models left a queue)
+    for (const img of view.querySelectorAll("img")) if (!img.complete) img.removeAttribute("src");
     let out = null;
     try {
       if (typeof html === "function") out = await html();
@@ -249,6 +313,7 @@ function boot(doc = document, win = window) {
       while (out && typeof out.more === "function" && view.scrollHeight < back + view.clientHeight && guard++ < 60 && out.more());
       view.scrollTop = back;
     } else view.scrollTop = 0;
+    if (route.name !== "model" && lastRoute.name === "model") showTile(lastRoute.id, out);
     lastRoute = route;
     if (route.name === "kategoriler") stopCovers = startCovers(view, { doc, win });
     notice.textContent = COPY.offline;

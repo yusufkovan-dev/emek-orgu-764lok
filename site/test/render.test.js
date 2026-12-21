@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   gridTileHtml, categoriesHtml, gridHtml, renderGrid, renderCategories,
-  detailRowsHtml, galleryHtml, exportFileName, renderModel, tileErrorStep, retryUrl } from "../js/render.js";
+  detailRowsHtml, galleryHtml, exportFileName, renderModel, tileErrorStep, retryUrl, modelNavHtml, modelSwipe, smallerPhoto } from "../js/render.js";
 
 const NOW = Date.parse("2026-12-22T12:00:00Z");
 const H = 3600 * 1000;
@@ -351,10 +351,41 @@ test("categoriesHtml: only http(s) covers count; a bad url is dropped", () => {
   assert.ok(!tile.includes("javascript"));
 });
 
-test("gridTileHtml: the tile shows the small size, data-src keeps the full one; covers use medium", () => {
+test("gridTileHtml: the tile shows and retries the small size; covers use medium", () => {
   const html = gridTileHtml(rec({ photos: [{ url: "https://img/x_medium2.jpg" }] }), { now: NOW });
   assert.match(html, /src="https:\/\/img\/x_small\.jpg"/);
-  assert.match(html, /data-src="https:\/\/img\/x_medium2\.jpg"/);
+  assert.match(html, /data-src="https:\/\/img\/x_small\.jpg"/);
   const cats = categoriesHtml({ categories: [{ key: "patik", name: "Patik", count: 1, cover: "https://img/c_medium2.jpg", covers: ["https://img/c_medium2.jpg"] }] }, [], NOW);
   assert.ok(cats.includes("https://img/c_medium.jpg"), cats.slice(0, 400));
+});
+
+// ---------- seen tiles, model steps ----------
+test("gridTileHtml: an opened model gets the seen class, others do not", () => {
+  assert.match(gridTileHtml(rec(), { now: NOW, seen: true }), /class="thumb seen"/);
+  assert.match(gridTileHtml(rec(), { now: NOW }), /class="thumb"/);
+});
+
+test("modelNavHtml: both ends disabled correctly; a list of one shows no buttons", () => {
+  assert.equal(modelNavHtml({ prev: false, next: false }), "");
+  const first = modelNavHtml({ prev: false, next: true });
+  assert.match(first, /data-step="-1" disabled/);
+  assert.ok(!/data-step="1" disabled/.test(first));
+  assert.ok(first.includes("Sonraki model") && first.includes("Önceki model"));
+  assert.match(modelNavHtml({ prev: true, next: false }), /data-step="1" disabled/);
+});
+
+test("modelSwipe: free outside the photos; on the photos only past the ends", () => {
+  assert.equal(modelSwipe(1, { onPhotos: false, atFirst: false, atLast: false }), 1);
+  assert.equal(modelSwipe(1, { onPhotos: true, atFirst: true, atLast: false }), 0);
+  assert.equal(modelSwipe(1, { onPhotos: true, atFirst: false, atLast: true }), 1);
+  assert.equal(modelSwipe(-1, { onPhotos: true, atFirst: true, atLast: false }), -1);
+  assert.equal(modelSwipe(-1, { onPhotos: true, atFirst: false, atLast: true }), 0);
+  assert.equal(modelSwipe(0, { onPhotos: true, atFirst: true, atLast: true }), 0);
+});
+
+test("smallerPhoto: medium2 -> medium -> small -> none", () => {
+  assert.equal(smallerPhoto("https://x/a_medium2.jpg"), "https://x/a_medium.jpg");
+  assert.equal(smallerPhoto("https://x/a_medium.JPG?r=1"), "https://x/a_small.JPG?r=1");
+  assert.equal(smallerPhoto("https://x/a_small.jpg"), "");
+  assert.equal(smallerPhoto(undefined), "");
 });

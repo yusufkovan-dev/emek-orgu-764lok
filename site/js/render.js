@@ -1,6 +1,6 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
 import { chunk, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText, photoVariant } from "./format.js";
-import { openViewer, isTap } from "./viewer.js";
+import { openViewer, isTap, swipeDir } from "./viewer.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
 const PAGE = 30;
@@ -35,16 +35,16 @@ const coverUrl = (r) => {
 };
 
 /** One square tile. Used by the grids and by the "Yeni gelenler" strip. */
-export function gridTileHtml(record, { favourite = false, now = Date.now() } = {}) {
+export function gridTileHtml(record, { favourite = false, seen = false, now = Date.now() } = {}) {
   const url = coverUrl(record);
   const photo = url
-    ? `<img loading="lazy" src="${escapeHtml(photoVariant(url, "small"))}" data-src="${escapeHtml(url)}" alt="">`
+    ? `<img loading="lazy" src="${escapeHtml(photoVariant(url, "small"))}" data-src="${escapeHtml(photoVariant(url, "small"))}" alt="">`
     : failCard;
   const badges =
     (isNew(record, now) ? '<span class="new">YENİ</span>' : "") +
     (record.tunisian ? '<span class="tun">1 şiş</span>' : "") +
     (favourite ? `<span class="fav">${HEART_FILLED}</span>` : "");
-  return `<a class="thumb" href="#model-${encodeURIComponent(record.id)}">${photo}${badges}</a>`;
+  return `<a class="thumb${seen ? " seen" : ""}" href="#model-${encodeURIComponent(record.id)}">${photo}${badges}</a>`;
 }
 
 // http(s) cover urls of a category: its covers list, else the plain cover
@@ -55,7 +55,7 @@ const coversOf = (c) => {
 };
 
 /** Categories screen: "Yeni gelenler" strip only when some item is new (no fallback), then 2-column tiles. */
-export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = () => false) {
+export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = () => false, isSeen = () => false) {
   const cats = (index && index.categories) || [];
   const items = Array.isArray(newItems) ? newItems : [];
   const news = items
@@ -65,7 +65,7 @@ export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = 
   const stripTitle = "Yeni gelenler";
   const strip = fresh.length
     ? `<h2 class="section-title">${stripTitle}</h2><div class="strip">${fresh
-        .map((r) => gridTileHtml(r, { now, favourite: isFavourite(r) }))
+        .map((r) => gridTileHtml(r, { now, favourite: isFavourite(r), seen: isSeen(r) }))
         .join("")}</div>`
     : "";
   const tiles = cats
@@ -88,8 +88,8 @@ export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = 
   return `${strip}<h2 class="section-title">Kategoriler</h2><div class="grid">${tiles}</div>`;
 }
 
-export function renderCategories(root, index, newItems, isFavourite = () => false) {
-  root.innerHTML = categoriesHtml(index, newItems, Date.now(), isFavourite);
+export function renderCategories(root, index, newItems, isFavourite = () => false, isSeen = () => false) {
+  root.innerHTML = categoriesHtml(index, newItems, Date.now(), isFavourite, isSeen);
 }
 
 const titlebar = (title, backHash) =>
@@ -111,7 +111,7 @@ let activeObserver = null;
  * true while there was something to add, false when the list is used up.
  */
 export function renderGrid(root, records, opts) {
-  const { isFavourite = () => false, now } = opts;
+  const { isFavourite = () => false, isSeen = () => false, now } = opts;
   if (activeObserver) {
     activeObserver.disconnect();
     activeObserver = null;
@@ -135,7 +135,7 @@ export function renderGrid(root, records, opts) {
     }
     grid.insertAdjacentHTML(
       "beforeend",
-      part.map((r) => gridTileHtml(r, { favourite: isFavourite(r), now })).join("")
+      part.map((r) => gridTileHtml(r, { favourite: isFavourite(r), seen: isSeen(r), now })).join("")
     );
     if (observer) {
       // re-arm: if the sentinel is still on screen the observer reports it again
@@ -225,6 +225,17 @@ export function exportFileName(now = new Date()) {
   return `emek-orgu-begendiklerim-${day}.json`;
 }
 
+/**
+ * The next smaller size of a Ravelry photo, "" when there is none. About 1 model in 40 answers 403
+ * for the _medium2 file while the smaller ones of the same photo still open (checked 2026-12-22).
+ */
+export function smallerPhoto(url) {
+  if (typeof url !== "string") return "";
+  if (/_medium2\.[A-Za-z0-9]+(\?|$)/.test(url)) return url.replace(/_medium2(\.[A-Za-z0-9]+)/, "_medium$1");
+  if (/_medium\.[A-Za-z0-9]+(\?|$)/.test(url)) return url.replace(/_medium(\.[A-Za-z0-9]+)/, "_small$1");
+  return "";
+}
+
 let keyCleanup = null;
 
 function wireGallery(root) {
@@ -269,16 +280,21 @@ function wireGallery(root) {
     update();
   }
 
-  // a photo that will not open is skipped: its slide and its dot go away
+  const photoFailed = (img) => {
+    const alt = smallerPhoto(img.getAttribute("src"));
+    if (alt) img.src = alt;
+    else dropSlide(img);
+  };
+  // a photo that will not open is tried in a smaller size, then skipped: its slide and its dot go away
   track.addEventListener(
     "error",
     (e) => {
-      if (e.target && e.target.tagName === "IMG") dropSlide(e.target);
+      if (e.target && e.target.tagName === "IMG") photoFailed(e.target);
     },
     true
   );
   track.querySelectorAll("img").forEach((img) => {
-    if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) dropSlide(img);
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) photoFailed(img);
   });
   gal.addEventListener("click", (e) => {
     const a = e.target.closest && e.target.closest(".arrow");
@@ -335,11 +351,79 @@ function wireGallery(root) {
   };
 }
 
+/** The two big buttons under the photos: previous / next model of the list she came from. */
+export function modelNavHtml({ prev = false, next = false } = {}) {
+  if (!prev && !next) return "";
+  return (
+    '<div class="mnav">' +
+    `<button class="mstep" type="button" data-step="-1"${prev ? "" : " disabled"}>${ARROW_L}<span>Önceki model</span></button>` +
+    `<button class="mstep" type="button" data-step="1"${next ? "" : " disabled"}><span>Sonraki model</span>${ARROW_R}</button>` +
+    "</div>"
+  );
+}
+
+/**
+ * What a horizontal swipe on the model screen does: dir (+1 next, -1 previous model) or 0.
+ * On the photos the swipe belongs to the photos; only past the last one (or before the first one,
+ * judged where the finger went down) it moves on to the neighbouring model.
+ */
+export function modelSwipe(dir, { onPhotos = false, atFirst = true, atLast = true } = {}) {
+  if (!dir || !onPhotos) return dir;
+  return (dir > 0 && atLast) || (dir < 0 && atFirst) ? dir : 0;
+}
+
+function wireModelSteps(root, { prev, next, onStep }) {
+  const box = root.querySelector(".model");
+  if (!box || !onStep) return;
+  const go = (dir) => {
+    if (dir > 0 ? next : dir < 0 && prev) onStep(dir);
+  };
+  box.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest(".mstep");
+    if (b && !b.disabled) go(Number(b.dataset.step));
+  });
+  let start = null;
+  box.addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 1) return void (start = null);
+    const t = e.touches[0];
+    // the arrows and the heart lie over the photos: a swipe that begins on them is a photo swipe too
+    const wrap = e.target.closest && e.target.closest(".gwrap");
+    const track = wrap && wrap.querySelector(".gtrack");
+    start = {
+      overlay: !!track && !track.contains(e.target),
+      x: t.clientX,
+      y: t.clientY,
+      onPhotos: !!track,
+      atFirst: !track || track.scrollLeft <= 2,
+      atLast: !track || track.scrollLeft + track.clientWidth >= track.scrollWidth - 2,
+    };
+  }, { passive: true });
+  box.addEventListener("touchend", (e) => {
+    const s = start;
+    start = null;
+    const t = e.changedTouches && e.changedTouches[0];
+    if (!s || !t) return;
+    const dir = swipeDir(t.clientX - s.x, t.clientY - s.y);
+    const move = modelSwipe(dir, s);
+    if (move) go(move);
+    else if (dir && s.overlay) {
+      // the browser scrolls the photos only when the finger starts on them; from an arrow we do it
+      const arrow = box.querySelector(`.arrow[data-dir="${dir}"]`);
+      if (arrow) arrow.click();
+    }
+  }, { passive: true });
+  box.addEventListener("touchcancel", () => (start = null), { passive: true });
+}
+
 /**
  * Model screen: back arrow, gallery with the heart on it, detail block.
  * Nothing about the source (title, designer, link) is shown.
  */
-export async function renderModel(root, record, { favorites, backHash = "#kategoriler", heading = "" } = {}) {
+export async function renderModel(
+  root,
+  record,
+  { favorites, backHash = "#kategoriler", heading = "", prev = false, next = false, onStep = null, enter = 0 } = {}
+) {
   let saved = false;
   try {
     saved = favorites ? await favorites.has(record.id) : false;
@@ -348,9 +432,12 @@ export async function renderModel(root, record, { favorites, backHash = "#katego
   }
   root.innerHTML =
     titlebar(heading, backHash) +
-    `<div class="gwrap">${galleryHtml(record.photos)}${heartHtml(saved)}</div>` +
-    detailRowsHtml(record);
+    `<div class="model${enter > 0 ? " from-right" : enter < 0 ? " from-left" : ""}"><div class="gwrap">${galleryHtml(record.photos)}${heartHtml(saved)}</div>` +
+    (onStep ? modelNavHtml({ prev, next }) : "") +
+    detailRowsHtml(record) +
+    "</div>";
   wireGallery(root);
+  wireModelSteps(root, { prev, next, onStep });
 
   const btn = root.querySelector(".heart");
   let busy = false;
@@ -375,8 +462,8 @@ export async function renderModel(root, record, { favorites, backHash = "#katego
 const LONG_PRESS_MS = 600;
 
 /** Beğendiklerim: the saved models as a grid; a long press on the title reveals "Yedek al". */
-export async function renderFavorites(root, favorites) {
-  const list = await favorites.list();
+export async function renderFavorites(root, favorites, saved) {
+  const list = saved || (await favorites.list());
   const grid = renderGrid(root, list, {
     title: "Beğendiklerim",
     backHash: "#kategoriler",
