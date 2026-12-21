@@ -41,3 +41,13 @@ test("openSeen: cap keeps the newest 4000; a re-added id counts as newest; junk 
   s.add(""); s.add(undefined); s.add(5);
   assert.equal(s.size(), 4000);
 });
+
+test("openSeen: snapshot is a copy that later adds do not change", () => {
+  const s = openSeen(fakeStorage());
+  s.add("a");
+  const snap = s.snapshot();
+  s.add("b");
+  assert.equal(snap.has("a"), true);
+  assert.equal(snap.has("b"), false);
+  assert.equal(s.has("b"), true);
+});

@@ -24,6 +24,7 @@ export function openSeen(storage) {
   return {
     has: (id) => set.has(id),
     size: () => set.size,
+    snapshot: () => new Set(set),
     add(id) {
       if (typeof id !== "string" || !id) return;
       set.delete(id); // re-adding moves it to the newest end

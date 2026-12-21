@@ -94,24 +94,24 @@ const views = {
     const strip = await stripRecords(loader, index, fresh, Date.now(), salt);
     return () => renderCategories(view, index, strip, (r) => ids.has(r.id));
   },
-  async kat({ loader, view, favorites, seen, salt }, route) {
+  async kat({ loader, view, favorites, seenAtStart, salt }, route) {
     const [list, index, ids] = await Promise.all([
       loader.loadCategory(route.key),
       loader.loadIndex().catch(() => null),
       favIds(favorites),
     ]);
     return () =>
-      renderGrid(view, unseenFirst(dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: route.key + "|" + salt }), (id) => seen.has(id)), {
+      renderGrid(view, unseenFirst(dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: route.key + "|" + salt }), (id) => seenAtStart.has(id)), {
         title: nameOf(index, route.key),
         backHash: "#kategoriler",
         emptyText: COPY.emptyCategory,
         isFavourite: (r) => ids.has(r.id),
       });
   },
-  async yeni({ loader, view, favorites, seen, salt }) {
+  async yeni({ loader, view, favorites, seenAtStart, salt }) {
     const [list, ids] = await Promise.all([loader.loadNew(), favIds(favorites)]);
     return () =>
-      renderGrid(view, unseenFirst(dailyInterleave(asList(list), { dayKey: dayKeyOf(), salt: "yeni|" + salt }), (id) => seen.has(id)), {
+      renderGrid(view, unseenFirst(dailyInterleave(asList(list), { dayKey: dayKeyOf(), salt: "yeni|" + salt }), (id) => seenAtStart.has(id)), {
         title: "Yeni",
         backHash: "#kategoriler",
         emptyText: COPY.noNew,
@@ -180,6 +180,9 @@ function boot(doc = document, win = window) {
   let storage = null;
   try { storage = win.localStorage; } catch { storage = null; }
   const seen = openSeen(storage);
+  // the grids judge "seen" by the state at the start of the visit: a model opened just now keeps its
+  // place when she comes back to the grid, and sinks only on the next opening of the app
+  const seenAtStart = seen.snapshot();
   // every opening of the app deals the grids and the strip anew; within one visit the order stays
   const visitSalt = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   let lastRoute = { name: "kategoriler" };
@@ -240,7 +243,7 @@ function boot(doc = document, win = window) {
     let html;
     try {
       const favorites = await favoritesReady;
-      html = await views[route.name]({ loader, view, favorites, backHash: lastHash, seen, salt: visitSalt }, route);
+      html = await views[route.name]({ loader, view, favorites, backHash: lastHash, seen, seenAtStart, salt: visitSalt }, route);
     } catch {
       html = emptyHtml(COPY.loadFail);
       usedCache = false;
