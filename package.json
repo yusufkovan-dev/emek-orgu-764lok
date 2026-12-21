@@ -1,0 +1,13 @@
+{
+  "name": "emek-orgu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"collector/test/*.test.js\" \"site/test/*.test.js\"",
+    "collect": "node collector/run.js",
+    "seed": "node collector/run.js --seed 3",
+    "serve": "node collector/serve.js"
+  }
+}
