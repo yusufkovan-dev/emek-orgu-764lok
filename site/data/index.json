@@ -1,65 +1,138 @@
 {
- "updatedAt": "2026-12-21T21:38:35.462Z",
+ "updatedAt": "2026-12-21T22:18:33.887Z",
  "categories": [
   {
    "key": "patik",
    "name": "Patik",
    "count": 335,
-   "cover": "https://images4-a.ravelrycache.com/uploads/Pirvonen/194085530/tmp_IMG_0217-630559350_medium2.JPG"
+   "cover": "https://images4-a.ravelrycache.com/uploads/HattyNady/853142367/50CA8D20-AE4C-4E45-AEC8-77EE4F72F523_1_201_a_medium2.jpeg",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/HattyNady/853142367/50CA8D20-AE4C-4E45-AEC8-77EE4F72F523_1_201_a_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/basilhiyoko/280109489/1_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/IsabelStitchWitch/1108711580/1W3A5034_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/IraRott/773586578/Screenshot_2021-03-17_14.40.27_medium2.png",
+    "https://images4-a.ravelrycache.com/uploads/alysha80brown/726696381/AirBrush_20200827135714_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/BEEBAGSPL/1186135339/793c7c6c907bad8ae00723f330c8a7a9_medium2.jpeg"
+   ]
   },
   {
    "key": "dantel",
    "name": "Dantel",
    "count": 274,
-   "cover": "https://images4-a.ravelrycache.com/uploads/TheHappilyHooked/877852269/Cactus_Flower_pic_medium2.jpg"
+   "cover": "https://images4-a.ravelrycache.com/uploads/VerveCrochetArt/622487757/7BCBEFB9-DECF-445C-AF5D-4D5416E2EE9F_medium2.jpeg",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/VerveCrochetArt/622487757/7BCBEFB9-DECF-445C-AF5D-4D5416E2EE9F_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/purpleneedle/447217446/IMG_8344_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/allisusiluoto/457114663/3_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/LoopsBlooms/1124645734/listing_Etsy_-_4_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/Vortexa/438772403/img_6954_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/LKCreativeness/937434116/IMG_0584_medium2.jpeg"
+   ]
   },
   {
    "key": "paspas",
    "name": "Paspas",
    "count": 289,
-   "cover": "https://images4-a.ravelrycache.com/uploads/skacelknitting/802845562/DSC05228_medium2.jpg"
+   "cover": "https://images4-a.ravelrycache.com/uploads/mintyrae/681897531/upload_medium2",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/mintyrae/681897531/upload_medium2",
+    "https://images4-a.ravelrycache.com/uploads/PamelaLynne/100696629/IMG_3797_medium2.JPG",
+    "https://images4-g.ravelrycache.com/flickr/2/9/1/2911703921/2911703921.jpg",
+    "https://images4-a.ravelrycache.com/uploads/susiejohns/14059191/crochet_rag_rug_0002_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/RaggedyRenee43/330490355/Oval_Rag_Rug_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/yogatiff/789786180/IMG_0556_medium2.JPG"
+   ]
   },
   {
    "key": "lif",
    "name": "Lif",
    "count": 309,
-   "cover": "https://images4-a.ravelrycache.com/uploads/jewelsandjones/901440843/Untitled_design_medium2.jpg"
+   "cover": "https://images4-g.ravelrycache.com/flickr/4/2/3/4237434166/4237434166.jpg",
+   "covers": [
+    "https://images4-g.ravelrycache.com/flickr/4/2/3/4237434166/4237434166.jpg",
+    "https://images4-a.ravelrycache.com/uploads/emma-knitty/1189095696/washcloth_free_knitting_pattern_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/LullabyMelodia/1002127091/Wattle_Stitch__3__medium2.png",
+    "https://images4-a.ravelrycache.com/uploads/2015okiegirl/1160434839/close_up_of_a_blue_crochet_waffle_stitch_washcloth_medium2.png",
+    "https://images4-a.ravelrycache.com/uploads/Gootie/699198872/c2c_moss_stitch_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/verypink/349929963/Tunisian_Shaker_vp_patt_medium2.JPG"
+   ]
   },
   {
    "key": "yelek",
    "name": "Yelek",
    "count": 309,
-   "cover": "https://images4-a.ravelrycache.com/uploads/MandaCrafts/5485963/Waistcoat_Front_medium2.JPG"
+   "cover": "https://images4-a.ravelrycache.com/uploads/WOODandYARN/938220754/20230625_202231_medium2.jpg",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/WOODandYARN/938220754/20230625_202231_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/Knottenwol/1075861896/1_c861f4b6-3c5c-44b1-b6ac-ed51e123fdb8_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/NomadStitches/914035786/20230308_101849_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/AletheaHandmade/1064158356/IMG_8839_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/NadiaFuad/447100608/SpringSunMandalaVest3_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/Zeens/1075451362/striped-ducky-fuzz_medium2.jpg"
+   ]
   },
   {
    "key": "sapka",
    "name": "Şapka",
    "count": 302,
-   "cover": "https://images4-a.ravelrycache.com/uploads/AndreaCretu/1034459392/Tunisian_crochet_hat_with_ribbing_medium2.jpg"
+   "cover": "https://images4-a.ravelrycache.com/uploads/ALilLoopy/1101301868/WS_FC_E_medium2.jpg",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/ALilLoopy/1101301868/WS_FC_E_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/merripurdy/1187060687/RSB5_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/LePull/1058010767/MH5_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/HannahCross/1094578796/overlay-mosaic-crochet-hat-pattern_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/green4katydid/1164742130/IMG_3059_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/theturtletrunk/1146695137/CountryCottageSunHat-3wm_medium2.jpg"
+   ]
   },
   {
    "key": "cetik",
    "name": "Çetik",
    "count": 0,
-   "cover": null
+   "cover": null,
+   "covers": []
   },
   {
    "key": "atki",
    "name": "Atkı",
    "count": 299,
-   "cover": "https://images4-a.ravelrycache.com/uploads/SerenaCrochetier/1156693766/13B942F8-3196-4857-B1D3-CCEF3C3F1D7F_medium2.JPG"
+   "cover": "https://images4-a.ravelrycache.com/uploads/easycrochetcom/951230349/1000016635-03_medium2.jpeg",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/easycrochetcom/951230349/1000016635-03_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1020281464/4_medium2.png",
+    "https://images4-a.ravelrycache.com/uploads/MadeByCana/1179088468/Saggy_Boob_Scarf_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/CourtneyJ1214/1168235900/Wheat_stitch_crochet_sweater_scarf-172_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/MeluCrochet/1086611473/Autumn_dreaming_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/SimpleKnits/908401400/cold_flat_medium2.jpg"
+   ]
   },
   {
    "key": "sal",
    "name": "Şal",
    "count": 299,
-   "cover": "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/988506886/3_medium2.png"
+   "cover": "https://images4-a.ravelrycache.com/uploads/haekleri/1159343993/IMG_1126_medium2.jpeg",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/haekleri/1159343993/IMG_1126_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/InsideCrochet/637351744/MAVRIC_PHOTOGRAPHY_JAN_2019_285_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/798552800/4_medium2.png",
+    "https://images4-a.ravelrycache.com/uploads/SerenaCrochetier/1121862589/IMG_4305_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/ravliki/1183920253/Snow-shawl-003_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1062596802/2_medium2.png"
+   ]
   },
   {
    "key": "cocuk",
    "name": "Çocuk",
    "count": 198,
-   "cover": "https://images4-a.ravelrycache.com/uploads/ScarFanaticllc/309127894/IMG_20150619_112722497_HDR_medium2.jpg"
+   "cover": "https://images4-a.ravelrycache.com/uploads/xinecrochetss/986761715/IMG_9582_medium2.jpeg",
+   "covers": [
+    "https://images4-a.ravelrycache.com/uploads/xinecrochetss/986761715/IMG_9582_medium2.jpeg",
+    "https://images4-a.ravelrycache.com/uploads/lizzi1754/523506637/2228449217_e5d6866e82_b_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/5littlemonsters/1164007997/Criss_Cross_Hat_in_5_sizes_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/SweetSofties/1088506918/1a_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/TheCrochetFix/1181515314/IMG_0486_-_Sweet_Sojourn_Scarf_medium2.jpg",
+    "https://images4-a.ravelrycache.com/uploads/JenniBug926/1137469949/Striped_Slippers_Listing_Photos__4__medium2.png"
+   ]
   }
  ],
  "newCount": 60
