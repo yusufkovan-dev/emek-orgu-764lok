@@ -127,3 +127,16 @@ button:focus-visible,a:focus-visible{outline:4px solid #FFFFFF;outline-offset:2p
 
 /* ---------- hidden export button (long-press on the Beğendiklerim title) ---------- */
 .backup{display:block;margin:0 16px 14px;min-height:56px;padding:0 24px;border:0;border-radius:16px;background:var(--surface-2);color:var(--text);font-size:20px;font-weight:700;cursor:pointer}
+
+/* ---------- fullscreen photo viewer ---------- */
+.slide img{cursor:zoom-in}
+body.viewer-open,body.viewer-open .view{overflow:hidden}
+.viewer{position:fixed;top:0;left:0;right:0;bottom:0;z-index:1000;background:#000;touch-action:none;overflow:hidden;-webkit-user-select:none;user-select:none}
+.viewer-stage{position:absolute;top:0;left:0;right:0;bottom:0;touch-action:none;display:flex;align-items:center;justify-content:center}
+.viewer-img{width:100%;height:100%;object-fit:contain;transform-origin:50% 50%;will-change:transform;touch-action:none;-webkit-user-drag:none;pointer-events:none}
+.viewer-img[hidden],.viewer-fail[hidden]{display:none}
+.viewer-fail{background:#141414;color:var(--text);font-size:24px;font-weight:700;text-align:center;padding:24px;line-height:1.25;border-radius:16px;margin:0 20px}
+.viewer-close{position:absolute;top:12px;right:12px;z-index:2;width:64px;height:64px;border-radius:32px;border:0;background:rgba(0,0,0,.72);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.viewer-close svg{width:36px;height:36px}
+.viewer-count{position:absolute;left:12px;top:12px;z-index:2;min-height:64px;display:flex;align-items:center;padding:0 20px;border-radius:32px;background:rgba(0,0,0,.72);font-size:20px;font-weight:700}
+.viewer-count:empty{display:none}

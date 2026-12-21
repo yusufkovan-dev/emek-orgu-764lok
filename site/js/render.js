@@ -1,5 +1,6 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
 import { chunk, difficultyWord, escapeHtml, isNew, isSizeText } from "./format.js";
+import { openViewer, isTap } from "./viewer.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
 const PAGE = 30;
@@ -257,6 +258,22 @@ function wireGallery(root) {
     const a = e.target.closest && e.target.closest(".arrow");
     if (a && !a.disabled) step(Number(a.dataset.dir));
   });
+
+  // a tap (not a swipe) on a photo opens it fullscreen; the track's own swipe is left alone
+  let down = null;
+  track.addEventListener("pointerdown", (e) => {
+    const img = e.target.closest && e.target.closest("img");
+    down = img && e.isPrimary ? { x: e.clientX, y: e.clientY, t: Date.now(), img } : null;
+  });
+  track.addEventListener("pointerup", (e) => {
+    const d = down;
+    down = null;
+    if (!d || !e.isPrimary || !isTap(e.clientX - d.x, e.clientY - d.y, Date.now() - d.t)) return;
+    const urls = [...track.querySelectorAll("img")].map((im) => im.getAttribute("src"));
+    const at = urls.indexOf(d.img.getAttribute("src"));
+    if (urls.length && at >= 0) openViewer(urls, at, { failText: PHOTO_FAIL });
+  });
+  track.addEventListener("pointercancel", () => (down = null));
   track.addEventListener("scroll", update, { passive: true });
   update();
 
