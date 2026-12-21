@@ -52,3 +52,17 @@ export function isNew(record, now = Date.now()) {
   if (Number.isNaN(t)) return false;
   return now - t < DAY_MS;
 }
+
+const SIZE_WORDS = new Set(["EU", "US", "UK", "CM", "MM", "XS", "S", "M", "L", "XL", "XXL", "XXXL"]);
+const SIZE_LETTERS = new Set(["XS", "S", "M", "L", "XL", "XXL", "XXXL"]);
+
+/**
+ * True when the text reads as size codes (EU 36, S, M, L, 2XL, 36-46) and holds no free words.
+ * Every letter-word must be a known code; at least one digit or size letter must be present.
+ */
+export function isSizeText(s) {
+  if (typeof s !== "string") return false;
+  const words = (s.match(/\p{L}+/gu) || []).map((w) => w.toUpperCase());
+  if (!words.every((w) => SIZE_WORDS.has(w))) return false;
+  return /\d/.test(s) || words.some((w) => SIZE_LETTERS.has(w));
+}

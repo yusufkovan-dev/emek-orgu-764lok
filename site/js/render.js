@@ -1,5 +1,5 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
-import { chunk, difficultyWord, escapeHtml, isNew } from "./format.js";
+import { chunk, difficultyWord, escapeHtml, isNew, isSizeText } from "./format.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
 const PAGE = 30;
@@ -177,7 +177,7 @@ export function detailRowsHtml(record) {
     h += `<div class="drow stack"><span class="dlabel">Özellikler</span><div class="dchips">${feats
       .map((f) => `<span class="chip">${escapeHtml(f)}</span>`)
       .join("")}</div></div>`;
-  if (l.beden) h += row("Beden", escapeHtml(l.beden));
+  if (isSizeText(l.beden)) h += row("Beden", escapeHtml(l.beden));
   if (z >= 1 && z <= 5) h += row("Zorluk", meter(z) + escapeHtml(difficultyWord(z)));
   return h ? `<div class="details">${h}</div>` : "";
 }

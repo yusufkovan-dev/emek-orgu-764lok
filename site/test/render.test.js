@@ -144,7 +144,7 @@ test("renderCategories writes into root", () => {
 const full = (over = {}) =>
   rec({
     tunisian: false,
-    labels: { teknik: "Dantel", ipKalinligi: "Çok kalın", tigSis: "4 mm tığ", ipAdi: "Pamuk", iplik: "Pamuk ip", beden: "Yetişkin", zorluk: 1, ozellikler: ["Bebek", "Kolay"] },
+    labels: { teknik: "Dantel", ipKalinligi: "Çok kalın", tigSis: "4 mm tığ", ipAdi: "Pamuk", iplik: "Pamuk ip", beden: "S, M, L, XL", zorluk: 1, ozellikler: ["Bebek", "Kolay"] },
     colors: ["Beyaz", "Pembe"],
     ...over,
   });
@@ -164,6 +164,16 @@ test("detailRowsHtml: Zorluk word, İp kalınlığı label, all rows in order", 
   assert.ok(order.every((n) => n >= 0), String(order));
   assert.deepEqual(order, [...order].sort((a, b) => a - b));
   assert.ok(html.includes(">Bebek<") && html.includes(">Kolay<"));
+});
+
+test("detailRowsHtml: Beden shown only when the text reads as size codes", () => {
+  const withBeden = (beden) => detailRowsHtml(full({ labels: { beden, ozellikler: [] } }));
+  assert.ok(withBeden("S, M, L, XL").includes("Beden"));
+  assert.ok(withBeden("36-46").includes("Beden"));
+  const hidden = withBeden("5 adult sizes between EU 34-46 or US 4-12");
+  assert.ok(!hidden.includes("Beden"));
+  assert.ok(!hidden.includes("adult"));
+  assert.ok(!withBeden("Sm, med, lg").includes("Beden"));
 });
 
 test("detailRowsHtml: five zorluk dots filled to the level", () => {
