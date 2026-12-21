@@ -105,6 +105,77 @@ function pickFresh(recent, max) {
   return newestFirst([...taken]);
 }
 
+// ---------- daily rotating covers ----------
+// Copies of site/js/format.js hashString + mulberry32 (the site cannot be imported from here).
+
+const COVER_DAYS = 7;
+
+/** Istanbul calendar day "YYYY-MM-DD" of an ISO date-time. */
+const istanbulDayKey = (ms) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Istanbul" }).format(new Date(ms));
+
+/** FNV-1a, 32 bit. */
+function hashString(s) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;
+}
+
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffled(list, rand) {
+  const out = [...list];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+/**
+ * covers[d % 7] is the cover for Istanbul day number d, for the 7 days starting at `now`. Picks
+ * first photos of distinct records (records with 2+ photos first), seeded by the day and category,
+ * so a rerun the same day gives the same list. Fewer than 7 pictures repeat in turn; neighbours
+ * differ whenever there are 2+ pictures. No pictures -> [].
+ */
+function buildCovers(list, key, now) {
+  const dayKey = istanbulDayKey(now);
+  const rand = mulberry32(hashString(`${dayKey}|${key}`));
+  const withPhoto = list.filter((r) => typeof r.photos?.[0]?.url === "string" && r.photos[0].url);
+  const multi = withPhoto.filter((r) => r.photos.length >= 2);
+  const single = withPhoto.filter((r) => r.photos.length < 2);
+  const pool = [];
+  const used = new Set();
+  for (const r of [...shuffled(multi, rand), ...shuffled(single, rand)]) {
+    const url = r.photos[0].url;
+    if (!used.has(url)) {
+      used.add(url);
+      pool.push(url);
+    }
+  }
+  if (pool.length === 0) return [];
+  const picks = Array.from({ length: COVER_DAYS }, (_, i) => pool[i % pool.length]);
+  // the week wraps (covers[6] is followed by covers[0] a week later): keep that pair different too
+  if (pool.length >= 3 && picks[COVER_DAYS - 1] === picks[0]) {
+    picks[COVER_DAYS - 1] = pool.find((u) => u !== picks[0] && u !== picks[COVER_DAYS - 2]);
+  }
+  const start = Math.floor(Date.parse(`${dayKey}T00:00:00Z`) / DAY_MS);
+  const covers = new Array(COVER_DAYS);
+  picks.forEach((url, i) => (covers[(start + i) % COVER_DAYS] = url));
+  return covers;
+}
+
 export async function writeStore(dir, store, { today, newDays = 7, newMax = 60 } = {}) {
   const now = Date.parse(today);
   if (Number.isNaN(now)) throw new Error("writeStore needs today as an ISO date-time");
@@ -117,7 +188,9 @@ export async function writeStore(dir, store, { today, newDays = 7, newMax = 60 }
   for (const key of CATEGORY_KEYS) {
     const list = store.byCategory.get(key) ?? [];
     await fs.writeFile(path.join(dir, `${key}.json`), serialise(list.map(canonicalRecord)));
-    categories.push({ key, name: CATEGORIES[key].name, count: list.length, cover: list[0]?.photos?.[0]?.url ?? null });
+    const covers = buildCovers(list, key, now);
+    const cover = covers.length ? covers[Math.floor(Date.parse(`${istanbulDayKey(now)}T00:00:00Z`) / DAY_MS) % COVER_DAYS] : null;
+    categories.push({ key, name: CATEGORIES[key].name, count: list.length, cover, covers });
     for (const r of list) {
       if (time(r) >= cutoff && !seen.has(r.id)) {
         seen.add(r.id);

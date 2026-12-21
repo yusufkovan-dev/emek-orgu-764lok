@@ -1,5 +1,5 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
-import { chunk, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText } from "./format.js";
+import { chunk, coverFor, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText } from "./format.js";
 import { openViewer, isTap } from "./viewer.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
@@ -50,7 +50,8 @@ export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = 
     : "";
   const tiles = cats
     .map((c) => {
-      const cover = typeof c.cover === "string" && /^https?:\/\//.test(c.cover) ? c.cover : "";
+      const picked = coverFor(c, now);
+      const cover = typeof picked === "string" && /^https?:\/\//.test(picked) ? picked : "";
       const ph = cover
         ? `<img class="ph" loading="lazy" src="${escapeHtml(cover)}" alt="" ${onCoverError}>`
         : '<div class="ph-empty"></div>';

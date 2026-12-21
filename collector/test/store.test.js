@@ -136,7 +136,7 @@ test("index.json: 10 categories in order, names, counts, cover or null", async (
     for (const c of index.categories) assert.equal(c.name, CATEGORIES[c.key].name);
     const byKey = Object.fromEntries(index.categories.map((c) => [c.key, c]));
     assert.equal(byKey.atki.count, 2);
-    assert.equal(byKey.atki.cover, "https://example.test/a:2.jpg");
+    assert.ok(["https://example.test/a:1.jpg", "https://example.test/a:2.jpg"].includes(byKey.atki.cover));
     assert.equal(byKey.sal.count, 1);
     assert.equal(byKey.sal.cover, "https://example.test/a:2.jpg");
     assert.equal(byKey.patik.count, 0);
@@ -280,5 +280,96 @@ test("new.json: a multi-category record counts once, for its first category; max
     await writeStore(dir, store, { today: TODAY, newMax: 2 });
     const fresh = JSON.parse(await fs.readFile(path.join(dir, "new.json"), "utf8"));
     assert.deepEqual(fresh.map((r) => r.id), ["m:1", "s:1"]); // cap 1 each: atki -> m:1, sal -> s:1
+  });
+});
+
+// ---------- daily rotating covers ----------
+
+const DAY = 24 * 60 * 60 * 1000;
+/** Istanbul day number (days since 1970-01-01) of an ISO date-time. */
+const istanbulDay = (iso) => {
+  const key = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Istanbul" }).format(new Date(iso));
+  return Date.parse(`${key}T00:00:00Z`) / DAY;
+};
+const photos = (id, n) => Array.from({ length: n }, (_, i) => ({ url: `https://example.test/${id}-${i}.jpg` }));
+
+async function coversOf(dir, records, today = TODAY) {
+  const store = await loadStore(dir);
+  mergeRecords(store, records, today);
+  await writeStore(dir, store, { today });
+  const index = JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8"));
+  return Object.fromEntries(index.categories.map((c) => [c.key, c]));
+}
+
+// n records of "atki"; records with index >= multiFrom have 3 photos, the others 1
+const manyRecords = (n, multiFrom = n) =>
+  Array.from({ length: n }, (_, i) =>
+    rec(`m:${i}`, ["atki"], `2026-12-${String(10 + i).padStart(2, "0")}T00:00:00.000Z`, {
+      photos: photos(`m${i}`, i >= multiFrom ? 3 : 1),
+    }),
+  );
+
+test("covers: 7 distinct urls for a category with 7+ records, cover is today's", async () => {
+  await withDir(async (dir) => {
+    const c = (await coversOf(dir, manyRecords(12))).atki;
+    assert.equal(c.covers.length, 7);
+    assert.equal(new Set(c.covers).size, 7);
+    assert.equal(c.cover, c.covers[istanbulDay(TODAY) % 7]);
+  });
+});
+
+test("covers: same today gives the same covers, another day gives different ones", async () => {
+  await withDir(async (dir) => {
+    const a = (await coversOf(dir, manyRecords(12))).atki.covers;
+    await withDir(async (dir2) => {
+      assert.deepEqual((await coversOf(dir2, manyRecords(12))).atki.covers, a);
+    });
+    await withDir(async (dir3) => {
+      const c = (await coversOf(dir3, manyRecords(12), "2026-12-23T00:05:00.000Z")).atki.covers;
+      assert.notDeepEqual(c, a);
+    });
+  });
+});
+
+test("covers: 2+ records never give two equal covers on consecutive days", async () => {
+  for (const n of [2, 3, 4, 5, 6]) {
+    await withDir(async (dir) => {
+      const covers = (await coversOf(dir, manyRecords(n))).atki.covers;
+      assert.equal(covers.length, 7);
+      const d = istanbulDay(TODAY);
+      const c = Array.from({ length: 7 }, (_, i) => covers[(d + i) % 7]); // the 7 days from today, in order
+      for (let i = 1; i < 7; i++) assert.notEqual(c[i], c[i - 1], `n=${n} i=${i}`);
+      if (n >= 3) assert.notEqual(c[6], c[0], `n=${n} wrap`);
+    });
+  }
+});
+
+test("covers: records with 2+ photos are preferred", async () => {
+  await withDir(async (dir) => {
+    // m:0..2 single photo, m:3..9 three photos
+    const by = await coversOf(dir, manyRecords(10, 3));
+    const multi = new Set(Array.from({ length: 7 }, (_, i) => `https://example.test/m${i + 3}-0.jpg`));
+    assert.equal(by.atki.covers.length, 7);
+    for (const u of by.atki.covers) assert.ok(multi.has(u), u);
+  });
+});
+
+test("covers: fewer multi-photo records than 7 are filled up with the others", async () => {
+  await withDir(async (dir) => {
+    // 2 multi (m:8, m:9) + 8 single
+    const c = (await coversOf(dir, manyRecords(10, 8))).atki.covers;
+    assert.equal(new Set(c).size, 7);
+    assert.ok(c.includes("https://example.test/m8-0.jpg"));
+    assert.ok(c.includes("https://example.test/m9-0.jpg"));
+  });
+});
+
+test("covers: one record repeats; empty category gives cover null and covers []", async () => {
+  await withDir(async (dir) => {
+    const by = await coversOf(dir, [rec("a:1", ["atki"], "2026-12-20T00:00:00.000Z")]);
+    assert.deepEqual(by.atki.covers, Array(7).fill("https://example.test/a:1.jpg"));
+    assert.equal(by.atki.cover, "https://example.test/a:1.jpg");
+    assert.equal(by.patik.cover, null);
+    assert.deepEqual(by.patik.covers, []);
   });
 });

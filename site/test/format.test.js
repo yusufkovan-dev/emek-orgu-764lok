@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { difficultyWord, dateTr, chunk, escapeHtml, isNew, isSizeText } from "../js/format.js";
+import { difficultyWord, dateTr, chunk, escapeHtml, isNew, isSizeText, dayNumber, coverFor } from "../js/format.js";
 
 test("difficultyWord maps 1-2 Kolay, 3 Orta, 4-5 Zor", () => {
   assert.equal(difficultyWord(1), "Kolay");
@@ -178,4 +178,24 @@ test("dailyInterleave: each category group is daily-ordered, then interleaved; i
   assert.deepEqual(ids(a), ids(dailyInterleave(recs, opts)));
   assert.deepEqual(a.slice(0, 3).map((r) => r.categories[0]), ["patik", "atki", "sal"]);
   assert.deepEqual(dailyInterleave(undefined, opts), []);
+});
+
+test("dayNumber: days since 1970-01-01 as seen in Istanbul", () => {
+  assert.equal(dayNumber(Date.parse("2026-12-22T00:00:00+03:00")), Date.parse("2026-12-22T00:00:00Z") / 86400000);
+  assert.equal(dayNumber(Date.parse("2026-12-21T21:00:00Z")), dayNumber(Date.parse("2026-12-22T12:00:00Z"))); // 00:00 vs 15:00 Istanbul
+  assert.equal(dayNumber(Date.parse("2026-12-21T20:59:00Z")) + 1, dayNumber(Date.parse("2026-12-21T21:00:00Z")));
+});
+
+test("coverFor: picks covers[dayNumber % 7], falls back to cover", () => {
+  const now = Date.parse("2026-12-22T12:00:00Z");
+  const d = dayNumber(now);
+  const covers = Array.from({ length: 7 }, (_, i) => `https://c/${i}.jpg`);
+  const cat = { cover: "https://c/old.jpg", covers };
+  assert.equal(coverFor(cat, now), covers[d % 7]);
+  assert.equal(coverFor(cat, now + 86400000), covers[(d + 1) % 7]);
+  assert.equal(coverFor({ cover: "https://c/old.jpg" }, now), "https://c/old.jpg");
+  assert.equal(coverFor({ cover: "https://c/old.jpg", covers: [] }, now), "https://c/old.jpg");
+  assert.equal(coverFor({ cover: "https://c/old.jpg", covers: covers.slice(0, 3) }, now), "https://c/old.jpg");
+  assert.equal(coverFor({ cover: null, covers: [] }, now), null);
+  assert.equal(coverFor(null, now), null);
 });

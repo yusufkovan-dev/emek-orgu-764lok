@@ -288,3 +288,21 @@ test("categoriesHtml: new items from several categories take turns in the strip"
   const at = (id) => html.indexOf(id);
   assert.ok(at("p%3A1") < at("a%3A1") && at("a%3A1") < at("s%3A1") && at("s%3A1") < at("a%3A2") && at("a%3A2") < at("a%3A3"));
 });
+
+test("categoriesHtml: tile uses today's cover from covers, falls back to cover", () => {
+  const covers = Array.from({ length: 7 }, (_, i) => `https://c/day${i}.jpg`);
+  const d = Math.floor(Date.parse("2026-12-22T00:00:00Z") / 86400000); // Istanbul day of NOW
+  const html = categoriesHtml(
+    {
+      categories: [
+        { key: "lif", name: "Lif", count: 9, cover: "https://c/old.jpg", covers },
+        { key: "sal", name: "Şal", count: 1, cover: "https://c/s.jpg" },
+      ],
+    },
+    [],
+    NOW,
+  );
+  assert.ok(html.includes(`src="${covers[d % 7]}"`));
+  assert.ok(!html.includes("https://c/old.jpg"));
+  assert.ok(html.includes('src="https://c/s.jpg"'));
+});
