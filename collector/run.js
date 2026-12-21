@@ -1,0 +1,136 @@
+// Nightly runner: feeds first, then Ravelry (budget-safe), then merge and write.
+// Credentials come from the environment only and are never logged.
+
+import { pathToFileURL } from "node:url";
+import { CATEGORY_KEYS, CATEGORIES } from "./dictionary.js";
+import { createRavelryClient } from "./ravelry.js";
+import { ravelryToRecord } from "./normalize.js";
+import { FEEDS, fetchFeed, feedItemToRecord } from "./feeds.js";
+import { loadStore, mergeRecords, writeStore } from "./store.js";
+
+/** Stops all Ravelry work; carries the status text for the summary. */
+class StopRavelry extends Error {
+  constructor(status) {
+    super(`stop ${status}`);
+    this.status = status;
+  }
+}
+
+export async function collect({
+  client, fetch, dataDir, today, log = console.log, seedPages = 1, perCategoryNew = 30,
+}) {
+  const store = await loadStore(dataDir);
+  const collected = [];
+  const seen = new Set(); // ids already fetched this run (kept or not)
+  let requests = 0;
+  let stopped = null;
+
+  // 1. Feeds first: no budget, a failing feed never stops anything.
+  for (const feed of FEEDS) {
+    const items = await fetchFeed(feed, { fetch });
+    for (const item of items) {
+      const record = feedItemToRecord(item, feed, today);
+      if (record && !store.ids.has(record.id) && !seen.has(record.id)) {
+        seen.add(record.id);
+        collected.push(record);
+      }
+    }
+  }
+
+  // Any client failure ends Ravelry work; what we have is still written.
+  async function call(fn) {
+    requests += 1;
+    try {
+      return await fn();
+    } catch (err) {
+      const status = typeof err?.status === "number" ? err.status : "network";
+      if (status === 0) requests -= 1; // budget exhausted: no request was made
+      throw new StopRavelry(String(status));
+    }
+  }
+
+  // Handles the hits of one search; returns how many new records it added.
+  async function takeHits(hits, key, room) {
+    let taken = 0;
+    for (const hit of hits) {
+      if (taken >= room) break;
+      const id = `ravelry:${hit.id}`;
+      if (store.ids.has(id) || seen.has(id)) continue;
+      seen.add(id);
+      const pattern = await call(() => client.getPattern(hit.id));
+      const record = ravelryToRecord(pattern, key, today);
+      if (record) {
+        collected.push(record);
+        taken += 1;
+      }
+    }
+    return taken;
+  }
+
+  // 2. Ravelry, per category.
+  try {
+    for (const key of CATEGORY_KEYS) {
+      const spec = CATEGORIES[key].ravelry;
+      const filters = spec.pc.length > 0
+        ? spec.pc.map((pc) => ({ pc }))
+        : [spec.query ? { query: spec.query } : { pa: spec.pa }];
+      let got = 0;
+      for (const filter of filters) {
+        for (const craft of spec.crafts) {
+          for (let page = 1; page <= seedPages && got < perCategoryNew; page++) {
+            const res = await call(() => client.searchPatterns({ ...filter, craft, sort: "date", pageSize: 50, page }));
+            got += await takeHits(res.patterns, key, perCategoryNew - got);
+            if (res.paginator?.last_page !== undefined && page >= res.paginator.last_page) break;
+          }
+        }
+      }
+    }
+    // Tunisian pass, so those items are never starved by the main search.
+    for (const key of CATEGORY_KEYS) {
+      const pc = CATEGORIES[key].ravelry.pc;
+      if (pc.length === 0) continue;
+      const res = await call(() => client.searchPatterns({ pc: pc[0], pa: "tunisian", craft: "crochet", sort: "date", page: 1 }));
+      await takeHits(res.patterns, key, perCategoryNew);
+    }
+  } catch (err) {
+    if (!(err instanceof StopRavelry)) throw err;
+    stopped = err.status;
+  }
+
+  // 4. Merge and write.
+  const { added } = mergeRecords(store, collected, today);
+  await writeStore(dataDir, store, { today });
+  log(`added=${added} requests=${requests} stopped=${stopped ?? "none"}`);
+  return { added, requests, stopped };
+}
+
+function parseArgs(argv) {
+  const out = { seed: 1, data: "site/data" };
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === "--seed") out.seed = Math.max(1, Number.parseInt(argv[++i], 10) || 1);
+    else if (argv[i] === "--data") out.data = argv[++i];
+  }
+  return out;
+}
+
+async function main() {
+  const { RAVELRY_USER: user, RAVELRY_PASS: pass, RAVELRY_BUDGET } = process.env;
+  if (!user || !pass) {
+    console.log("Ravelry anahtarı yok (RAVELRY_USER / RAVELRY_PASS).");
+    process.exit(2);
+  }
+  const args = parseArgs(process.argv.slice(2));
+  const budget = Number.parseInt(RAVELRY_BUDGET ?? "", 10);
+  const client = createRavelryClient({ user, pass, ...(budget > 0 ? { budget } : {}) });
+  await collect({
+    client, fetch: globalThis.fetch, dataDir: args.data,
+    today: new Date().toISOString(), seedPages: args.seed,
+  });
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((err) => {
+    console.error(`Hata: ${err?.name ?? "Error"}`);
+    process.exit(1);
+  });
+}
