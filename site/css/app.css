@@ -1,0 +1,76 @@
+/* Emek Örgü: tokens and components ported from docs/mockup/index.html */
+:root{
+  --bg:#000000;
+  --surface:#1A1A1A;
+  --surface-2:#262626;
+  --text:#FFFFFF;
+  --text-2:#D9D9D9;
+  --accent:#FF5C7A; /* filled heart only */
+  --base:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;font-size:var(--base);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,a.button{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible{outline:4px solid #FFFFFF;outline-offset:2px}
+
+/* ---------- app frame ---------- */
+#app{display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:640px;margin:0 auto;background:var(--bg)}
+.view{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.view::-webkit-scrollbar{display:none}
+
+/* ---------- header ---------- */
+.header{display:flex;align-items:center;gap:8px;min-height:72px;padding:8px 12px 8px 20px;background:var(--bg);flex:none}
+/* wordmark: Fraunces (Google Fonts) only for the brand; everything else is system sans */
+.wordmark{font-family:"Fraunces","Georgia","Times New Roman",serif;font-variation-settings:"SOFT" 100,"opsz" 72;display:flex;flex-direction:column;line-height:1;letter-spacing:0;font-size:inherit;font-weight:inherit}
+.wm-name{font-size:36px;font-weight:700;color:#fff}
+.wm-by{font-size:18px;font-weight:400;font-style:italic;color:var(--text-2);margin-top:6px;letter-spacing:.01em}
+.header.brand{min-height:96px;padding-top:14px;padding-bottom:10px}
+.wordmark.small{display:block;font-size:24px;font-weight:700;color:#fff;font-variation-settings:"SOFT" 100,"opsz" 36}
+
+/* ---------- notice band ---------- */
+.notice{flex:none;min-height:48px;display:flex;align-items:center;padding:8px 20px;background:var(--surface-2);color:var(--text);font-size:18px;font-weight:600}
+.notice[hidden]{display:none}
+
+/* ---------- title row inside views ---------- */
+.titlebar{display:flex;align-items:center;gap:8px;min-height:72px;padding:0 16px 0 8px}
+.titlebar.nobtn{padding-left:20px}
+.titlebar h1{font-size:28px;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+.back{width:64px;height:64px;border:0;border-radius:32px;background:transparent;color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
+.back:active{background:var(--surface-2)}
+.back svg{width:40px;height:40px}
+
+/* ---------- tabs ---------- */
+.tabbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:84px;background:var(--bg);border-top:3px solid var(--surface-2);flex:none}
+.tab{background:transparent;color:var(--text-2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:17px;font-weight:600;cursor:pointer;min-height:56px;min-width:0;white-space:nowrap}
+.tab svg{width:30px;height:30px}
+.tab[aria-current="page"]{color:var(--text);background:var(--surface);font-weight:700}
+.tab .ico-fill{display:none}
+.tab[aria-current="page"] .ico-fill{display:block}
+.tab[aria-current="page"] .ico-line{display:none}
+
+/* ---------- categories ---------- */
+.section-title{font-size:22px;font-weight:700;padding:4px 16px 10px}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 18px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip a{flex:none;width:150px;height:150px;border-radius:16px;overflow:hidden;background:var(--surface);scroll-snap-align:start}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 16px 20px}
+.tile{background:var(--surface);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-align:left}
+.tile .ph{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--surface-2)}
+.tile .ph-empty{width:100%;aspect-ratio:1/1;background:linear-gradient(160deg,#2B2622 0%,#171412 100%)}
+.tile .name{font-size:26px;font-weight:800;padding:10px 12px 0;color:var(--text);min-height:56px;display:flex;align-items:center}
+.tile .count{font-size:18px;font-weight:600;color:var(--text-2);padding:0 12px 12px}
+
+/* ---------- 3-column square thumbnails ---------- */
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 8px 20px}
+.thumb{background:var(--surface-2);border-radius:10px;overflow:hidden;aspect-ratio:1/1;display:block}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-fail{width:100%;height:100%;min-height:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:#141414;color:var(--text);font-size:16px;font-weight:700;text-align:center;padding:8px;line-height:1.2}
+
+/* ---------- empty state ---------- */
+.empty{padding:60px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
+.empty svg{width:96px;height:96px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linejoin:round}
+.empty p{font-size:26px;font-weight:700;line-height:1.3}
+.thumbs.single{grid-template-columns:1fr;padding:0 12px 20px}
+.thumbs.single img{height:auto;max-height:70vh;object-fit:contain}
