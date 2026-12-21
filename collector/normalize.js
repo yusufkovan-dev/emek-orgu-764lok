@@ -17,11 +17,15 @@ function bedenLabel(text) {
 }
 
 export function ravelryToRecord(pattern, categoryKey, addedAt) {
-  const photos = [...(pattern.photos ?? [])]
-    .sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0))
+  // Quality gates: a record needs a good cover photo, real content and some public interest.
+  const sorted = [...(pattern.photos ?? [])].sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0));
+  const photos = sorted
     .map((p) => ({ url: p.medium2_url ?? p.medium_url }))
     .filter((p) => p.url);
   if (photos.length === 0) return null;
+  const cover = sorted.find((p) => p.medium2_url ?? p.medium_url);
+  if (!cover.medium2_url) return null; // the cover must be the large rendition
+  if (!((pattern.projects_count ?? 0) > 0 || (pattern.favorites_count ?? 0) > 0)) return null;
 
   const permalinks = (pattern.pattern_attributes ?? []).map((a) => a.permalink);
   const tunisian = permalinks.includes("tunisian");
@@ -50,6 +54,7 @@ export function ravelryToRecord(pattern, categoryKey, addedAt) {
   const labels = {};
   for (const [k, v] of Object.entries(candidate)) if (v !== undefined && v !== null && v !== "") labels[k] = v;
   labels.ozellikler = attributeLabels(permalinks).filter((l) => !(tunisian && l === "Tunus işi"));
+  if (!(labels.ipKalinligi || labels.tigSis || labels.ipAdi || labels.ozellikler.length >= 1)) return null;
 
   return {
     id: "ravelry:" + pattern.id,

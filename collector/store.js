@@ -1,5 +1,6 @@
 // JSON store: one file per category, new.json and index.json.
-// Nothing is ever deleted: load -> merge -> write keeps every old record.
+// Nightly runs only add: load -> merge -> write keeps every old record. The one removal path is
+// replaceRecords, used by the refilter tool.
 
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -102,4 +103,15 @@ export async function writeStore(dir, store, { today, newDays = 7, newMax = 60 }
   await fs.writeFile(path.join(dir, "new.json"), serialise(fresh.map(canonicalRecord)));
   const index = { updatedAt: new Date(now).toISOString(), categories, newCount: fresh.length };
   await fs.writeFile(path.join(dir, "index.json"), serialise(index));
+}
+
+/**
+ * Rebuilds the store from exactly this list (used by the refilter tool, the one place
+ * records are removed). Same rules as mergeRecords: unknown categories are skipped,
+ * a repeated id is ignored, every list is newest first.
+ */
+export function replaceRecords(store, records, today) {
+  store.byCategory = new Map(CATEGORY_KEYS.map((key) => [key, []]));
+  store.ids = new Set();
+  return mergeRecords(store, records, today);
 }

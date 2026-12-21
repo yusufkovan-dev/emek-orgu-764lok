@@ -1,9 +1,8 @@
 import { categoriesFromTitle, craftLabel } from "./dictionary.js";
 
-export const FEEDS = [
-  { source: "mimuu", url: "https://mimuu.com/feed/", requireCategory: "Örgü Modelleri" },
-  { source: "tgrt", url: "https://www.tgrthaber.com/rss/orgu" },
-];
+// Switched off: Ravelry is the only source of Emek Örgü (owner, 2026-12-22). The parser below
+// stays as dormant code; add an entry here to bring a feed back.
+export const FEEDS = [];
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" };
 

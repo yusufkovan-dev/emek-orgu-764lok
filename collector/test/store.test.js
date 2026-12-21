@@ -4,7 +4,7 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { CATEGORY_KEYS, CATEGORIES } from "../dictionary.js";
-import { loadStore, mergeRecords, writeStore } from "../store.js";
+import { loadStore, mergeRecords, replaceRecords, writeStore } from "../store.js";
 
 const TODAY = "2026-12-22T00:05:00.000Z";
 
@@ -216,5 +216,32 @@ test("a corrupt category file throws instead of being treated as empty", async (
   await withDir(async (dir) => {
     await fs.writeFile(path.join(dir, "atki.json"), "{not json", "utf8");
     await assert.rejects(() => loadStore(dir));
+  });
+});
+
+test("replaceRecords rebuilds the store from a kept list with the merge rules", async () => {
+  await withDir(async (dir) => {
+    const store = await loadStore(dir);
+    mergeRecords(store, [
+      rec("a:1", ["atki"], "2026-12-10T00:00:00.000Z"),
+      rec("a:2", ["atki", "sal"], "2026-12-12T00:00:00.000Z"),
+      rec("a:3", ["patik"], "2026-12-11T00:00:00.000Z"),
+    ], TODAY);
+    const { added } = replaceRecords(store, [
+      rec("a:2", ["atki", "sal"], "2026-12-12T00:00:00.000Z"),
+      rec("a:1", ["atki"], "2026-12-10T00:00:00.000Z"),
+      rec("a:2", ["atki", "sal"], "2026-12-12T00:00:00.000Z"), // duplicate id is ignored
+      rec("bad", ["nope"], "2026-12-13T00:00:00.000Z"), // no known category is ignored
+    ], TODAY);
+    assert.equal(added, 2);
+    assert.deepEqual([...store.ids].sort(), ["a:1", "a:2"]);
+    assert.deepEqual([...store.byCategory.keys()], CATEGORY_KEYS);
+    assert.deepEqual(store.byCategory.get("atki").map((r) => r.id), ["a:2", "a:1"]); // newest first
+    assert.deepEqual(store.byCategory.get("sal").map((r) => r.id), ["a:2"]);
+    assert.deepEqual(store.byCategory.get("patik"), []);
+    await writeStore(dir, store, { today: TODAY });
+    const index = JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8"));
+    assert.equal(index.categories.find((c) => c.key === "patik").count, 0);
+    assert.equal(index.categories.find((c) => c.key === "atki").count, 2);
   });
 });

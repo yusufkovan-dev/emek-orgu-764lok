@@ -84,6 +84,16 @@ test("feeds answering 403 leave Ravelry records only", async () => {
   assert.ok(all.every((r) => r.source === "ravelry"));
 });
 
+test("with FEEDS empty a run makes no feed fetch", async () => {
+  let fetches = 0;
+  const res = await collect({
+    client: fakeClient(), fetch: async () => { fetches += 1; return new Response("", { status: 200 }); },
+    dataDir: await tmp(), today: "2026-12-22T00:05:00.000Z", log: quiet, perCategoryNew: 1,
+  });
+  assert.equal(fetches, 0);
+  assert.ok(res.added > 0);
+});
+
 test("a run logs the summary line", async () => {
   const dir = await tmp();
   const lines = [];
@@ -134,8 +144,8 @@ test("a budget stop in the main loop does not starve the Tunisian pass", async (
   assert.ok(client.searches.some((s) => s.pa !== "tunisian"), "stop must land in the main pass");
 });
 
-test("parseArgs: defaults unchanged", () => {
-  assert.deepEqual(parseArgs([], {}), { seed: 1, data: "site/data", perCategory: 30, sort: "date" });
+test("parseArgs: defaults (sort recently-popular)", () => {
+  assert.deepEqual(parseArgs([], {}), { seed: 1, data: "site/data", perCategory: 30, sort: "recently-popular" });
 });
 
 test("parseArgs: --per-category and --sort flags", () => {

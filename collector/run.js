@@ -1,4 +1,4 @@
-// Nightly runner: feeds first, then Ravelry (budget-safe), then merge and write.
+// Nightly runner: Ravelry only (the feed list is empty), budget-safe, then merge and write.
 // Credentials come from the environment only and are never logged.
 
 import { pathToFileURL } from "node:url";
@@ -25,7 +25,7 @@ export async function collect({
   let requests = 0;
   let stopped = null;
 
-  // 1. Feeds first: no budget, a failing feed never stops anything.
+  // 1. Feeds: switched off (FEEDS is empty); dormant code, no budget, a failing feed never stops anything.
   for (const feed of FEEDS) {
     const items = await fetchFeed(feed, { fetch });
     for (const item of items) {
@@ -117,7 +117,7 @@ export function parseArgs(argv, env = {}) {
     seed: 1,
     data: "site/data",
     perCategory: posInt(env.RAVELRY_PER_CATEGORY) ?? DEFAULT_PER_CATEGORY,
-    sort: env.RAVELRY_SORT || "date",
+    sort: env.RAVELRY_SORT || "recently-popular",
   };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--seed") out.seed = Math.max(1, Number.parseInt(argv[++i], 10) || 1);

@@ -5,9 +5,12 @@ import { FEEDS, parseFeed, cleanTitle, feedItemToRecord, fetchFeed } from "../fe
 
 const fx = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), "utf8");
 
-test("FEEDS lists the two Turkish feeds (e-dantel dropped: watermarked photos)", () => {
-  assert.deepEqual(FEEDS.map((f) => f.source), ["mimuu", "tgrt"]);
-  assert.equal(FEEDS[0].requireCategory, "Örgü Modelleri");
+// The Turkish feeds are switched off (Ravelry is the only source); the parser stays as dormant code.
+const MIMUU = { source: "mimuu", url: "https://mimuu.com/feed/", requireCategory: "Örgü Modelleri" };
+const TGRT = { source: "tgrt", url: "https://www.tgrthaber.com/rss/orgu" };
+
+test("FEEDS is empty: Ravelry is the only source", () => {
+  assert.deepEqual(FEEDS, []);
 });
 
 test("parseFeed reads mimuu (RSS 2.0, CDATA categories)", () => {
@@ -17,10 +20,10 @@ test("parseFeed reads mimuu (RSS 2.0, CDATA categories)", () => {
   assert.ok(knit, "an item in category Örgü Modelleri");
   assert.ok(knit.title && knit.link.startsWith("http") && knit.id);
   // the mimuu feed carries no image: the item exists but yields no record
-  assert.equal(feedItemToRecord(knit, FEEDS[0], "2026-12-22"), null);
+  assert.equal(feedItemToRecord(knit, MIMUU, "2026-12-22"), null);
 });
 
-test("parseFeed reads Atom (edantel fixture, no longer in FEEDS): categories and an image", () => {
+test("parseFeed reads Atom (edantel fixture, not a live feed): categories and an image", () => {
   const items = parseFeed(fx("edantel.xml"));
   assert.ok(items.length >= 1);
   assert.ok(items.some((i) => i.categories.length > 0));
@@ -89,7 +92,7 @@ test("cleanTitle removes filler words and years", () => {
 const item = { id: "1", title: "Tunus işi bebek patiği yapımı", link: "https://x/p", categories: [], image: "https://x/y.jpg" };
 
 test("feedItemToRecord builds a record", () => {
-  const r = feedItemToRecord(item, FEEDS[1], "2026-12-21");
+  const r = feedItemToRecord(item, TGRT, "2026-12-21");
   assert.equal(r.id, "tgrt:1");
   assert.equal(r.source, "tgrt");
   assert.deepEqual(r.categories, ["patik"]);
@@ -104,21 +107,21 @@ test("feedItemToRecord builds a record", () => {
 });
 
 test("feedItemToRecord: craft and colours", () => {
-  const r = feedItemToRecord({ ...item, title: "Mavi Kırmızı tığ işi şal" }, FEEDS[1], "d");
+  const r = feedItemToRecord({ ...item, title: "Mavi Kırmızı tığ işi şal" }, TGRT, "d");
   assert.equal(r.craft, "tig");
   assert.equal(r.tunisian, false);
   assert.deepEqual(r.colors, ["Mavi", "Kırmızı"]);
-  assert.equal(feedItemToRecord({ ...item, title: "Şiş ile yelek" }, FEEDS[1], "d").craft, "sis");
-  const u = feedItemToRecord({ ...item, title: "Örgü yelek" }, FEEDS[1], "d");
+  assert.equal(feedItemToRecord({ ...item, title: "Şiş ile yelek" }, TGRT, "d").craft, "sis");
+  const u = feedItemToRecord({ ...item, title: "Örgü yelek" }, TGRT, "d");
   assert.equal(u.craft, "bilinmiyor");
   assert.ok(!("teknik" in u.labels));
 });
 
 test("feedItemToRecord skips items without image, category or required category", () => {
-  assert.equal(feedItemToRecord({ ...item, image: undefined }, FEEDS[1], "d"), null);
-  assert.equal(feedItemToRecord({ ...item, title: "Makyaj önerileri" }, FEEDS[1], "d"), null);
-  assert.equal(feedItemToRecord({ ...item, categories: ["Güzellik"] }, FEEDS[0], "d"), null);
-  assert.ok(feedItemToRecord({ ...item, categories: ["Örgü Modelleri"] }, FEEDS[0], "d"));
+  assert.equal(feedItemToRecord({ ...item, image: undefined }, TGRT, "d"), null);
+  assert.equal(feedItemToRecord({ ...item, title: "Makyaj önerileri" }, TGRT, "d"), null);
+  assert.equal(feedItemToRecord({ ...item, categories: ["Güzellik"] }, MIMUU, "d"), null);
+  assert.ok(feedItemToRecord({ ...item, categories: ["Örgü Modelleri"] }, MIMUU, "d"));
 });
 
 test("fetchFeed: non-2xx or network error gives [] and one warning", async () => {
@@ -126,8 +129,8 @@ test("fetchFeed: non-2xx or network error gives [] and one warning", async () =>
   const orig = console.warn;
   console.warn = (m) => warns.push(m);
   try {
-    assert.deepEqual(await fetchFeed(FEEDS[0], { fetch: async () => new Response("", { status: 403 }) }), []);
-    assert.deepEqual(await fetchFeed(FEEDS[0], { fetch: async () => { throw new Error("down"); } }), []);
+    assert.deepEqual(await fetchFeed(MIMUU, { fetch: async () => new Response("", { status: 403 }) }), []);
+    assert.deepEqual(await fetchFeed(MIMUU, { fetch: async () => { throw new Error("down"); } }), []);
   } finally {
     console.warn = orig;
   }
@@ -136,10 +139,10 @@ test("fetchFeed: non-2xx or network error gives [] and one warning", async () =>
 
 test("fetchFeed: parses a 200 response and sends the User-Agent", async () => {
   let seen;
-  const out = await fetchFeed(FEEDS[1], {
+  const out = await fetchFeed(TGRT, {
     fetch: async (url, opts) => { seen = { url, opts }; return new Response(fx("tgrt.xml"), { status: 200 }); },
   });
-  assert.equal(seen.url, FEEDS[1].url);
+  assert.equal(seen.url, TGRT.url);
   assert.equal(seen.opts.headers["User-Agent"], "EmekOrgu/1.0");
   assert.ok(out.length >= 1);
 });
