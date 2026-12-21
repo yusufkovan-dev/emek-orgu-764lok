@@ -169,3 +169,107 @@ test("parseArgs: junk per-category falls back to 30", () => {
   assert.equal(parseArgs(["--per-category", "abc"], {}).perCategory, 30);
   assert.equal(parseArgs([], { RAVELRY_PER_CATEGORY: "0" }).perCategory, 30);
 });
+
+// ---------- incremental flush ----------
+
+/** Fake client with `total` fresh patterns spread over search pages of 50; then searches come back empty. */
+function bigClient(total, { onGetPattern } = {}) {
+  let next = 5000;
+  let handed = 0;
+  return {
+    async searchPatterns() {
+      const patterns = [];
+      while (patterns.length < 50 && handed < total) {
+        patterns.push({ id: ++next });
+        handed += 1;
+      }
+      return { patterns, paginator: { page: 1, last_page: 1, results: patterns.length } };
+    },
+    async getPattern(id) {
+      onGetPattern?.(id);
+      return { ...structuredClone(pat), id };
+    },
+  };
+}
+
+async function idsOnDisk(dir) {
+  const all = [];
+  for (const f of await fs.readdir(dir)) {
+    if (f === "index.json" || f === "new.json") continue;
+    assert.ok(f.endsWith(".json"), `stray file ${f}`);
+    for (const r of JSON.parse(await fs.readFile(path.join(dir, f), "utf8"))) all.push(r.id);
+  }
+  return all;
+}
+
+test("250 new records with flushEvery 100 flush at least twice before the end and lose nothing", async () => {
+  const dir = await tmp();
+  const flushes = [];
+  const res = await collect(baseOpts(bigClient(250), dir, {
+    perCategoryNew: 1000, flushEvery: 100,
+    onFlush: async (info) => {
+      const index = JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8"));
+      flushes.push({ ...info, counted: index.categories.reduce((n, c) => n + c.count, 0), on: (await idsOnDisk(dir)).length });
+    },
+  }));
+  assert.equal(res.added, 250);
+  const midway = flushes.filter((f) => f.reason !== "end");
+  assert.ok(midway.length >= 2, `mid-run flushes ${midway.length}`);
+  assert.equal(midway[0].reason, "count");
+  assert.ok(midway[0].on > 0 && midway[0].on < 250, `first flush had ${midway[0].on} on disk`);
+  assert.ok(midway[1].on > midway[0].on);
+  assert.equal(flushes.at(-1).reason, "end");
+  const ids = await idsOnDisk(dir);
+  assert.equal(new Set(ids).size, ids.length, "duplicates on disk");
+  for (let i = 5001; i <= 5250; i++) assert.ok(ids.includes(`ravelry:${i}`), `missing ${i}`);
+});
+
+test("a second run on the flushed data adds nothing and duplicates nothing", async () => {
+  const dir = await tmp();
+  const opts = () => baseOpts(bigClient(120), dir, { perCategoryNew: 1000, flushEvery: 50 });
+  const first = await collect(opts());
+  assert.equal(first.added, 120);
+  const before = (await idsOnDisk(dir)).length;
+  const second = await collect(opts());
+  assert.equal(second.added, 0);
+  assert.equal((await idsOnDisk(dir)).length, before);
+});
+
+test("the time-based flush fires on a fake clock, even when the count never does", async () => {
+  const dir = await tmp();
+  let t = Date.parse("2026-12-22T01:00:00.000Z");
+  const reasons = [];
+  const res = await collect(baseOpts(
+    bigClient(30, { onGetPattern: () => { t += 60_000; } }), // each record takes one minute
+    dir,
+    { perCategoryNew: 1000, flushEvery: 1000, flushMs: 5 * 60_000, now: () => t, onFlush: ({ reason }) => reasons.push(reason) },
+  ));
+  assert.equal(res.added, 30);
+  assert.ok(reasons.filter((r) => r === "time").length >= 3, `time flushes ${reasons.filter((r) => r === "time").length}`);
+  assert.equal(reasons.at(-1), "end");
+  assert.ok(!reasons.includes("count"));
+});
+
+test("without a clock tick and under flushEvery only the final write happens", async () => {
+  const reasons = [];
+  await collect(baseOpts(bigClient(30), await tmp(), {
+    perCategoryNew: 1000, now: () => 0, onFlush: ({ reason }) => reasons.push(reason),
+  }));
+  assert.deepEqual(reasons, ["end"]);
+});
+
+test("an abort signal stops the run, writes what was collected, and reports stopped=signal", async () => {
+  const dir = await tmp();
+  const lines = [];
+  const ac = new AbortController();
+  let got = 0;
+  const res = await collect(baseOpts(
+    bigClient(250, { onGetPattern: () => { if (++got === 40) ac.abort(); } }),
+    dir,
+    { perCategoryNew: 1000, signal: ac.signal, log: (l) => lines.push(l) },
+  ));
+  assert.equal(res.stopped, "signal");
+  assert.ok(res.added >= 40 && res.added < 250, `added ${res.added}`);
+  assert.equal((await idsOnDisk(dir)).length >= res.added, true);
+  assert.match(lines.at(-1), /^added=\d+ requests=\d+ stopped=signal$/);
+});

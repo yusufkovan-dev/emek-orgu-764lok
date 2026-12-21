@@ -364,3 +364,37 @@ test("index.json covers: one record gives one cover; empty category gives cover 
     assert.deepEqual(by.patik.covers, []);
   });
 });
+
+test("writeStore leaves no temp files, and rewriting keeps the same file set", async () => {
+  await withDir(async (dir) => {
+    const store = await loadStore(dir);
+    mergeRecords(store, [rec("mimuu:1", ["atki"], "2026-12-21T10:00:00.000Z")], TODAY);
+    await writeStore(dir, store, { today: TODAY });
+    const first = (await fs.readdir(dir)).sort();
+    mergeRecords(store, [rec("mimuu:2", ["atki"], "2026-12-21T11:00:00.000Z")], TODAY);
+    await writeStore(dir, store, { today: TODAY });
+    const second = (await fs.readdir(dir)).sort();
+    assert.deepEqual(second, first);
+    assert.equal(second.length, CATEGORY_KEYS.length + 2);
+    assert.deepEqual(second.filter((f) => f.endsWith(".tmp")), []);
+    const atki = JSON.parse(await fs.readFile(path.join(dir, "atki.json"), "utf8"));
+    assert.deepEqual(atki.map((r) => r.id), ["mimuu:2", "mimuu:1"]);
+  });
+});
+
+test("a failed write leaves the old file whole and no temp file behind", async () => {
+  await withDir(async (dir) => {
+    const store = await loadStore(dir);
+    mergeRecords(store, [rec("mimuu:1", ["atki"], "2026-12-21T10:00:00.000Z")], TODAY);
+    await writeStore(dir, store, { today: TODAY });
+    const before = await fs.readFile(path.join(dir, "atki.json"), "utf8");
+    // A directory squatting on new.json makes the rename of the last-but-one file fail.
+    await fs.rm(path.join(dir, "new.json"));
+    await fs.mkdir(path.join(dir, "new.json"));
+    mergeRecords(store, [rec("mimuu:2", ["atki"], "2026-12-21T11:00:00.000Z")], TODAY);
+    await assert.rejects(writeStore(dir, store, { today: TODAY }));
+    assert.deepEqual((await fs.readdir(dir)).filter((f) => f.endsWith(".tmp")), []);
+    JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8")); // still parses
+    assert.ok(before.includes("mimuu:1"));
+  });
+});

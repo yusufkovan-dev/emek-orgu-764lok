@@ -16,14 +16,38 @@ class StopRavelry extends Error {
   }
 }
 
+/**
+ * Options beyond the obvious: flushEvery / flushMs write the store midway (every N new records or
+ * every flushMs milliseconds of `now()`), so a long run can be pushed before it ends; onFlush({ added,
+ * reason }) is awaited after each write (reason "count" | "time" | "end"); signal (an AbortSignal)
+ * ends the Ravelry work early, the run then writes what it has and reports stopped=signal.
+ */
 export async function collect({
   client, fetch, dataDir, today, log = console.log, seedPages = 1, perCategoryNew = 30, sort = "date",
+  flushEvery = 100, flushMs = 300000, now = Date.now, onFlush, signal,
 }) {
   const store = await loadStore(dataDir);
-  const collected = [];
+  let collected = []; // new records not yet merged into the store
   const seen = new Set(); // ids already fetched this run (kept or not)
   let requests = 0;
   let stopped = null;
+  let added = 0;
+  let lastFlush = now();
+
+  // Merges what is pending and writes the whole store (atomically, file by file).
+  async function flush(reason) {
+    added += mergeRecords(store, collected, today).added;
+    collected = [];
+    await writeStore(dataDir, store, { today });
+    lastFlush = now();
+    await onFlush?.({ added, reason });
+  }
+
+  // Called after each new record: flush on the count or on the clock.
+  async function afterRecord() {
+    if (collected.length >= flushEvery) await flush("count");
+    else if (now() - lastFlush >= flushMs) await flush("time");
+  }
 
   // 1. Feeds: switched off (FEEDS is empty); dormant code, no budget, a failing feed never stops anything.
   for (const feed of FEEDS) {
@@ -33,12 +57,14 @@ export async function collect({
       if (record && !store.ids.has(record.id) && !seen.has(record.id)) {
         seen.add(record.id);
         collected.push(record);
+        await afterRecord();
       }
     }
   }
 
   // Any client failure ends Ravelry work; what we have is still written.
   async function call(fn) {
+    if (signal?.aborted) throw new StopRavelry("signal");
     requests += 1;
     try {
       return await fn();
@@ -62,6 +88,7 @@ export async function collect({
       if (record) {
         collected.push(record);
         taken += 1;
+        await afterRecord();
       }
     }
     return taken;
@@ -98,9 +125,8 @@ export async function collect({
     stopped = err.status;
   }
 
-  // 4. Merge and write.
-  const { added } = mergeRecords(store, collected, today);
-  await writeStore(dataDir, store, { today });
+  // 4. Merge and write what is left.
+  await flush("end");
   log(`added=${added} requests=${requests} stopped=${stopped ?? "none"}`);
   return { added, requests, stopped };
 }
@@ -138,10 +164,13 @@ async function main() {
   const budget = Number.parseInt(RAVELRY_BUDGET ?? "", 10);
   const client = createRavelryClient({ user, pass, ...(budget > 0 ? { budget } : {}) });
   console.log(`budget=${budget > 0 ? budget : "default"} seed=${args.seed} perCategory=${args.perCategory} sort=${args.sort}`);
+  // SIGINT / SIGTERM: finish the request in flight, write what is collected, print the summary, exit 0.
+  const abort = new AbortController();
+  for (const name of ["SIGINT", "SIGTERM"]) process.once(name, () => abort.abort());
   await collect({
     client, fetch: globalThis.fetch, dataDir: args.data,
     today: new Date().toISOString(), seedPages: args.seed,
-    perCategoryNew: args.perCategory, sort: args.sort,
+    perCategoryNew: args.perCategory, sort: args.sort, signal: abort.signal,
   });
 }
 

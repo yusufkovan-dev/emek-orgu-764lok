@@ -33,6 +33,32 @@ function canonicalRecord(record) {
 
 const serialise = (value) => JSON.stringify(value, null, 1) + "\n";
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/**
+ * Writes a file so a reader (or a crash) never sees a half-written one: the content goes to a temp
+ * file in the same directory, which is then renamed over the target. A temp file never stays behind.
+ * On Windows a rename can fail briefly while a reader holds the target open, so it is retried.
+ */
+async function writeFileAtomic(file, content) {
+  const tmp = `${file}.${process.pid}.tmp`;
+  try {
+    await fs.writeFile(tmp, content);
+    for (let attempt = 0; ; attempt++) {
+      try {
+        await fs.rename(tmp, file);
+        return;
+      } catch (err) {
+        if (attempt >= 5 || !["EPERM", "EBUSY", "EACCES"].includes(err?.code)) throw err;
+        await sleep(50 * (attempt + 1));
+      }
+    }
+  } catch (err) {
+    await fs.rm(tmp, { force: true });
+    throw err;
+  }
+}
+
 const time = (record) => {
   const t = Date.parse(record.addedAt);
   return Number.isNaN(t) ? 0 : t;
@@ -177,7 +203,7 @@ export async function writeStore(dir, store, { today, newDays = 7, newMax = 60 }
   const cutoff = now - newDays * DAY_MS;
   for (const key of CATEGORY_KEYS) {
     const list = store.byCategory.get(key) ?? [];
-    await fs.writeFile(path.join(dir, `${key}.json`), serialise(list.map(canonicalRecord)));
+    await writeFileAtomic(path.join(dir, `${key}.json`), serialise(list.map(canonicalRecord)));
     const covers = coverPlan(list, istanbulDayKey(now), COVER_COUNT, key);
     const cover = covers[0] ?? null;
     categories.push({ key, name: CATEGORIES[key].name, count: list.length, cover, covers });
@@ -189,9 +215,9 @@ export async function writeStore(dir, store, { today, newDays = 7, newMax = 60 }
     }
   }
   const fresh = pickFresh(recent, newMax);
-  await fs.writeFile(path.join(dir, "new.json"), serialise(fresh.map(canonicalRecord)));
+  await writeFileAtomic(path.join(dir, "new.json"), serialise(fresh.map(canonicalRecord)));
   const index = { updatedAt: new Date(now).toISOString(), categories, newCount: fresh.length };
-  await fs.writeFile(path.join(dir, "index.json"), serialise(index));
+  await writeFileAtomic(path.join(dir, "index.json"), serialise(index));
 }
 
 /**
