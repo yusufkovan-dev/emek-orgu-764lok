@@ -17,6 +17,9 @@ on:
       per_category:
         description: "New records per category at most"
         default: "30"
+      added_at:
+        description: "addedAt stamp for this run (ISO); empty = now. Bulk loads: a time >24 h back so they wear no YENİ"
+        default: ""
 
 permissions:
   contents: write
@@ -47,6 +50,7 @@ jobs:
           RAVELRY_BUDGET: ${{ inputs.budget || 300 }}
           RAVELRY_SORT: ${{ inputs.sort || 'recently-popular' }}
           RAVELRY_PER_CATEGORY: ${{ inputs.per_category || 30 }}
+          RAVELRY_ADDED_AT: ${{ inputs.added_at }}
       - name: Commit data
         run: |
           if [ -n "$(git status --porcelain site/data)" ]; then

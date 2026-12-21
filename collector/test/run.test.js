@@ -145,7 +145,10 @@ test("a budget stop in the main loop does not starve the Tunisian pass", async (
 });
 
 test("parseArgs: defaults (sort recently-popular)", () => {
-  assert.deepEqual(parseArgs([], {}), { seed: 1, data: "site/data", perCategory: 30, sort: "recently-popular" });
+  assert.deepEqual(parseArgs([], {}), { seed: 1, data: "site/data", perCategory: 30, sort: "recently-popular", addedAt: undefined });
+  assert.equal(parseArgs([], { RAVELRY_ADDED_AT: "2026-12-20T16:00:00Z" }).addedAt, "2026-12-20T16:00:00.000Z");
+  assert.equal(parseArgs([], { RAVELRY_ADDED_AT: "" }).addedAt, undefined);
+  assert.equal(parseArgs([], { RAVELRY_ADDED_AT: "junk" }).addedAt, undefined);
 });
 
 test("parseArgs: --per-category and --sort flags", () => {
@@ -272,4 +275,17 @@ test("an abort signal stops the run, writes what was collected, and reports stop
   assert.ok(res.added >= 40 && res.added < 250, `added ${res.added}`);
   assert.equal((await idsOnDisk(dir)).length >= res.added, true);
   assert.match(lines.at(-1), /^added=\d+ requests=\d+ stopped=signal$/);
+});
+
+test("collect: addedAt option stamps the new records, today still drives the files", async () => {
+  const dir = await tmp();
+  await collect({
+    client: fakeClient(), fetch: feedsOk, dataDir: dir, log: quiet, perCategoryNew: 2,
+    today: "2026-12-22T00:05:00.000Z", addedAt: "2026-12-20T16:00:00.000Z",
+  });
+  const patik = JSON.parse(await fs.readFile(path.join(dir, "patik.json"), "utf8"));
+  assert.ok(patik.length > 0);
+  assert.ok(patik.every((r) => r.addedAt === "2026-12-20T16:00:00.000Z"));
+  const index = JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8"));
+  assert.equal(index.updatedAt, "2026-12-22T00:05:00.000Z");
 });

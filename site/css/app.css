@@ -28,7 +28,7 @@ body{overflow:hidden;overscroll-behavior:none}
 /* wordmark: Fraunces (Google Fonts) only for the brand; everything else is system sans */
 .wordmark{font-family:"Fraunces","Georgia","Times New Roman",serif;font-variation-settings:"SOFT" 100,"opsz" 72;display:flex;flex-direction:column;line-height:1;letter-spacing:0;font-size:inherit;font-weight:inherit}
 .wm-name{font-size:36px;font-weight:700;color:#fff}
-.wm-by{font-size:18px;font-weight:400;font-style:italic;color:var(--text-2);margin-top:6px;letter-spacing:.01em}
+
 .header.brand{min-height:96px;padding-top:14px;padding-bottom:10px}
 .wordmark.small{display:block;font-size:24px;font-weight:700;color:#fff;font-variation-settings:"SOFT" 100,"opsz" 36}
 

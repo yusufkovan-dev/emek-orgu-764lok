@@ -19,22 +19,15 @@ test("stripRecords: something new -> only new items, max 8, no category load", a
   assert.equal(loaded, 0);
 });
 
-test("stripRecords: nothing new -> 8 from all categories, deduped, stable within the day", async () => {
-  const loader = { loadCategory: async (k) => (k === "a" ? catA : catB) };
-  const a = await stripRecords(loader, index, [mk("o:1", 90)], NOW);
-  const b = await stripRecords(loader, index, [mk("o:1", 90)], NOW);
-  assert.equal(a.length, 8);
-  assert.equal(new Set(a.map((r) => r.id)).size, 8);
-  assert.deepEqual(a.map((r) => r.id), b.map((r) => r.id));
-  const next = await stripRecords(loader, index, [mk("o:1", 90)], NOW + 24 * H);
-  assert.notDeepEqual(a.map((r) => r.id), next.map((r) => r.id));
+test("stripRecords: nothing new -> empty strip, no category load", async () => {
+  let loads = 0;
+  const loader = { loadCategory: async () => { loads += 1; return catA; } };
+  assert.deepEqual(await stripRecords(loader, index, [mk("o:1", 90)], NOW), []);
+  assert.equal(loads, 0);
 });
 
-test("stripRecords: category load fails -> pick from new.json, never blank; no data -> empty", async () => {
+test("stripRecords: no data -> empty", async () => {
   const loader = { loadCategory: async () => { throw new Error("offline"); } };
-  const old = Array.from({ length: 12 }, (_, i) => mk("o:" + i, 90 + i));
-  const out = await stripRecords(loader, index, old, NOW);
-  assert.equal(out.length, 8);
   assert.deepEqual(await stripRecords(loader, index, [], NOW), []);
   assert.deepEqual(await stripRecords(loader, index, undefined, NOW), []);
 });
@@ -56,16 +49,6 @@ test("stripRecords: new items from several categories are interleaved, newest fi
   assert.deepEqual(out.filter((r) => cat0(r) === "atki").map((r) => r.id), ["a:0", "a:1", "a:2", "a:3", "a:4", "a:5"]);
 });
 
-test("stripRecords: Bugünün seçkisi takes from every category in turn", async () => {
-  const lists = {
-    a: Array.from({ length: 10 }, (_, i) => mkc("a:" + i, "atki", 100 + i)),
-    b: [mkc("p:0", "patik", 120), mkc("s:0", "sal", 121)],
-  };
-  const loader = { loadCategory: async (k) => lists[k] };
-  const out = await stripRecords(loader, index, [mkc("o:1", "atki", 90)], NOW);
-  assert.equal(out.length, 8);
-  assert.equal(new Set(out.slice(0, 3).map(cat0)).size, 3);
-});
 
 // ---------- reload once on SW takeover ----------
 function fakeWin(controller) {

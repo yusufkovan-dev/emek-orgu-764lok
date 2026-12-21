@@ -54,15 +54,15 @@ const coversOf = (c) => {
   return list.length ? list : ok(c && c.cover) ? [c.cover] : [];
 };
 
-/** Categories screen: strip ("Yeni gelenler" when some item is new, else "Bugünün seçkisi") then 2-column tiles. */
+/** Categories screen: "Yeni gelenler" strip only when some item is new (no fallback), then 2-column tiles. */
 export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = () => false) {
   const cats = (index && index.categories) || [];
   const items = Array.isArray(newItems) ? newItems : [];
   const news = items
     .filter((r) => isNew(r, now))
     .sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
-  const fresh = (news.length ? interleaveByCategory(news) : items).slice(0, STRIP_MAX);
-  const stripTitle = news.length ? "Yeni gelenler" : "Bugünün seçkisi";
+  const fresh = interleaveByCategory(news).slice(0, STRIP_MAX);
+  const stripTitle = "Yeni gelenler";
   const strip = fresh.length
     ? `<h2 class="section-title">${stripTitle}</h2><div class="strip">${fresh
         .map((r) => gridTileHtml(r, { now, favourite: isFavourite(r) }))

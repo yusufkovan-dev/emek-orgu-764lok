@@ -37,7 +37,7 @@ export function parseRoute(hash) {
 }
 
 const WORDMARK_BRAND =
-  '<h1 class="wordmark"><span class="wm-name">Emek Örgü</span><span class="wm-by">by Sevcan KOVAN</span></h1>';
+  '<h1 class="wordmark"><span class="wm-name">Emek Örgü</span></h1>';
 const WORDMARK_SMALL = '<div class="wordmark small">Emek Örgü</div>';
 const emptyHtml = (text, icon = "") => `<div class="empty">${icon}<p>${escapeHtml(text)}</p></div>`;
 
@@ -54,7 +54,7 @@ const asList = (x) => (Array.isArray(x) ? x : []);
 
 /**
  * What the categories strip shows. Something new in new.json -> those (renderCategories titles
- * and orders them). Nothing new -> "Bugünün seçkisi": 8 of all models, picked for today. The
+ * and orders them). Nothing new -> no strip at all (owner, 2026-12-22: the fallback felt pointless). The
  * category files are loaded only then; if that fails the pick is made from new.json; no data -> [].
  */
 export async function stripRecords(loader, index, fresh, now = Date.now(), salt = "") {
@@ -63,24 +63,8 @@ export async function stripRecords(loader, index, fresh, now = Date.now(), salt 
     const news = list.filter((r) => isNew(r, now)).sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
     return interleaveByCategory(news).slice(0, STRIP_MAX);
   }
-  const day = dayKeyOf(now);
-  const opts = { dayKey: day, salt: "seçki|" + salt, now };
-  try {
-    const keys = ((index && index.categories) || []).map((c) => c.key);
-    const lists = await Promise.all(keys.map((k) => loader.loadCategory(k)));
-    const seen = new Set();
-    const all = [];
-    for (const r of lists.flatMap(asList)) {
-      if (r && !seen.has(r.id)) {
-        seen.add(r.id);
-        all.push(r);
-      }
-    }
-    if (all.length) return dailyInterleave(all, opts).slice(0, STRIP_MAX);
-  } catch {
-    // a category file is unavailable: fall back to new.json below
-  }
-  return dailyInterleave(list, opts).slice(0, STRIP_MAX);
+  void salt; // kept for the per-visit order of a future strip variant
+  return [];
 }
 
 const views = {

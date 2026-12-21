@@ -243,17 +243,18 @@ test("exportFileName: emek-orgu-begendiklerim-<YYYY-MM-DD>.json, Istanbul day", 
 });
 
 test("categoriesHtml: strip tiles get the heart for saved items", () => {
-  const html = categoriesHtml({ categories: [] }, [rec({ id: "a" }), rec({ id: "b" })], NOW, (r) => r.id === "b");
+  const fresh = new Date(NOW - 2 * H).toISOString();
+  const html = categoriesHtml({ categories: [] }, [rec({ id: "a", addedAt: fresh }), rec({ id: "b", addedAt: fresh })], NOW, (r) => r.id === "b");
   assert.equal(html.split('class="fav"').length - 1, 1);
 });
 
 // ---------- Task 12: strip title ----------
-test("categoriesHtml: no item is new -> strip titled Bugünün seçkisi", () => {
+test("categoriesHtml: no item is new -> no strip at all", () => {
   const old = Array.from({ length: 10 }, (_, i) => rec({ id: "o:" + i }));
   const html = categoriesHtml({ categories: [] }, old, NOW);
-  assert.ok(html.includes("Bugünün seçkisi"));
+  assert.ok(!html.includes("Bugünün seçkisi"));
   assert.ok(!html.includes("Yeni gelenler"));
-  assert.equal((html.match(/href="#model-o%3A/g) || []).length, 8);
+  assert.equal((html.match(/href="#model-o%3A/g) || []).length, 0);
 });
 
 test("categoriesHtml: some new -> Yeni gelenler with only the new ones, newest first", () => {

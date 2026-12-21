@@ -23,7 +23,7 @@ class StopRavelry extends Error {
  * ends the Ravelry work early, the run then writes what it has and reports stopped=signal.
  */
 export async function collect({
-  client, fetch, dataDir, today, log = console.log, seedPages = 1, perCategoryNew = 30, sort = "date",
+  client, fetch, dataDir, today, addedAt = today, log = console.log, seedPages = 1, perCategoryNew = 30, sort = "date",
   flushEvery = 100, flushMs = 300000, now = Date.now, onFlush, signal,
 }) {
   const store = await loadStore(dataDir);
@@ -84,7 +84,7 @@ export async function collect({
       if (store.ids.has(id) || seen.has(id)) continue;
       seen.add(id);
       const pattern = await call(() => client.getPattern(hit.id));
-      const record = ravelryToRecord(pattern, key, today);
+      const record = ravelryToRecord(pattern, key, addedAt);
       if (record) {
         collected.push(record);
         taken += 1;
@@ -134,6 +134,9 @@ export async function collect({
 const DEFAULT_PER_CATEGORY = 30;
 
 /** CLI flags win over env; env wins over defaults. Pure: nothing is read from process. */
+// a valid ISO date-time, else undefined (an empty workflow input arrives as "")
+const isoOrUndefined = (v) => (v && !Number.isNaN(Date.parse(v)) ? new Date(v).toISOString() : undefined);
+
 export function parseArgs(argv, env = {}) {
   const posInt = (v) => {
     const n = Number.parseInt(v ?? "", 10);
@@ -144,6 +147,7 @@ export function parseArgs(argv, env = {}) {
     data: "site/data",
     perCategory: posInt(env.RAVELRY_PER_CATEGORY) ?? DEFAULT_PER_CATEGORY,
     sort: env.RAVELRY_SORT || "recently-popular",
+    addedAt: isoOrUndefined(env.RAVELRY_ADDED_AT),
   };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--seed") out.seed = Math.max(1, Number.parseInt(argv[++i], 10) || 1);
@@ -171,6 +175,7 @@ async function main() {
     client, fetch: globalThis.fetch, dataDir: args.data,
     today: new Date().toISOString(), seedPages: args.seed,
     perCategoryNew: args.perCategory, sort: args.sort, signal: abort.signal,
+    ...(args.addedAt ? { addedAt: args.addedAt } : {}),
   });
 }
 
