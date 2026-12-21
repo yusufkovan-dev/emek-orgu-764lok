@@ -16,6 +16,7 @@ export function createRavelryClient({
   fetch = globalThis.fetch,
   budget = 300,
   minIntervalMs = 1000,
+  retryWaitMs = 5000, // one more try after a server error (5xx); 4xx and network errors are not retried
   now = Date.now,
   sleep = (ms) => new Promise((r) => setTimeout(r, ms)),
 } = {}) {
@@ -36,9 +37,15 @@ export function createRavelryClient({
     for (const [k, v] of Object.entries(params ?? {})) {
       if (v !== undefined && v !== null && v !== '') url.searchParams.set(k, String(v));
     }
-    const res = await fetch(url.toString(), {
-      headers: { Authorization: authorization, 'User-Agent': 'EmekOrgu/1.0' },
-    });
+    const headers = { Authorization: authorization, 'User-Agent': 'EmekOrgu/1.0' };
+    let res = await fetch(url.toString(), { headers });
+    if (res.status >= 500 && left > 0) {
+      // a passing server error: wait, then the same request once more (it costs one budget unit)
+      await sleep(retryWaitMs);
+      left -= 1;
+      lastAt = now();
+      res = await fetch(url.toString(), { headers });
+    }
     if (!res.ok) throw new RavelryError(res.status);
     return res.json();
   }

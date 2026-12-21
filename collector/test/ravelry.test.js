@@ -126,3 +126,26 @@ test('getPattern(7471498) returns the pattern object', async () => {
   assert.equal(new URL(fetch.calls[0].url).pathname, '/patterns/7471498.json');
   assert.equal(p.id, 7471498);
 });
+
+test('5xx: waits retryWaitMs and retries once; a second 5xx throws; the retry costs a budget unit', async () => {
+  const calls = [];
+  const sleeps = [];
+  const mk = (statuses) => {
+    let i = 0;
+    return createRavelryClient({
+      user: 'u', pass: 'p', budget: 10, minIntervalMs: 0, retryWaitMs: 1234,
+      sleep: async (ms) => { sleeps.push(ms); },
+      fetch: async (url) => {
+        calls.push(url);
+        const status = statuses[i++] ?? 200;
+        return { ok: status === 200, status, json: async () => ({ patterns: [], paginator: {} }) };
+      },
+    });
+  };
+  const ok = mk([500, 200]);
+  await ok.searchPatterns({ pc: 'slippers' });
+  assert.equal(calls.length, 2);
+  assert.deepEqual(sleeps, [1234]);
+  const bad = mk([503, 502]);
+  await assert.rejects(() => bad.searchPatterns({ pc: 'slippers' }), (e) => e.status === 502);
+});

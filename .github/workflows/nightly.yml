@@ -14,6 +14,9 @@ on:
       sort:
         description: "Ravelry sort (recently-popular, best, popularity, date)"
         default: "recently-popular"
+      per_category:
+        description: "New records per category at most"
+        default: "30"
 
 permissions:
   contents: write
@@ -43,6 +46,7 @@ jobs:
           RAVELRY_PASS: ${{ secrets.RAVELRY_PASS }}
           RAVELRY_BUDGET: ${{ inputs.budget || 300 }}
           RAVELRY_SORT: ${{ inputs.sort || 'recently-popular' }}
+          RAVELRY_PER_CATEGORY: ${{ inputs.per_category || 30 }}
       - name: Commit data
         run: |
           if [ -n "$(git status --porcelain site/data)" ]; then
