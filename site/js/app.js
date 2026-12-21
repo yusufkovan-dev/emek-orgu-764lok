@@ -3,6 +3,7 @@
 import { createLoader } from "./data.js";
 import { openFavorites } from "./favorites.js";
 import { dailyInterleave, dailyOrder, dayKeyOf, escapeHtml, interleaveByCategory, isNew } from "./format.js";
+import { startCovers } from "./covers.js";
 import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL } from "./render.js";
 
 export const COPY = {
@@ -170,6 +171,7 @@ function boot(doc = document, win = window) {
   let lastTab = "kategoriler";
   let lastHash = "#kategoriler"; // where the model's back arrow goes: the last screen that was not a model
   let token = 0;
+  let stopCovers = () => {}; // stops the category-cover cycling; called on every route change
   // saved models; if IndexedDB is unusable the store runs in memory for this visit
   const favoritesReady = openFavorites().catch(() => openFavorites({ indexedDB: undefined }));
   const loader = createLoader({ onCacheFallback: () => (usedCache = true) });
@@ -180,6 +182,7 @@ function boot(doc = document, win = window) {
     (e) => {
       const el = e.target;
       if (!el || el.tagName !== "IMG" || el.hasAttribute("onerror")) return; // tiles carry their own handler
+      if (el.closest(".cover")) return; // live covers: covers.js preloads and skips a failed url itself
       if (el.closest(".gallery")) return; // the gallery drops a missing photo and its dot itself
       const card = doc.createElement("div");
       card.className = el.classList.contains("ph") ? "ph-empty" : "photo-fail";
@@ -204,6 +207,8 @@ function boot(doc = document, win = window) {
 
   async function render() {
     const mine = ++token;
+    stopCovers();
+    stopCovers = () => {};
     const route = parseRoute(win.location.hash);
     if (route.name !== "model") lastHash = win.location.hash || "#kategoriler";
     usedCache = false;
@@ -226,6 +231,7 @@ function boot(doc = document, win = window) {
     }
     if (mine !== token) return;
     view.scrollTop = 0;
+    if (route.name === "kategoriler") stopCovers = startCovers(view, { doc, win });
     notice.textContent = COPY.offline;
     notice.hidden = !usedCache;
   }

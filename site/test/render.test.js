@@ -289,20 +289,54 @@ test("categoriesHtml: new items from several categories take turns in the strip"
   assert.ok(at("p%3A1") < at("a%3A1") && at("a%3A1") < at("s%3A1") && at("s%3A1") < at("a%3A2") && at("a%3A2") < at("a%3A3"));
 });
 
-test("categoriesHtml: tile uses today's cover from covers, falls back to cover", () => {
-  const covers = Array.from({ length: 7 }, (_, i) => `https://c/day${i}.jpg`);
-  const d = Math.floor(Date.parse("2026-12-22T00:00:00Z") / 86400000); // Istanbul day of NOW
+const count = (html, re) => (html.match(re) || []).length;
+const tileOf = (html, key) => html.split('<a class="tile"').find((t) => t.includes(`href="#kat-${key}"`));
+
+test("categoriesHtml: a tile with 2+ covers has two img layers and the cover list", () => {
+  const covers = Array.from({ length: 6 }, (_, i) => `https://c/${i}.jpg`);
+  const html = categoriesHtml({ categories: [{ key: "lif", name: "Lif", count: 9, cover: covers[0], covers }] }, [], NOW);
+  const tile = tileOf(html, "lif");
+  assert.equal(count(tile, /<img /g), 2);
+  assert.ok(tile.includes('class="cover"'));
+  assert.ok(tile.includes("data-covers="));
+  assert.ok(tile.includes(`src="${covers[0]}"`));
+  assert.ok(!tile.includes(`src="${covers[1]}"`)); // the second layer loads later
+  assert.ok(tile.includes('class="band"')); // name band and count stay
+  assert.ok(tile.includes(">Lif<") && tile.includes("9 model"));
+  // the list round-trips through the attribute
+  const attr = tile.match(/data-covers="([^"]*)"/)[1].replace(/&quot;/g, '"');
+  assert.deepEqual(JSON.parse(attr), covers);
+});
+
+test("categoriesHtml: a tile with 1 cover, or only cover, is static; none shows the empty card", () => {
   const html = categoriesHtml(
     {
       categories: [
-        { key: "lif", name: "Lif", count: 9, cover: "https://c/old.jpg", covers },
+        { key: "lif", name: "Lif", count: 1, cover: "https://c/a.jpg", covers: ["https://c/a.jpg"] },
         { key: "sal", name: "Şal", count: 1, cover: "https://c/s.jpg" },
+        { key: "atki", name: "Atkı", count: 0, cover: null, covers: [] },
       ],
     },
     [],
     NOW,
   );
-  assert.ok(html.includes(`src="${covers[d % 7]}"`));
-  assert.ok(!html.includes("https://c/old.jpg"));
-  assert.ok(html.includes('src="https://c/s.jpg"'));
+  for (const [key, src] of [["lif", "https://c/a.jpg"], ["sal", "https://c/s.jpg"]]) {
+    const tile = tileOf(html, key);
+    assert.equal(count(tile, /<img /g), 1);
+    assert.ok(!tile.includes("data-covers"));
+    assert.ok(tile.includes(`src="${src}"`));
+  }
+  const empty = tileOf(html, "atki");
+  assert.ok(empty.includes("ph-empty") && !empty.includes("<img"));
+});
+
+test("categoriesHtml: only http(s) covers count; a bad url is dropped", () => {
+  const html = categoriesHtml(
+    { categories: [{ key: "lif", name: "Lif", count: 1, cover: "https://c/a.jpg", covers: ["https://c/a.jpg", "javascript:alert(1)"] }] },
+    [],
+    NOW,
+  );
+  const tile = tileOf(html, "lif");
+  assert.equal(count(tile, /<img /g), 1);
+  assert.ok(!tile.includes("javascript"));
 });

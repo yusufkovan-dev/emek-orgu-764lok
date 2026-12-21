@@ -1,5 +1,5 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
-import { chunk, coverFor, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText } from "./format.js";
+import { chunk, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText } from "./format.js";
 import { openViewer, isTap } from "./viewer.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
@@ -34,6 +34,13 @@ export function gridTileHtml(record, { favourite = false, now = Date.now() } = {
   return `<a class="thumb" href="#model-${encodeURIComponent(record.id)}">${photo}${badges}</a>`;
 }
 
+// http(s) cover urls of a category: its covers list, else the plain cover
+const coversOf = (c) => {
+  const ok = (u) => typeof u === "string" && /^https?:\/\//.test(u);
+  const list = Array.isArray(c && c.covers) ? [...new Set(c.covers.filter(ok))] : [];
+  return list.length ? list : ok(c && c.cover) ? [c.cover] : [];
+};
+
 /** Categories screen: strip ("Yeni gelenler" when some item is new, else "Bugünün seçkisi") then 2-column tiles. */
 export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = () => false) {
   const cats = (index && index.categories) || [];
@@ -50,11 +57,16 @@ export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = 
     : "";
   const tiles = cats
     .map((c) => {
-      const picked = coverFor(c, now);
-      const cover = typeof picked === "string" && /^https?:\/\//.test(picked) ? picked : "";
-      const ph = cover
-        ? `<img class="ph" loading="lazy" src="${escapeHtml(cover)}" alt="" ${onCoverError}>`
-        : '<div class="ph-empty"></div>';
+      const covers = coversOf(c);
+      // 2+ covers: two stacked layers the page script cross-fades; the second one gets its picture later
+      const ph =
+        covers.length >= 2
+          ? `<span class="cover" data-covers="${escapeHtml(JSON.stringify(covers))}"><img class="cv on" src="${escapeHtml(
+              covers[0]
+            )}" alt=""><img class="cv" alt="" aria-hidden="true"></span>`
+          : covers.length
+            ? `<img class="ph" loading="lazy" src="${escapeHtml(covers[0])}" alt="" ${onCoverError}>`
+            : '<div class="ph-empty"></div>';
       return `<a class="tile" href="#kat-${escapeHtml(c.key)}">${ph}<span class="band"><span class="name">${escapeHtml(
         c.name
       )}</span><span class="count">${Number(c.count) || 0} model</span></span></a>`;

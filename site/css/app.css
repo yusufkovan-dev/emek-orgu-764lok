@@ -60,6 +60,11 @@ button:focus-visible,a:focus-visible{outline:4px solid #FFFFFF;outline-offset:2p
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 16px 20px}
 .tile{background:var(--surface);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-align:left}
 .tile .ph{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--surface-2)}
+/* live covers: two stacked layers; the incoming one fades in over 600 ms on top, the outgoing one stays opaque until it is covered */
+.tile .cover{position:relative;display:block;width:100%;aspect-ratio:1/1;overflow:hidden;background:var(--surface-2)}
+.tile .cover .cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;z-index:0;transition:opacity 0s linear .6s}
+.tile .cover .cv.on{opacity:1;z-index:1;transition:opacity .6s ease}
+@media (prefers-reduced-motion:reduce){.tile .cover .cv,.tile .cover .cv.on{transition:none}}
 .tile .ph-empty{width:100%;aspect-ratio:1/1;background:linear-gradient(160deg,#2B2622 0%,#171412 100%)}
 .tile .band{background:#000;display:flex;flex-direction:column;padding:10px 12px 12px}
 .tile .name{font-size:26px;font-weight:800;color:var(--text);min-height:36px;display:flex;align-items:center;line-height:1.1}

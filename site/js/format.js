@@ -167,22 +167,9 @@ export function dailyInterleave(records, opts, order = CATEGORY_ORDER) {
   return interleaveByCategory(ordered, order);
 }
 
-// ---------- daily category covers ----------
+// ---------- live category covers ----------
 
-/** Days since 1970-01-01 of the local day in Istanbul. */
-export function dayNumber(now = Date.now()) {
-  return Math.floor(Date.parse(`${dayKeyOf(now)}T00:00:00Z`) / DAY_MS);
-}
-
-/**
- * Cover url of a category tile today: covers[dayNumber % 7] when the index carries all 7
- * (the collector places them that way), else the plain `cover`, else null.
- */
-export function coverFor(category, now = Date.now()) {
-  const covers = category?.covers;
-  if (Array.isArray(covers) && covers.length === 7) {
-    const url = covers[dayNumber(now) % 7];
-    if (typeof url === "string" && url) return url;
-  }
-  return category?.cover ?? null;
+/** Next cover in the loop of n: the last one wraps to the first. */
+export function nextCoverIndex(i, n) {
+  return (i + 1) % n;
 }
