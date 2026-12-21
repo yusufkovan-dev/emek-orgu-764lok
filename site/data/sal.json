@@ -1,5 +1,1738 @@
 [
  {
+  "id": "ravelry:1127791",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Orla Sideways Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "beden": "18 x 70 inches approx",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023510/IMG_5661_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023496/IMG_5657_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023503/IMG_5664_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023504/IMG_5666_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023502/IMG_5665_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023511/IMG_5663_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023498/IMG_5662_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023507/IMG_5660_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023508/IMG_5659_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023509/IMG_5658_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023494/IMG_5656_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023495/IMG_5655_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023497/IMG_5654_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023493/IMG_5653_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023501/IMG_5652_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023499/IMG_5651_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023506/IMG_5650_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023505/IMG_5649_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/clare86/776023500/IMG_5648_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/orla-sideways-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7381834",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Forester Duo Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm tığ",
+   "ipAdi": "Scheepjes Whirl",
+   "beden": "Any size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024977740/IMG_7189__1__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967098/Forester_Duo_Shawl__11__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967079/Forester_Duo_Shawl__4__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024977447/IMG_7110_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967071/Forester_Duo_Shawl__13__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967060/Forester_Duo_Shawl__7__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967082/Forester_Duo_Shawl__6__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967040/Forester_Duo_Shawl__14__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967048/Forester_Duo_Shawl__8__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967049/Forester_Duo_Shawl__5__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967088/Forester_Duo_Shawl__3__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024967091/Forester_Duo_Shawl__12__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024970081/Forester_Duo_Shawl__9__medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024977448/IMG_7114_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/1024977449/IMG_7113_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/NekoSakura2/1053719245/foresterDuo_eme1m_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/NekoSakura2/1025779876/foresterDuo4_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/forester-duo-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7586419",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "The Ligna Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "YarnArt Mohair trendy",
+   "beden": "one size",
+   "ozellikler": [
+    "Yetişkin",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Loopellebyseda/1190502475/WhatsApp_Image_2026-12-21_at_07.46.46_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Loopellebyseda/1190500948/WhatsApp_Image_2026-12-20_at_13.59.59_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Loopellebyseda/1190500946/WhatsApp_Image_2026-12-20_at_13.26.03__1__medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Loopellebyseda/1190501201/WhatsApp_Image_2026-12-18_at_22.02.53__6__medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Loopellebyseda/1190500950/WhatsApp_Image_2026-12-20_at_13.26.03_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Loopellebyseda/1190500951/WhatsApp_Image_2026-12-20_at_14.01.49_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/the-ligna-scarf",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7552156",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "MKAL 2026: Color Kaleidoscope Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1183937340/Color_Kaleidoscope_Shawl_33_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1183937337/Color_Kaleidoscope_Shawl_43_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1183937446/Color_Kaleidoscope_Shawl_15_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1183937445/Color_Kaleidoscope_Shawl_21_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1183937397/Color_Kaleidoscope_Shawl_78_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1183937399/Color_Kaleidoscope_Shawl_86_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876677/0E2A9741_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876441/0E2A9667_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HipHipBarbaKnit/1176050413/IMG_7065_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mabuli/1178560017/IMG_3207_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RiotousAssembly/1176070042/IMG_6598_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DianeDukeKnits/1176040483/IMG_9964_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BubblegirlKnits/1176053664/DSC_9091_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PinkQueenYarns/1176046700/IMG_3834_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BubblegirlKnits/1176053119/DSC_9067_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BubblegirlKnits/1176051833/DSC_9079_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876517/0E2A9681_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876532/0E2A9683_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876313/0E2A9629_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876605/0E2A9694_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876389/0E2A9650_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/1177953680/IMG_1006_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876261/0E2A9586_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876664/0E2A9720_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1178876482/0E2A9673_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1177819848/HKAL_2026_Promo_8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1163172935/kaleidoscope-square-text_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mkal-2026-color-kaleidoscope-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7457148",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mystery MusiKAL",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "ipAdi": "West Wool Hex",
+   "zorluk": 3,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134403/Mystery_MusiKAL_1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134374/Mystery_MusiKAL_15_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134399/Mystery_MusiKAL_9_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RiotousAssembly/1096582749/IMG_3769_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BubblegirlKnits/1096598244/DSC_6396_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RiotousAssembly/1096583649/IMG_3847_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UrsaliaStudio/1097646019/Capture_decran__le_2025-10-27_a_22.10.44_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BubblegirlKnits/1096598245/DSC_6394_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134405/Mystery_MusiKAL_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134370/Mystery_MusiKAL_37_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134419/Mystery_MusiKAL_6_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134369/Mystery_MusiKAL_38_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134375/Mystery_MusiKAL_51_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134371/Mystery_MusiKAL_42_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134392/Mystery_MusiKAL_49_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134401/Mystery_MusiKAL_41_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134395/Mystery_MusiKAL_19_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134384/Mystery_MusiKAL_26_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134376/Mystery_MusiKAL_21_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134402/Mystery_MusiKAL_24_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134379/Mystery_MusiKAL_35_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134406/Mystery_MusiKAL_30_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134380/Mystery_MusiKAL_12_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134377/Mystery_MusiKAL_7_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1098134411/Mystery_MusiKAL_3_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1086812135/775315804-mkal-2025-no-text-square__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1086409815/West_Wool_Hex_65_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mystery-musikal",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7307000",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Pretty Peaceful Pashmina",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Kalın",
+   "tigSis": "12.0 mm tığ",
+   "ipAdi": "Caron Colorama Halo Perfect Phasing",
+   "beden": "24” wide, 74” long (61 by 188 cm)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çift taraflı",
+    "Dikişli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PrettyPeaceful/969679855/IMG_3924_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PrettyPeaceful/969679856/IMG_3919_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/iamtheyarnchik/980739497/20240302_153509_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PrettyPeaceful/969679854/IMG_3925_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PrettyPeaceful/969679853/IMG_3917_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PrettyPeaceful/969680024/IMG_3872_medium2.heic"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jrw114/1052879552/20250307_113952_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/pretty-peaceful-pashmina",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7365317",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Ethereal Gradient Ruana",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm tığ",
+   "ipAdi": "Caron Cloud Cakes Perfect Phasing",
+   "beden": "One size fits all.",
+   "zorluk": 1,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yarnspirations/1010210181/CAC0826-37016M_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yarnspirations/1010210108/CAC0826-37016M-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yarnspirations/1010210150/CAC0826-37016M-2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ethereal-gradient-ruana",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1189783",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Count My Blessings Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "One size fits most adult women",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Dantelli",
+    "Çift taraflı",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OMGrannySquare/817575340/Picture1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OMGrannySquare/819381524/20211112_173352_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OMGrannySquare/817575342/20211021_130724_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OMGrannySquare/817575346/20211021_115705_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OMGrannySquare/817575689/Picture1a_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/count-my-blessings-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:990288",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Just Feel Festive Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "beden": "one size",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799770/7DA6E6A2-C5EE-4174-BDFB-EE4D40B1F3FF_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799758/8DAC8186-A834-4F58-B737-51671C252013_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799766/A682C054-53D0-4290-8A05-C41DB435C196_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799751/68B34F23-31EA-4DD8-97E9-24C6AAC92443_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799753/B36FA29A-7A20-4898-9435-4498F3F5F366_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799769/577E1FF9-730C-4F75-8FF1-EDE452FC7CBE_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799754/6AB014DF-9955-429E-B16D-A8C0D5FB5D63_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadiratani/671799752/19190AC1-CA28-45AE-B9EA-263D7E37A323_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/just-feel-festive-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1054905",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Scout Kerchief",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Knit Picks Stroll Fingering",
+   "beden": "One size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770518/scout_pink_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770618/woodsandwool_scoutkerchief_344-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770608/woodsandwool_scoutkerchief_945_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770603/woodsandwool_scoutkerchief_949_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770519/scout_blue_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770605/woodsandwool_scoutkerchief_162_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770616/woodsandwool_scoutkerchief_557_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770611/woodsandwool_scoutkerchief_484_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770604/woodsandwool_scoutkerchief_379_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770602/woodsandwool_scoutkerchief_243_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoodsandWool/719770607/woodsandwool_scoutkerchief_588_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/scout-kerchief",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1121416",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Red Clover",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Life in the Long Grass Fine Sock",
+   "zorluk": 1,
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/771187059/red_clover_shawl_1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/771187150/red_clover_shawl_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/771190873/red_clover_shawl_8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/771190010/red_clover_shawl_6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/771189844/red_clover_shawl_5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/771188901/red_clover_shawl_4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/771187808/red_clover_shawl_3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/red-clover-4",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1290601",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "JasmineTea Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm tığ",
+   "ipAdi": "Hobbii Rainbow Cotton 8/4",
+   "beden": "One size fits all",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dokulu",
+    "Tek parça",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773269/20221119_104521_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773277/20221119_110117_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773287/20221119_105000_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773285/20221119_110411_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773291/20221119_104421_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773286/20221119_104326_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773280/20221119_104318_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773283/20221119_104950_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773276/20221119_104806_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773275/20221119_104743_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773273/20221119_104733_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773272/20221119_104532_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Redteapotatelier/888773547/jasmineexample_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/jasminetea-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:935990",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Such Simple Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Lion Brand Mandala",
+   "beden": "65cm/25.5” height and 165cm/65” wide",
+   "zorluk": 1,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/914321800/Such_Simple_Shawl_kopie_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PrismaticTurnip/942832323/20230901_163021_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/914321549/Such_Simple_Shawl_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/630674894/Ravelry_Such_Simple_Shawl3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/630672997/groot_horizontaal_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/630673004/karla_witte_muur_lang_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/630672991/karla_oorbel_lang_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/630673001/karla_snor_lang_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WilmaWestenberg/630672993/mandala_yarn_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/such-simple-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7454737",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Westbury Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "ipAdi": "Lion Brand Basic Stitch Anti-Pilling",
+   "zorluk": 1,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EllensCrochet8287/1083313529/IMG_3179_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EllensCrochet8287/1083313528/IMG_3176_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/westbury-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:955232",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Simple Summertime Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Lion Brand Shawl in a Ball (Metallics)",
+   "beden": "Wingspan 60 inches X 31 inches height",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RhonddaM/643485991/SimpleSummertimeShawlOombawkaDesignCrochet2019_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Kateperc/1118231126/Messenger_creation_DC6FA717-BB2F-4B70-AF09-46C5B674FD45_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tlscrochet/1123348286/20260210_132335_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Kateperc/1114641482/att.YG_Qy0xjpYPpYVa90fS3u5ov3v83bsWle27yKTdzDzk_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RhonddaM/643485982/SimpleSummertimeShawlFreePatternOombawkaDesignCrochet2019_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RhonddaM/643485989/SimpleSummertimeShawlFreeCrochetPatternOombawkaDesignCrochet2019_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mariashantverk/950680386/20231014_120827_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RhonddaM/643485988/Simple_Summertime_Shawl_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tlscrochet/1074865620/2025-07-02_13.22.45-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RhonddaM/643485984/One_Skein_Simple_Summertime_Shawl_Pattern_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/simple-summertime-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7327084",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "New Orleans Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Lion Brand Mandala",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yukarıdan aşağı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Anniecarraway/984379023/IMG_9659_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Anniecarraway/984379024/IMG_9647_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Anniecarraway/984379176/IMG_9654_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Anniecarraway/984379025/IMG_9667_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Anniecarraway/984379021/IMG_9671_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Anniecarraway/984379022/IMG_9662_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Anniecarraway/984379040/Spirit_Chevron_Shawl__16__medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/new-orleans-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7443638",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Arches Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.5 mm tığ",
+   "ipAdi": "Wild Atlantic Yarns Niamh 4ply",
+   "beden": "Adjustable",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Çift taraflı",
+    "Dokulu",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1075110836/Annelise_Waldbilder_ElisabethGrindmayer-0922_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Tiniestlily/1080825796/IMG_8965_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1071378354/DSCF5998_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/thyme/1064360263/IMG_4460_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1071378153/Annelise_Waldbilder_ElisabethGrindmayer-0819_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1071378359/DSCF5965_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/thyme/1064360266/IMG_4463_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1071378353/DSCF5958_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/fiddlestick/1074072846/IMG_5611_-_Copy_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JudithH/1075057338/IMG_0696_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1071378152/Annelise_Waldbilder_ElisabethGrindmayer-0821_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1062968492/Arches_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1075110834/Annelise_Waldbilder_ElisabethGrindmayer-0913_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LittleGreenDragon/1075112263/Untitled_design_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/arches-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1355609",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Fading Shells Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.5 mm tığ",
+   "ipAdi": "Caron Colorama Halo Perfect Phasing",
+   "beden": "37\" deep, 59\" wide",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yarnspirations/939975124/Untitled-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yarnspirations/939975126/Untitled-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yarnspirations/939975123/Untitled-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yarnspirations/939975125/Untitled-4_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fading-shells-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7472622",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "One Love Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "madelinetosh Tosh Merino Light",
+   "beden": "One size",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695032/DSC06439_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695030/DSC06447_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695031/DSC06451_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695038/DSC06449_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695052/DSC06455_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695029/DSC06448_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695033/DSC06444_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1108695040/DSC06458_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1103857708/DSC06433_copy_4_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/one-love-shawl-2",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1235469",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Diamond Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Cotton Kings Sultan Deluxe",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/isabel-julie/850711642/unnamed-2-528x528_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Hobbii/852056389/unnamed-3-512x512_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Hobbii/852056390/unnamed-4-465x465_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/diamond-shawl-18",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7341243",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Moonwalk",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Malabrigo Yarn Rios",
+   "beden": "one size, easily adjustable",
+   "zorluk": 1,
+   "ozellikler": [
+    "Lastik örgü",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1114389453/Moonwalk-005_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994607447/Moonwalk_shawl_FP_V0_English_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994613580/003_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994607525/Dsh0012_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994607941/TWOCOLOR_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994607527/1713188230605_01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994613579/002_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994613577/001_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994612904/1715853473859_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/994607524/diamond-002_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1114389452/Moonwalk-004_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1114389451/Moonwalk-001a_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/moonwalk-2",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7441622",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Ventus Mesh Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.5 mm tığ",
+   "ipAdi": "Explorer Knits + Fibers Rockies DK",
+   "beden": "One size and Custom Sizes",
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/taraleebriggs/1073769002/IMG_3207_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bookwormjo/1073653141/IMG_20250625_200719_848_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SarahE-Crochets/1073116726/IMG_8282_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Julesz6619/1064109114/IMG_9736_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/taraleebriggs/1073769005/IMG_3212_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/taraleebriggs/1073769006/IMG_3223_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/taraleebriggs/1073769004/IMG_3232_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/taraleebriggs/1073769008/IMG_3216_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/NataliaRomanova/1073603730/IMG_5781_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ventus-mesh-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1302222",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Green Olive",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "La Bien Aimée Merino Singles",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yukarıdan aşağı",
+    "Dantelli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/899241293/green_olive_lace_shawl_4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/899241407/green_olive_lace_shawl_sq_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/899241367/green_olive_lace_shawl_5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/899241245/green_olive_lace_shawl_3a_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/899241223/green_olive_lace_shawl_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnieDcrochet/899241199/green_olive_lace_shawl_1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/green-olive-3",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7586170",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Knit Shawl Gingham",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Garnstudio DROPS Alpaca",
+   "ozellikler": [
+    "Çift taraflı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276479/p334-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190277225/p334-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276471/p334-4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276638/p334-20_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276478/p334-9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276484/p334-12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276476/p334-8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276637/p334-19_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276636/p334-18_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276485/p334-11_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276490/p334-15_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276486/p334-14_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276474/p334-13_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276470/p334-6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276475/p334-5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276635/p334-17_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190297776/p334-23_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lyjolelijo/1190276472/p334-2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/knit-shawl-gingham",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7439100",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Viola Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Cotton Kings Sultan Gradient",
+   "beden": "One-size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1071662474/20250509_084154_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1071662559/20250509_075644_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1071662554/20250509_084019_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1071662538/20250509_075617_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1071662560/20250509_084038_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1133491492/20260325_165015_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1133491490/20260325_165951_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1133491489/20260325_165503_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1133491488/20260325_164741_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1133491495/20260325_170228_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1133491503/20260325_165211_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TalesofTwigsTwine/1133491491/20260325_170333_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/viola-shawl-2",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7386931",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Granny's Organic Triangle",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Barker Wool Silky Solo",
+   "beden": "S, L",
+   "ozellikler": [
+    "Tek parça",
+    "Yukarıdan aşağı",
+    "Granny kare",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DawnBarker/1028860189/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DawnBarker/1028860187/upload_medium2"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/grannys-organic-triangle",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1231456",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Spring Reverie Triangle Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "YarnArt Flowers",
+   "beden": "Height - 79 cm (31,1 in),  Width - 164 cm (64,5 in)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KristinesCro/848274864/IMG_0783_edited_-_kopija_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KristinesCro/848274865/IMG_0840_edited_-_kopija_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KristinesCro/848274986/IMG_0780_edited_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KristinesCro/848274984/IMG_20220324_122432_632_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/spring-reverie-triangle-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:1271484",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Nova Hooded Triangle Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Hayfield Bonus Aran with Wool",
+   "beden": "one size fits all",
+   "zorluk": 2,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Dokulu",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/875835220/IMG_20220831_160112369_HDR_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/872385234/IMG_20220803_172445497_PORTRAIT_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/872385423/IMG_20220813_172716484_PORTRAIT-01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/872385222/FrankieKateWIP_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nanaleana/897732345/20221222_082034_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/875835221/IMG_20220831_160022542_HDR_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Swelling/898873062/A031C1FF-CE11-45FD-8C0C-6664E1CABFE3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/875835223/IMG_20220831_160122383_HDR_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/872385410/IMG_20220813_172826350_PORTRAIT-01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/872385397/IMG_20220813_172811782_PORTRAIT_2-01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/872385485/IMG_20220803_172445497_PORTRAIT-01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FrankieKate/872385477/IMG_20220803_172436859_PORTRAIT-01_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/nova-hooded-triangle-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7567255",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Open Up Mystery Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Malabrigo Yarn Sock",
+   "beden": "One size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1175476352/DSC07635-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1175476438/DSC07635_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1175476432/DSC07635_copy-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1175476434/DSC07635_copy-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1175476431/Copia_de_DSC07635_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1175476436/Copia_de_DSC07635_copy_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jojilocat/1175476430/Copia_de_DSC07635_copy_2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/open-up-mystery-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7365775",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Go Go Dynamo Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Walk Collection Cottage Merino",
+   "zorluk": 2,
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/evisong/1024780215/Go_Go_Dynamo_Shawl_27_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BubblegirlKnits/1023360417/DSC_4880_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BubblegirlKnits/1023360071/DSC_4845_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/evisong/1024780069/IMG_9610_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/evisong/1024780214/Go_Go_Dynamo_Shawl_13_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1024933076/Go_Go_Dynamo_Shawl_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/evisong/1024780213/Go_Go_Dynamo_Shawl_11_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1024933088/Go_Go_Dynamo_Shawl_10_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1024933121/Go_Go_Dynamo_Shawl_21_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1024933113/Go_Go_Dynamo_Shawl_16_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/evisong/1024780216/Go_Go_Dynamo_Shawl_23_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/evisong/1024780212/Go_Go_Dynamo_Shawl_12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1024933163/IMG_9719_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1024933159/IMG_9777_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1012519275/go-go-dynamo-pdf_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1013481956/mohain-dare-01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1013482074/MKAL_2024_-_WALK_x_Glowhair_1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/go-go-dynamo-shawl",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
   "id": "ravelry:7586574",
   "source": "ravelry",
   "categories": [

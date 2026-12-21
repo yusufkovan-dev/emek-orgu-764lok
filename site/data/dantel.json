@@ -1,5 +1,1215 @@
 [
  {
+  "id": "ravelry:390",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Spiralen",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür",
+    "Tek parça",
+    "Dikişsiz"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lillybean/18458372/100_1322_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mintyrae/565897286/1414535009_d3b298c333_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/5/6/2561932348/2561932348.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/spiralen",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:798246",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Frozen Lotus",
+  "labels": {
+   "teknik": "Tığ",
+   "tigSis": "2.0 mm tığ",
+   "ipAdi": "Scheepjes Catona",
+   "zorluk": 2,
+   "ozellikler": [
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/489393107/IMG_7154_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/489393109/IMG_7159_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/489393111/IMG_7157_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/489393120/IMG_8143_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Photonella/521434854/797f_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hieke/491820231/IMG_2752_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RoadRash/539209722/43731978202_301be9a3b7_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Loyal2One/500958779/C691C629-F11F-4BD9-AC39-11B7C74763F6_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Shadowmiste/500214905/IMG_20180202_135622_kindlephoto-27522751_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/489393104/25299057_10213071600318409_7781487175827591049_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/489393105/24991230_10155860561710675_4613761331090923609_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MijoCrochet/489393112/IMG_9050_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/carseakat/489591774/P1030080_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/frozen-lotus",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:12491",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mønster til Fanødug",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yarnfanatic16/307619748/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittyHaven/523161571/443935934_063bda0575_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittyHaven/523199327/443935986_5307965cb6_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mnster-til-fandug",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:18540",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Doily with Spiral",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "tigSis": "2.25 mm şiş",
+   "ipAdi": "Novita Virkkauslanka",
+   "beden": "60 cm diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CoonPrairie/361102620/image_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Talsu/523839464/2722768796_66cfe5ea14_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/quilterkat/563201654/1138660775_f3a0e0f0eb_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Talsu/523839486/2722768786_85dd6240ac_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/elocin/201398173/IMG_4717__Medium__medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/4/6/6/4669913566/4669913566.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/2/4/2240145564/2240145564.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/doily-with-spiral",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:16981",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Plastic Doily",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.5 mm şiş",
+   "ipAdi": "DMC Cébélia 10",
+   "beden": "18 inches in diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BJLaValle/111182273/so-called_plastic_doily_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/0/9/2094172954/2094172954.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BJLaValle/111182339/DSC02587_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/3/4/2349793127/2349793127.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/plastic-doily",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:18539",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Heirloom Doily",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.25 mm şiş",
+   "ipAdi": "Aunt Lydia's Classic 10 Crochet Thread",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/rubycanyon/68227946/snella_doily_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/quilterkat/565928796/1053613603_8284812a2d_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lucciola/581183232/2745435172_945cda9c2e_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/heirloom-doily-3",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:5248",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Primrose",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JenniferMW/561961901/548091423_a7b430f04f_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/primrose",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:18210",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Thistle Design 'Balmoral'",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "Crochet Cotton No. 50 or 60",
+   "beden": "Coffee Cloth- 32\" (81 cm) diameter",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Columbiabear/4535282/Thistle_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/1/2/2/1223597260/1223597260.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OceanKnitter/234415181/20140526_120510_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittingnanny/75622988/pics_012_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Joelle/170952738/Chardon2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/thistle-design-balmoral",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:751",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Brüssel",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.0 mm şiş",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/5/5/3555625363/3555625363.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Susann/561371849/462746049_35c34b2444_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/1/8/2182875081/2182875081.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/brussel-2",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7046",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Valentine Design",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "tigSis": "2.5 mm şiş",
+   "ipAdi": "Crochet Cotton #50",
+   "beden": "Large Doily- 12\" (30 cm) diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kumi514/152198311/valentine_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mixnuts/145598825/kh01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Cannafan/7483245/Valentine_doily_close_up_v2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/5/6/3562101470/3562101470.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ayarabi/58357400/knitting3-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitchickmelly/580409625/1466621555_2967507044_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/valentine-design",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7367696",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Easy Short-row Mat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Lana Grossa Meilenweit 100 Cotone Vegano",
+   "beden": "NA",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yrl/1014312226/IMG_7739_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yrl/1014312225/IMG_7740_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yrl/1014312229/IMG_7741_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yrl/1014312228/IMG_7733_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yrl/1014312227/IMG_7734_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/easy-short-row-mat",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:20017",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Lydika",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.0 mm şiş",
+   "ipAdi": "Schoeller+Stahl Manuela N° 15 ",
+   "zorluk": 4,
+   "ozellikler": [
+    "Yuvarlak örülür",
+    "Dantelli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marialh/230483268/lydika4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TiaJudy/135440082/P6070007_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitchickmelly/524078359/3431910_large_medium2.jpg_AWSAccessKeyId_AKIAII4IEPMEA4LZ2I4Q_Expires_1527136825_Signature_5udR_2B_2FHo6_2B2rciAK1TQfQ6plak4_3D"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/lydika",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:17211",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Hemlock Ring Doily #7556",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "Coats Opera 20 ",
+   "beden": "15\" diameter / 19\" / 6.75\"",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mairi/572135415/2088561737_b0edd2195e_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jardee/573249489/2461184673_a6eaf05a73_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/hemlock-ring-doily-7556",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:16326",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Swirl Leaf Doily - Saturn",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "ipAdi": "Clark's Big Ball 3 Cord Crochet 30",
+   "beden": "14-3/4\" diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bizzimomma/92173794/2012-02-07_10-48-58_237_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittwitch/4564493/DSCN1531_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/swirl-leaf-doily---saturn",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:17885",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Lille Rund Serviet",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mintyrae/578603581/1415569776_b9ff651395_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/rememberiloveu/77459974/SAM_0764_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/6/8/2685303813/2685303813.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/alwen/296366297/TinyFiligraneStar02_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nurseknitter05/6706090/P1150009_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/lille-rund-serviet",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:8690",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Ida",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lillybean/18460725/100_1330_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Bonia1/416974616/100_0213_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/IknowJack/379919647/image_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Ddkamp/410402936/IMG_20161104_151457_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/YanTanTethera/522831676/577344071_d7b6ccaff4_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ida",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:9754",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Daffodil Design",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "Crochet Cotton No. 60",
+   "beden": "38\" (97 cm) diameter",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitchickmelly/568967264/2309926794_cbc3a0dea7_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/almarotty/131836881/P1040203_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/3/9/2398659838/2398659838.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/minihunting/565220180/1660073957_dfb62e82eb_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/daffodil-design",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:3515",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Azalea Design",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.5 mm şiş",
+   "ipAdi": "Crochet Cotton #40",
+   "beden": "Centerpiece- 16\" (41 cm) diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/2/3/3235542067/3235542067.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/evitek/619082890/4ACC6EBD-BA0F-49F3-8F5D-EE5F409C162B_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/5/7/2574850393/2574850393.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/6/9/3690608896/3690608896.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/4/9/349065701/349065701.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/4/1/5/4153508823/4153508823.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yarntroll/1753410/ravelryazalea5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/1/3/2130145310/2130145310.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/9/3/3931378551/3931378551.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/azalea-design",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:15723",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Starry Night Doily #7574",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.25 mm şiş",
+   "ipAdi": "J&P Coats Knit-Cro-Sheen 10",
+   "beden": "9\" (23 cm) diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/pomona/457525210/IMG_7163_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AlexisLayton/45494251/lacedoily2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/beadntat/528187212/3257517364_e6fda096e1_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/starry-night-doily-7574",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:5118",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mommes Lysedug",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/4/6/2460576792/2460576792.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/junepot/566196858/1454888167_4f7486f378_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/4/4/7/4478412509/4478412509.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/6/2/3628834351/3628834351.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/0/9/3099397556/3099397556.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mommes-lysedug",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:4488",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Flacon",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/5/4/2548129486/2548129486.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sucrochet/241564415/WP_20140713_004_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/snailspirals/566154231/1582644065_4d984a9f29_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/flacon",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:9494",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Cobweb Doily",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "Jamieson & Smith 100% Pure Cobweb Lace",
+   "beden": "17\" in diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KristinaS/26048046/done0072_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nita72/454936072/19379262_103382826957220_2540270312868544512_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/4/6/7/4673013300/4673013300.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/libraryknitr/569601416/439117797_886925251b_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cobweb-doily",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:15052",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Primula Design",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "Crochet Cotton #60",
+   "beden": "22\" (56 cm) diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/solaris/97894876/primula_1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/prairiesarah/382829120/IMG_20160626_100536_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TrainKnitterinAus/182446857/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lulu54/15607832/DSCF0017_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/3/6/2360791076/2360791076.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/primula-design",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:4364",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Påfuglehale",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "1.75 mm şiş",
+   "ipAdi": "DMC Cébélia 20",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lukyone/77994502/DSCN1310_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ermabom/10128196/Peacock_Tail_1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/3/9/2395115951/2395115951.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/pafuglehale",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:9367",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Sterndolde (Stor Rund Dug)",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/elocin/11309169/DSC_0960__Medium__medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/uploads/albee01/45368555/Stor_Rund_Dug_small_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lankakomero/565935763/1756688353_b8ad386dc5_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/4/9/3/4933328019/4933328019.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/6/1/6/6166787565/6166787565.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sterndolde-stor-rund-dug",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:13774",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Karen",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "ipAdi": "DMC Babylo 30",
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Pitsisukka/8536648/1241077961_img-d41d8cd98f00b204e9800998ecf8427e_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Pitsisukka/8536693/1241077904_img-d41d8cd98f00b204e9800998ecf8427e_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/karen",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:13773",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Chrysantheme",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "DMC Cordonnet Spécial 40",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/popokichi/329449211/IMG_2259_R_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/7/5/3754817202/3754817202.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/8/7/2874449010/2874449010.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/0/4/3049274229/3049274229.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/chrysantheme",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:797501",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Daisy",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.0 mm tığ",
+   "ipAdi": "Artiste 100% Mercerized Egyptian Cotton #10 Crochet Thread",
+   "beden": "15-inches / 38 cm",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dokulu",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cgsf/972100529/01r-logo_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cgsf/972100526/02r-logo_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cgsf/972100527/06r-logo_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cgsf/972100533/04r-logo_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cgsf/972100528/05r-logo_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cgsf/972129597/preview_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/IrinaKogotkova/492745767/IMG_0531_IK_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yoyingers/488763467/4C64DDA5-932B-4D7A-8A19-514080E0B64C_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cgsf/489872599/10r_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RyansMommy87/497050370/PhotoGrid_1516406563492_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/IrinaKogotkova/492745776/IMG_0370_IK_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/daisy-76",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:7377840",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Here Comes the Sun",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Knit Picks Brava 500",
+   "beden": "Huge/Doily",
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/marydear/1008720667/HereComesTheSun_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BreezyHDK/1159579735/file0_medium2"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/here-comes-the-sun-16",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
+  "id": "ravelry:13491",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Egeblad",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/5/0/2507529047/2507529047.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/agasi/224314577/DSC_0049_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/5/1/3513450930/3513450930.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/2/7/2274053124/2274053124.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/morforfo/106240448/DSC_6315_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheaTurnip/1613293/egeblad_fo_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/6/9/3690319737/3690319737.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tuckersmom/14380079/Doily_Black_N_White_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Dipsy/565833999/1813267427_23b1535353_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bewilderbeast/563193446/1341729649_64cb712007_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/egeblad",
+  "addedAt": "2026-12-21T22:46:20.349Z"
+ },
+ {
   "id": "ravelry:747066",
   "source": "ravelry",
   "categories": [
