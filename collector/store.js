@@ -65,7 +65,9 @@ const time = (record) => {
 };
 
 /** Stable sort, newest addedAt first. */
-const newestFirst = (list) => [...list].sort((a, b) => time(b) - time(a));
+// equal times (a whole seed shares one) fall back to an id hash: a stable mix instead of one query's batch in a row
+const idHash = (r) => { let h = 2166136261; for (const c of String(r.id)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+const newestFirst = (list) => [...list].sort((a, b) => time(b) - time(a) || idHash(a) - idHash(b));
 
 export async function loadStore(dir) {
   const byCategory = new Map();

@@ -4,7 +4,7 @@ import { createLoader } from "./data.js";
 import { openFavorites } from "./favorites.js";
 import { dailyInterleave, dailyOrder, dayKeyOf, escapeHtml, interleaveByCategory, isNew } from "./format.js";
 import { startCovers } from "./covers.js";
-import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL } from "./render.js";
+import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL, tileErrorStep, retryUrl } from "./render.js";
 
 export const COPY = {
   offline: "İnternet yok, son liste gösteriliyor.",
@@ -181,9 +181,16 @@ function boot(doc = document, win = window) {
     "error",
     (e) => {
       const el = e.target;
-      if (!el || el.tagName !== "IMG" || el.hasAttribute("onerror")) return; // tiles carry their own handler
+      if (!el || el.tagName !== "IMG") return;
       if (el.closest(".cover")) return; // live covers: covers.js preloads and skips a failed url itself
       if (el.closest(".gallery")) return; // the gallery drops a missing photo and its dot itself
+      const src0 = el.dataset.src;
+      if (src0 && tileErrorStep(el) === "retry") {
+        // a dropped lazy load on a mobile network: try the same photo again after a pause
+        const n = Number(el.dataset.retry);
+        win.setTimeout(() => { if (el.isConnected) el.src = retryUrl(src0, n); }, 700 * n);
+        return;
+      }
       const card = doc.createElement("div");
       card.className = el.classList.contains("ph") ? "ph-empty" : "photo-fail";
       if (card.className === "photo-fail") card.textContent = COPY.photoFail;

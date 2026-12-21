@@ -69,7 +69,7 @@ test("mergeRecords adds to every category and skips known ids", async () => {
   });
 });
 
-test("mergeRecords orders newest first, ties keep insertion order, new before old on ties", async () => {
+test("mergeRecords orders newest first; ties are grouped by time (id-hash order inside a tie)", async () => {
   await withDir(async (dir) => {
     const store = await loadStore(dir);
     mergeRecords(store, [rec("a:1", ["atki"], "2026-12-20T00:00:00.000Z")], TODAY);
@@ -83,7 +83,10 @@ test("mergeRecords orders newest first, ties keep insertion order, new before ol
       ],
       TODAY,
     );
-    assert.deepEqual(store.byCategory.get("atki").map((r) => r.id), ["a:5", "a:2", "a:3", "a:4", "a:1"]);
+    const ids = store.byCategory.get("atki").map((r) => r.id);
+    assert.equal(ids[0], "a:5");
+    assert.deepEqual(ids.slice(1, 3).sort(), ["a:2", "a:3"]);
+    assert.deepEqual(ids.slice(3).sort(), ["a:1", "a:4"]);
   });
 });
 
@@ -396,5 +399,20 @@ test("a failed write leaves the old file whole and no temp file behind", async (
     assert.deepEqual((await fs.readdir(dir)).filter((f) => f.endsWith(".tmp")), []);
     JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8")); // still parses
     assert.ok(before.includes("mimuu:1"));
+  });
+});
+
+test("records with the same addedAt come out in an id-dependent order, whatever order they went in", async () => {
+  await withDir(async (dir) => {
+    const ids = ["a:1", "a:2", "a:3", "a:4", "a:5", "a:6"];
+    const t = "2026-12-20T00:00:00.000Z";
+    const s1 = await loadStore(dir);
+    mergeRecords(s1, ids.map((id) => rec(id, ["atki"], t)), TODAY);
+    const s2 = await loadStore(dir);
+    mergeRecords(s2, [...ids].reverse().map((id) => rec(id, ["atki"], t)), TODAY);
+    const o1 = s1.byCategory.get("atki").map((r) => r.id);
+    const o2 = s2.byCategory.get("atki").map((r) => r.id);
+    assert.deepEqual(o1, o2);
+    assert.notDeepEqual(o1, ids);
   });
 });

@@ -12,8 +12,21 @@ const HEART_PATH = "M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7.
 const HEART_FILLED = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${HEART_PATH}"/></svg>`;
 
 const failCard = `<div class="photo-fail">${PHOTO_FAIL}</div>`;
-// a photo that will not open becomes the dark card and the tile stays in the grid
-const onTileError = `onerror="if(this.parentNode)this.outerHTML='${failCard.replace(/"/g, "&quot;")}'"`;
+/**
+ * A tile photo that failed to load: the first two times the answer is "retry" (the caller reloads it
+ * after a pause: mobile networks drop lazy images on fast scrolls), the third time "fail" (the card).
+ * Keeps the count on img.dataset.retry.
+ */
+export function tileErrorStep(img, maxRetries = 2) {
+  const n = Number(img.dataset.retry || 0);
+  if (n >= maxRetries) return "fail";
+  img.dataset.retry = String(n + 1);
+  return "retry";
+}
+/** The url to reload a failed photo from: the original plus a cache-busting r=<n>. */
+export function retryUrl(url, n) {
+  return url + (url.includes("?") ? "&" : "?") + "r=" + n;
+}
 const onCoverError = `onerror="if(this.parentNode)this.outerHTML='<div class=&quot;ph-empty&quot;></div>'"`;
 
 const coverUrl = (r) => {
@@ -25,7 +38,7 @@ const coverUrl = (r) => {
 export function gridTileHtml(record, { favourite = false, now = Date.now() } = {}) {
   const url = coverUrl(record);
   const photo = url
-    ? `<img loading="lazy" src="${escapeHtml(url)}" alt="" ${onTileError}>`
+    ? `<img loading="lazy" src="${escapeHtml(url)}" data-src="${escapeHtml(url)}" alt="">`
     : failCard;
   const badges =
     (isNew(record, now) ? '<span class="new">YENİ</span>' : "") +

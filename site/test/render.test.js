@@ -2,8 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   gridTileHtml, categoriesHtml, gridHtml, renderGrid, renderCategories,
-  detailRowsHtml, galleryHtml, exportFileName, renderModel,
-} from "../js/render.js";
+  detailRowsHtml, galleryHtml, exportFileName, renderModel, tileErrorStep, retryUrl } from "../js/render.js";
 
 const NOW = Date.parse("2026-12-22T12:00:00Z");
 const H = 3600 * 1000;
@@ -48,12 +47,21 @@ test("gridTileHtml: YENİ only inside 24 hours", () => {
   assert.ok(!old.includes("YENİ"));
 });
 
-test("gridTileHtml: broken photo swaps to the dark card (onerror path), lazy img", () => {
+test("gridTileHtml: lazy img with data-src for the retry, no inline onerror", () => {
   const html = gridTileHtml(rec(), { now: NOW });
   assert.match(html, /<img[^>]*loading="lazy"/);
-  assert.match(html, /onerror="/);
-  assert.ok(html.includes("Fotoğraf şu an açılmıyor"));
-  assert.ok(html.includes("photo-fail"));
+  assert.match(html, /data-src="https:\/\//);
+  assert.ok(!/onerror=/.test(html));
+});
+
+test("tileErrorStep: retry, retry, then fail; retryUrl adds r=<n>", () => {
+  const img = { dataset: {} };
+  assert.equal(tileErrorStep(img), "retry");
+  assert.equal(tileErrorStep(img), "retry");
+  assert.equal(tileErrorStep(img), "fail");
+  assert.equal(img.dataset.retry, "2");
+  assert.equal(retryUrl("https://x/a.jpg", 1), "https://x/a.jpg?r=1");
+  assert.equal(retryUrl("https://x/a.jpg?s=1", 2), "https://x/a.jpg?s=1&r=2");
 });
 
 test("gridTileHtml: a record without a usable photo gets the card directly, never an empty img", () => {
