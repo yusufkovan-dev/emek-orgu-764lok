@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { difficultyWord, dateTr, chunk, escapeHtml, isNew, isSizeText, nextCoverIndex, photoVariant } from "../js/format.js";
+import { difficultyWord, dateTr, chunk, escapeHtml, isNew, isSizeText, nextCoverIndex, photoVariant, unseenFirst } from "../js/format.js";
 
 test("difficultyWord maps 1-2 Kolay, 3 Orta, 4-5 Zor", () => {
   assert.equal(difficultyWord(1), "Kolay");
@@ -192,4 +192,11 @@ test("photoVariant: medium2 -> small/medium keeps name, extension and query; oth
   assert.equal(photoVariant("https://x/a/b_medium2.jpg?r=1", "medium"), "https://x/a/b_medium.jpg?r=1");
   assert.equal(photoVariant("https://x/a/b_large.jpg", "small"), "https://x/a/b_large.jpg");
   assert.equal(photoVariant(undefined, "small"), undefined);
+});
+
+test("unseenFirst: never-opened models first, opened ones after, both in their given order", () => {
+  const recs = [{ id: "a" }, { id: "b" }, { id: "c" }, { id: "d" }];
+  const seen = new Set(["a", "c"]);
+  assert.deepEqual(unseenFirst(recs, (id) => seen.has(id)).map((r) => r.id), ["b", "d", "a", "c"]);
+  assert.deepEqual(unseenFirst(undefined, () => false), []);
 });

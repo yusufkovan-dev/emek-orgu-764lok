@@ -185,3 +185,14 @@ export function photoVariant(url, size) {
   if (typeof url !== "string") return url;
   return url.replace(/_medium2(\.[A-Za-z0-9]+)(\?.*)?$/, `_${size}$1$2`);
 }
+
+// ---------- seen models ----------
+
+/** Records not opened yet first, then the ones already seen; each half keeps its order. */
+export function unseenFirst(records, isSeen) {
+  const list = Array.isArray(records) ? records : [];
+  const fresh = [];
+  const seen = [];
+  for (const r of list) (isSeen(r && r.id) ? seen : fresh).push(r);
+  return [...fresh, ...seen];
+}

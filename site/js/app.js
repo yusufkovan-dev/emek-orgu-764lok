@@ -2,7 +2,8 @@
 // Every screen renders through js/render.js; favourites live in js/favorites.js.
 import { createLoader } from "./data.js";
 import { openFavorites } from "./favorites.js";
-import { dailyInterleave, dailyOrder, dayKeyOf, escapeHtml, interleaveByCategory, isNew } from "./format.js";
+import { dailyInterleave, dailyOrder, dayKeyOf, escapeHtml, interleaveByCategory, isNew, unseenFirst } from "./format.js";
+import { openSeen } from "./seen.js";
 import { startCovers } from "./covers.js";
 import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL, tileErrorStep, retryUrl } from "./render.js";
 
@@ -56,14 +57,14 @@ const asList = (x) => (Array.isArray(x) ? x : []);
  * and orders them). Nothing new -> "Bugünün seçkisi": 8 of all models, picked for today. The
  * category files are loaded only then; if that fails the pick is made from new.json; no data -> [].
  */
-export async function stripRecords(loader, index, fresh, now = Date.now()) {
+export async function stripRecords(loader, index, fresh, now = Date.now(), salt = "") {
   const list = asList(fresh);
   if (list.some((r) => isNew(r, now))) {
     const news = list.filter((r) => isNew(r, now)).sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
     return interleaveByCategory(news).slice(0, STRIP_MAX);
   }
   const day = dayKeyOf(now);
-  const opts = { dayKey: day, salt: "seçki", now };
+  const opts = { dayKey: day, salt: "seçki|" + salt, now };
   try {
     const keys = ((index && index.categories) || []).map((c) => c.key);
     const lists = await Promise.all(keys.map((k) => loader.loadCategory(k)));
@@ -83,34 +84,34 @@ export async function stripRecords(loader, index, fresh, now = Date.now()) {
 }
 
 const views = {
-  async kategoriler({ loader, view, favorites }) {
+  async kategoriler({ loader, view, favorites, salt }) {
     const [index, fresh, ids] = await Promise.all([
       loader.loadIndex(),
       loader.loadNew().catch(() => []),
       favIds(favorites),
     ]);
     if (!((index && index.categories) || []).length) return emptyHtml(COPY.loadFail);
-    const strip = await stripRecords(loader, index, fresh);
+    const strip = await stripRecords(loader, index, fresh, Date.now(), salt);
     return () => renderCategories(view, index, strip, (r) => ids.has(r.id));
   },
-  async kat({ loader, view, favorites }, route) {
+  async kat({ loader, view, favorites, seen, salt }, route) {
     const [list, index, ids] = await Promise.all([
       loader.loadCategory(route.key),
       loader.loadIndex().catch(() => null),
       favIds(favorites),
     ]);
     return () =>
-      renderGrid(view, dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: route.key }), {
+      renderGrid(view, unseenFirst(dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: route.key + "|" + salt }), (id) => seen.has(id)), {
         title: nameOf(index, route.key),
         backHash: "#kategoriler",
         emptyText: COPY.emptyCategory,
         isFavourite: (r) => ids.has(r.id),
       });
   },
-  async yeni({ loader, view, favorites }) {
+  async yeni({ loader, view, favorites, seen, salt }) {
     const [list, ids] = await Promise.all([loader.loadNew(), favIds(favorites)]);
     return () =>
-      renderGrid(view, dailyInterleave(asList(list), { dayKey: dayKeyOf(), salt: "yeni" }), {
+      renderGrid(view, unseenFirst(dailyInterleave(asList(list), { dayKey: dayKeyOf(), salt: "yeni|" + salt }), (id) => seen.has(id)), {
         title: "Yeni",
         backHash: "#kategoriler",
         emptyText: COPY.noNew,
@@ -120,7 +121,8 @@ const views = {
   async begendiklerim({ view, favorites }) {
     return () => renderFavorites(view, favorites);
   },
-  async model({ loader, view, favorites, backHash }, route) {
+  async model({ loader, view, favorites, backHash, seen }, route) {
+    seen.add(route.id); // opened once: it goes behind the never-opened ones in the grids
     const find = (list) => (Array.isArray(list) ? list.find((r) => r && r.id === route.id) : undefined);
     // a saved model is found locally first, so it opens offline too
     let hit = find(await favorites.list().catch(() => []));
@@ -175,6 +177,13 @@ function boot(doc = document, win = window) {
   // saved models; if IndexedDB is unusable the store runs in memory for this visit
   const favoritesReady = openFavorites().catch(() => openFavorites({ indexedDB: undefined }));
   const loader = createLoader({ onCacheFallback: () => (usedCache = true) });
+  let storage = null;
+  try { storage = win.localStorage; } catch { storage = null; }
+  const seen = openSeen(storage);
+  // every opening of the app deals the grids and the strip anew; within one visit the order stays
+  const visitSalt = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  let lastRoute = { name: "kategoriler" };
+  const scrollMemo = new Map(); // hash of a grid -> scrollTop when a model was opened from it
 
   // a photo that fails to open becomes the dark card and stays in the grid
   view.addEventListener(
@@ -224,27 +233,36 @@ function boot(doc = document, win = window) {
     stopCovers();
     stopCovers = () => {};
     const route = parseRoute(win.location.hash);
+    if (lastRoute.name !== "model") scrollMemo.set(lastHash, view.scrollTop);
     if (route.name !== "model") lastHash = win.location.hash || "#kategoriler";
     usedCache = false;
     setChrome(route);
     let html;
     try {
       const favorites = await favoritesReady;
-      html = await views[route.name]({ loader, view, favorites, backHash: lastHash }, route);
+      html = await views[route.name]({ loader, view, favorites, backHash: lastHash, seen, salt: visitSalt }, route);
     } catch {
       html = emptyHtml(COPY.loadFail);
       usedCache = false;
     }
     if (mine !== token) return; // a newer route took over
+    let out = null;
     try {
-      if (typeof html === "function") await html();
+      if (typeof html === "function") out = await html();
       else view.innerHTML = html;
     } catch {
       view.innerHTML = emptyHtml(COPY.loadFail);
       usedCache = false;
     }
     if (mine !== token) return;
-    view.scrollTop = 0;
+    // back from a model: the grid continues where it was left, loading as many rows as that needs
+    const back = route.name !== "model" && lastRoute.name === "model" ? scrollMemo.get(win.location.hash || "#kategoriler") : 0;
+    if (back > 0) {
+      let guard = 0;
+      while (out && typeof out.more === "function" && view.scrollHeight < back + view.clientHeight && guard++ < 60 && out.more());
+      view.scrollTop = back;
+    } else view.scrollTop = 0;
+    lastRoute = route;
     if (route.name === "kategoriler") stopCovers = startCovers(view, { doc, win });
     notice.textContent = COPY.offline;
     notice.hidden = !usedCache;
