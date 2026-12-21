@@ -3,7 +3,7 @@
 //
 // BUMP VERSION whenever any shell file (html, css, js, icons, manifest) changes:
 // the shell is served cache-first, so an unchanged VERSION keeps the old files on the phone.
-const VERSION = "v7";
+const VERSION = "v9";
 const SHELL_CACHE = `emek-shell-${VERSION}`;
 const DATA_CACHE = "emek-data"; // same name data.js writes to; never deleted on activate
 
@@ -16,6 +16,7 @@ const SHELL = [
   "js/format.js",
   "js/render.js",
   "js/favorites.js", // added by Task 10
+  "js/viewer.js",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png",

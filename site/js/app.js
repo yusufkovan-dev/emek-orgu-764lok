@@ -222,3 +222,19 @@ function boot(doc = document, win = window) {
 }
 
 if (typeof document !== "undefined") boot();
+
+// Hotfix 2026-12-22: the page must never zoom (owner: "ekran hala zoomlanıyor").
+// Pinch and double-tap zoom are blocked in JS as well as via the viewport meta, so a browser
+// setting that forces zoom cannot stick the page. The fullscreen photo viewer (.viewer) is exempt.
+if (typeof document !== "undefined") {
+  document.addEventListener("touchmove", (e) => {
+    if (e.touches.length > 1 && !(e.target && e.target.closest && e.target.closest(".viewer"))) e.preventDefault();
+  }, { passive: false });
+  document.addEventListener("gesturestart", (e) => { if (!(e.target && e.target.closest && e.target.closest(".viewer"))) e.preventDefault(); });
+  let lastTouchEnd = 0;
+  document.addEventListener("touchend", (e) => {
+    const now = Date.now();
+    if (now - lastTouchEnd < 300 && !(e.target && e.target.closest && e.target.closest(".viewer"))) e.preventDefault();
+    lastTouchEnd = now;
+  }, { passive: false });
+}
