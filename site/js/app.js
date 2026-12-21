@@ -1,12 +1,14 @@
 // Boot, hash routing, shell chrome. Imports cleanly in Node (no DOM at module top level).
-// Task 9/10 replace the simple views below with js/render.js and js/favorites.js.
+// Categories, grids and Yeni render through js/render.js (Task 9); the Model and
+// Beğendiklerim views below are still shell-level until Task 10.
 import { createLoader } from "./data.js";
-import { chunk, escapeHtml } from "./format.js";
+import { escapeHtml } from "./format.js";
+import { renderCategories, renderGrid, PHOTO_FAIL } from "./render.js";
 
 export const COPY = {
   offline: "İnternet yok, son liste gösteriliyor.",
   loadFail: "Liste alınamadı. Daha sonra tekrar aç.",
-  photoFail: "Fotoğraf şu an açılmıyor",
+  photoFail: PHOTO_FAIL,
   noFavourites: "Henüz beğendiğin model yok. Bir modelin kalbine bas.",
   emptyCategory: "Bu kategoriye henüz model gelmedi.",
   noNew: "Bu hafta yeni model gelmedi.",
@@ -39,8 +41,6 @@ const BACK_SVG =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
 const HEART_SVG =
   '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7.5 2.5c0 5.4-7.5 10-7.5 10z"/></svg>';
-const STAR_SVG =
-  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 6.2L21 10l-5 4.3L17.5 21 12 17.6 6.5 21 8 14.3 3 10l6.6-.8z"/></svg>';
 
 const photoUrl = (r) => {
   const u = r && r.photos && r.photos[0] && r.photos[0].url;
@@ -52,60 +52,40 @@ const emptyHtml = (text, icon = "") => `<div class="empty">${icon}<p>${escapeHtm
 const titlebar = (title, backHash) =>
   `<div class="titlebar"><a class="back" href="${backHash}" aria-label="Geri">${BACK_SVG}</a>${title ? `<h1>${escapeHtml(title)}</h1>` : ""}</div>`;
 
-function thumbsHtml(records) {
-  const tiles = chunk(records, 30)()
-    .map((r) => {
-      const url = photoUrl(r);
-      return `<a class="thumb" href="#model-${encodeURIComponent(r.id)}">${
-        url ? img(url) : `<div class="photo-fail">${COPY.photoFail}</div>`
-      }</a>`;
-    })
-    .join("");
-  return `<div class="thumbs">${tiles}</div>`;
-}
-
 const nameOf = (index, key) =>
   ((index && index.categories) || []).find((c) => c.key === key)?.name || key;
 
-// ---------- simple views (shell level) ----------
+// ---------- views ----------
 const views = {
-  async kategoriler({ loader }) {
+  // these three return a function; boot() runs it only if no newer route has taken over
+  async kategoriler({ loader, view }) {
     const [index, fresh] = await Promise.all([
       loader.loadIndex(),
       loader.loadNew().catch(() => []),
     ]);
-    const cats = (index && index.categories) || [];
-    const strip = (Array.isArray(fresh) ? fresh : [])
-      .filter((r) => photoUrl(r))
-      .slice(0, 8)
-      .map((r) => `<a href="#model-${encodeURIComponent(r.id)}">${img(photoUrl(r))}</a>`)
-      .join("");
-    const tiles = cats
-      .map((c) => {
-        const ph = c.cover ? img(c.cover, "ph") : '<div class="ph-empty"></div>';
-        return `<a class="tile" href="#kat-${escapeHtml(c.key)}">${ph}<span class="name">${escapeHtml(c.name)}</span><span class="count">${Number(c.count) || 0}</span></a>`;
-      })
-      .join("");
-    if (!cats.length) return emptyHtml(COPY.loadFail);
-    return (
-      (strip ? `<h2 class="section-title">Yeni gelenler</h2><div class="strip">${strip}</div>` : "") +
-      `<h2 class="section-title">Kategoriler</h2><div class="grid">${tiles}</div>`
-    );
+    if (!((index && index.categories) || []).length) return emptyHtml(COPY.loadFail);
+    return () => renderCategories(view, index, fresh);
   },
-  async kat({ loader }, route) {
+  async kat({ loader, view }, route) {
     const [list, index] = await Promise.all([
       loader.loadCategory(route.key),
       loader.loadIndex().catch(() => null),
     ]);
-    const head = titlebar(nameOf(index, route.key), "#kategoriler");
-    if (!Array.isArray(list) || !list.length) return head + emptyHtml(COPY.emptyCategory);
-    return head + thumbsHtml(list);
+    return () =>
+      renderGrid(view, Array.isArray(list) ? list : [], {
+        title: nameOf(index, route.key),
+        backHash: "#kategoriler",
+        emptyText: COPY.emptyCategory,
+      });
   },
-  async yeni({ loader }) {
+  async yeni({ loader, view }) {
     const list = await loader.loadNew();
-    const head = `<div class="titlebar nobtn"><h1>Yeni gelenler</h1></div>`;
-    if (!Array.isArray(list) || !list.length) return head + emptyHtml(COPY.noNew, STAR_SVG);
-    return head + thumbsHtml(list);
+    return () =>
+      renderGrid(view, Array.isArray(list) ? list : [], {
+        title: "Yeni",
+        backHash: "#kategoriler",
+        emptyText: COPY.noNew,
+      });
   },
   async begendiklerim() {
     return (
@@ -144,7 +124,7 @@ function boot(doc = document, win = window) {
     "error",
     (e) => {
       const el = e.target;
-      if (!el || el.tagName !== "IMG") return;
+      if (!el || el.tagName !== "IMG" || el.hasAttribute("onerror")) return; // tiles carry their own handler
       const card = doc.createElement("div");
       card.className = el.classList.contains("ph") ? "ph-empty" : "photo-fail";
       if (card.className === "photo-fail") card.textContent = COPY.photoFail;
@@ -173,13 +153,14 @@ function boot(doc = document, win = window) {
     setChrome(route);
     let html;
     try {
-      html = await views[route.name]({ loader }, route);
+      html = await views[route.name]({ loader, view }, route);
     } catch {
       html = emptyHtml(COPY.loadFail);
       usedCache = false;
     }
     if (mine !== token) return; // a newer route took over
-    view.innerHTML = html;
+    if (typeof html === "function") html();
+    else view.innerHTML = html;
     view.scrollTop = 0;
     notice.textContent = COPY.offline;
     notice.hidden = !usedCache;
