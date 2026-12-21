@@ -34,11 +34,11 @@ async function withDir(fn) {
   }
 }
 
-test("loadStore from an empty dir gives 10 empty categories", async () => {
+test("loadStore from an empty dir gives 9 empty categories", async () => {
   await withDir(async (dir) => {
     const store = await loadStore(dir);
     assert.deepEqual([...store.byCategory.keys()], CATEGORY_KEYS);
-    assert.equal(store.byCategory.size, 10);
+    assert.equal(store.byCategory.size, 9);
     for (const key of CATEGORY_KEYS) assert.deepEqual(store.byCategory.get(key), []);
     assert.equal(store.ids.size, 0);
   });
@@ -47,7 +47,7 @@ test("loadStore from an empty dir gives 10 empty categories", async () => {
 test("loadStore from a missing dir also gives empty categories", async () => {
   await withDir(async (dir) => {
     const store = await loadStore(path.join(dir, "nope"));
-    assert.equal(store.byCategory.size, 10);
+    assert.equal(store.byCategory.size, 9);
     assert.equal(store.ids.size, 0);
   });
 });
@@ -118,7 +118,7 @@ test("nothing is deleted: load, merge more, write keeps every old record", async
   });
 });
 
-test("index.json: 10 categories in order, names, counts, cover or null", async () => {
+test("index.json: 9 categories in order, names, counts, cover or null", async () => {
   await withDir(async (dir) => {
     const store = await loadStore(dir);
     mergeRecords(

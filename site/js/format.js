@@ -122,7 +122,7 @@ export function dailyPick(records, n, opts) {
 // ---------- category interleave ----------
 
 /** Same keys and order as the collector's category list (the site cannot import the collector). */
-export const CATEGORY_ORDER = ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "cetik", "atki", "sal", "cocuk"];
+export const CATEGORY_ORDER = ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "atki", "sal", "cocuk"];
 
 /**
  * Groups by each record's first category key (keys outside `order` follow the known ones, in

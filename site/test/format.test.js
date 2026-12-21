@@ -128,7 +128,7 @@ import { interleaveByCategory, CATEGORY_ORDER } from "../js/format.js";
 const ic = (id, ...categories) => ({ id, categories });
 
 test("CATEGORY_ORDER matches the collector's category list", () => {
-  assert.deepEqual(CATEGORY_ORDER, ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "cetik", "atki", "sal", "cocuk"]);
+  assert.deepEqual(CATEGORY_ORDER, ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "atki", "sal", "cocuk"]);
 });
 
 test("interleaveByCategory: 5,1,1 items -> the first three come from three different categories; input unchanged", () => {

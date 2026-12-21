@@ -52,7 +52,7 @@ test("normal run writes records and index.json", async () => {
   assert.equal(res.stopped, null);
   assert.ok(res.requests > 0);
   const index = JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8"));
-  assert.equal(index.categories.length, 10);
+  assert.equal(index.categories.length, 9);
   assert.ok(index.categories.some((c) => c.count > 0));
 });
 

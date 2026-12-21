@@ -2,7 +2,7 @@
 // difficulty and colour families. No AI, no network; everything the user sees
 // comes from these tables.
 
-export const CATEGORY_KEYS = ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "cetik", "atki", "sal", "cocuk"];
+export const CATEGORY_KEYS = ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "atki", "sal", "cocuk"];
 
 const BOTH = ["crochet", "knitting"];
 
@@ -13,7 +13,6 @@ export const CATEGORIES = {
   lif: { name: "Lif", ravelry: { pc: ["washcloth", "bathmitt", "scrubber"], crafts: BOTH }, keywords: ["lif", "lifi", "kese"] },
   yelek: { name: "Yelek", ravelry: { pc: ["vest"], crafts: BOTH }, keywords: ["yelek", "yeleği"] },
   sapka: { name: "Şapka", ravelry: { pc: ["hat"], crafts: BOTH }, keywords: ["şapka", "sapka", "bere"] },
-  cetik: { name: "Çetik", ravelry: { pc: [], crafts: BOTH, query: "çetik" }, keywords: ["çetik", "cetik"] },
   atki: { name: "Atkı", ravelry: { pc: ["scarf"], crafts: BOTH }, keywords: ["atkı", "atki", "boyunluk"] },
   sal: { name: "Şal", ravelry: { pc: ["shawl-wrap"], crafts: BOTH }, keywords: ["şal", "şalı"] },
   cocuk: { name: "Çocuk", ravelry: { pc: [], crafts: BOTH, pa: "child" }, keywords: ["çocuk", "cocuk", "kız", "erkek çocuk"] },

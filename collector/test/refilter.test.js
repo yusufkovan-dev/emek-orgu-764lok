@@ -73,7 +73,7 @@ test("keeps records that pass the gates, keeping original categories and addedAt
   const dir = await seed([
     rec("ravelry:1", ["atki", "sal"], "2026-12-01T00:00:00.000Z"),
     rec("ravelry:2", ["patik"], "2026-12-02T00:00:00.000Z"),
-    rec("ravelry:3", ["cetik"], "2026-12-03T00:00:00.000Z"),
+    rec("ravelry:3", ["paspas"], "2026-12-03T00:00:00.000Z"),
   ]);
   const client = fakeClient({ 1: good(1), 2: noCover(2), 3: { ...good(3), projects_count: 0, favorites_count: 0 } });
   const lines = [];

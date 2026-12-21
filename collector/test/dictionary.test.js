@@ -7,8 +7,8 @@ import {
 } from "../dictionary.js";
 
 test("CATEGORY_KEYS has the ten categories in plan order", () => {
-  assert.equal(CATEGORY_KEYS.length, 10);
-  assert.deepEqual(CATEGORY_KEYS, ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "cetik", "atki", "sal", "cocuk"]);
+  assert.equal(CATEGORY_KEYS.length, 9);
+  assert.deepEqual(CATEGORY_KEYS, ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "atki", "sal", "cocuk"]);
 });
 
 test("CATEGORIES carry name, ravelry filters and keywords", () => {
@@ -20,8 +20,6 @@ test("CATEGORIES carry name, ravelry filters and keywords", () => {
     assert.ok(c.keywords.length > 0, key);
   }
   assert.deepEqual(CATEGORIES.patik.ravelry.pc, ["slippers"]);
-  assert.deepEqual(CATEGORIES.cetik.ravelry.pc, []);
-  assert.equal(CATEGORIES.cetik.ravelry.query, "çetik");
   assert.deepEqual(CATEGORIES.dantel.ravelry.pc, ["doily", "tablerunner", "tablecloth", "placemat"]);
   assert.deepEqual(CATEGORIES.lif.ravelry.pc, ["washcloth", "bathmitt", "scrubber"]);
   assert.deepEqual(CATEGORIES.sal.ravelry.pc, ["shawl-wrap"]);
