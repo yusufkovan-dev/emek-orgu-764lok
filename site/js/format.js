@@ -173,3 +173,15 @@ export function dailyInterleave(records, opts, order = CATEGORY_ORDER) {
 export function nextCoverIndex(i, n) {
   return (i + 1) % n;
 }
+
+// ---------- photo sizes ----------
+
+/**
+ * The same Ravelry photo in another size. The store keeps the medium2 url (~640 px); the CDN serves
+ * the same file as _small (240 px, ~45 KB) and _medium (500 px, ~160 KB) under the same name.
+ * A url that is not a medium2 one comes back unchanged.
+ */
+export function photoVariant(url, size) {
+  if (typeof url !== "string") return url;
+  return url.replace(/_medium2(\.[A-Za-z0-9]+)(\?.*)?$/, `_${size}$1$2`);
+}

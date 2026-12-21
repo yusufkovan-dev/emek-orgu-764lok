@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { difficultyWord, dateTr, chunk, escapeHtml, isNew, isSizeText, nextCoverIndex } from "../js/format.js";
+import { difficultyWord, dateTr, chunk, escapeHtml, isNew, isSizeText, nextCoverIndex, photoVariant } from "../js/format.js";
 
 test("difficultyWord maps 1-2 Kolay, 3 Orta, 4-5 Zor", () => {
   assert.equal(difficultyWord(1), "Kolay");
@@ -185,4 +185,11 @@ test("nextCoverIndex: next in the loop, the last wraps to 0", () => {
   assert.equal(nextCoverIndex(0, 6), 1);
   assert.equal(nextCoverIndex(2, 3), 0);
   assert.equal(nextCoverIndex(0, 1), 0);
+});
+
+test("photoVariant: medium2 -> small/medium keeps name, extension and query; other urls unchanged", () => {
+  assert.equal(photoVariant("https://x/a/b_medium2.JPG", "small"), "https://x/a/b_small.JPG");
+  assert.equal(photoVariant("https://x/a/b_medium2.jpg?r=1", "medium"), "https://x/a/b_medium.jpg?r=1");
+  assert.equal(photoVariant("https://x/a/b_large.jpg", "small"), "https://x/a/b_large.jpg");
+  assert.equal(photoVariant(undefined, "small"), undefined);
 });

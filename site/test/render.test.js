@@ -349,3 +349,11 @@ test("categoriesHtml: only http(s) covers count; a bad url is dropped", () => {
   assert.equal(count(tile, /<img /g), 1);
   assert.ok(!tile.includes("javascript"));
 });
+
+test("gridTileHtml: the tile shows the small size, data-src keeps the full one; covers use medium", () => {
+  const html = gridTileHtml(rec({ photos: [{ url: "https://img/x_medium2.jpg" }] }), { now: NOW });
+  assert.match(html, /src="https:\/\/img\/x_small\.jpg"/);
+  assert.match(html, /data-src="https:\/\/img\/x_medium2\.jpg"/);
+  const cats = categoriesHtml({ categories: [{ key: "patik", name: "Patik", count: 1, cover: "https://img/c_medium2.jpg", covers: ["https://img/c_medium2.jpg"] }] }, [], NOW);
+  assert.ok(cats.includes("https://img/c_medium.jpg"), cats.slice(0, 400));
+});

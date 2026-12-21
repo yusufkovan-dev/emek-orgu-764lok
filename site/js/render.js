@@ -1,5 +1,5 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
-import { chunk, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText } from "./format.js";
+import { chunk, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText, photoVariant } from "./format.js";
 import { openViewer, isTap } from "./viewer.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
@@ -38,7 +38,7 @@ const coverUrl = (r) => {
 export function gridTileHtml(record, { favourite = false, now = Date.now() } = {}) {
   const url = coverUrl(record);
   const photo = url
-    ? `<img loading="lazy" src="${escapeHtml(url)}" data-src="${escapeHtml(url)}" alt="">`
+    ? `<img loading="lazy" src="${escapeHtml(photoVariant(url, "small"))}" data-src="${escapeHtml(url)}" alt="">`
     : failCard;
   const badges =
     (isNew(record, now) ? '<span class="new">YENİ</span>' : "") +
@@ -70,7 +70,7 @@ export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = 
     : "";
   const tiles = cats
     .map((c) => {
-      const covers = coversOf(c);
+      const covers = coversOf(c).map((u) => photoVariant(u, "medium"));
       // 2+ covers: two stacked layers the page script cross-fades; the second one gets its picture later
       const ph =
         covers.length >= 2
