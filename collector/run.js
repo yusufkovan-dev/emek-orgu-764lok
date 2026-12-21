@@ -17,7 +17,7 @@ class StopRavelry extends Error {
 }
 
 export async function collect({
-  client, fetch, dataDir, today, log = console.log, seedPages = 1, perCategoryNew = 30,
+  client, fetch, dataDir, today, log = console.log, seedPages = 1, perCategoryNew = 30, sort = "date",
 }) {
   const store = await loadStore(dataDir);
   const collected = [];
@@ -67,8 +67,16 @@ export async function collect({
     return taken;
   }
 
-  // 2. Ravelry, per category.
+  // 2. Ravelry. The Tunisian pass runs first, so a budget stop in the main
+  // loop never starves those items.
   try {
+    for (const key of CATEGORY_KEYS) {
+      const pc = CATEGORIES[key].ravelry.pc;
+      if (pc.length === 0) continue;
+      const res = await call(() => client.searchPatterns({ pc: pc[0], pa: "tunisian", craft: "crochet", sort, page: 1 }));
+      await takeHits(res.patterns, key, perCategoryNew);
+    }
+    // Main pass, per category.
     for (const key of CATEGORY_KEYS) {
       const spec = CATEGORIES[key].ravelry;
       const filters = spec.pc.length > 0
@@ -78,19 +86,12 @@ export async function collect({
       for (const filter of filters) {
         for (const craft of spec.crafts) {
           for (let page = 1; page <= seedPages && got < perCategoryNew; page++) {
-            const res = await call(() => client.searchPatterns({ ...filter, craft, sort: "date", pageSize: 50, page }));
+            const res = await call(() => client.searchPatterns({ ...filter, craft, sort, pageSize: 50, page }));
             got += await takeHits(res.patterns, key, perCategoryNew - got);
             if (res.paginator?.last_page !== undefined && page >= res.paginator.last_page) break;
           }
         }
       }
-    }
-    // Tunisian pass, so those items are never starved by the main search.
-    for (const key of CATEGORY_KEYS) {
-      const pc = CATEGORIES[key].ravelry.pc;
-      if (pc.length === 0) continue;
-      const res = await call(() => client.searchPatterns({ pc: pc[0], pa: "tunisian", craft: "crochet", sort: "date", page: 1 }));
-      await takeHits(res.patterns, key, perCategoryNew);
     }
   } catch (err) {
     if (!(err instanceof StopRavelry)) throw err;
@@ -104,11 +105,25 @@ export async function collect({
   return { added, requests, stopped };
 }
 
-function parseArgs(argv) {
-  const out = { seed: 1, data: "site/data" };
+const DEFAULT_PER_CATEGORY = 30;
+
+/** CLI flags win over env; env wins over defaults. Pure: nothing is read from process. */
+export function parseArgs(argv, env = {}) {
+  const posInt = (v) => {
+    const n = Number.parseInt(v ?? "", 10);
+    return n > 0 ? n : null;
+  };
+  const out = {
+    seed: 1,
+    data: "site/data",
+    perCategory: posInt(env.RAVELRY_PER_CATEGORY) ?? DEFAULT_PER_CATEGORY,
+    sort: env.RAVELRY_SORT || "date",
+  };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--seed") out.seed = Math.max(1, Number.parseInt(argv[++i], 10) || 1);
     else if (argv[i] === "--data") out.data = argv[++i];
+    else if (argv[i] === "--per-category") out.perCategory = posInt(argv[++i]) ?? DEFAULT_PER_CATEGORY;
+    else if (argv[i] === "--sort") out.sort = argv[++i] || out.sort;
   }
   return out;
 }
@@ -119,12 +134,14 @@ async function main() {
     console.log("Ravelry anahtarı yok (RAVELRY_USER / RAVELRY_PASS).");
     process.exit(2);
   }
-  const args = parseArgs(process.argv.slice(2));
+  const args = parseArgs(process.argv.slice(2), process.env);
   const budget = Number.parseInt(RAVELRY_BUDGET ?? "", 10);
   const client = createRavelryClient({ user, pass, ...(budget > 0 ? { budget } : {}) });
+  console.log(`budget=${budget > 0 ? budget : "default"} seed=${args.seed} perCategory=${args.perCategory} sort=${args.sort}`);
   await collect({
     client, fetch: globalThis.fetch, dataDir: args.data,
     today: new Date().toISOString(), seedPages: args.seed,
+    perCategoryNew: args.perCategory, sort: args.sort,
   });
 }
 

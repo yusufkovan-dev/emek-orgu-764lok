@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import { collect } from "../run.js";
+import { collect, parseArgs } from "../run.js";
 import { RavelryError } from "../ravelry.js";
 
 const FIX = new URL("./fixtures/", import.meta.url);
@@ -18,14 +18,17 @@ const quiet = () => {};
 function fakeClient({ failOnCall = 0 } = {}) {
   let calls = 0;
   let hit = 1000;
+  const searches = [];
   const step = () => {
     calls += 1;
     if (failOnCall && calls === failOnCall) throw new RavelryError(429, "rate");
   };
   return {
     calls: () => calls,
+    searches,
     remaining: () => 300 - calls,
-    async searchPatterns() {
+    async searchPatterns(args) {
+      searches.push(args);
       step();
       return { patterns: [{ id: ++hit }, { id: ++hit }], paginator: { page: 1, last_page: 1, results: 2 } };
     },
@@ -91,4 +94,68 @@ test("a run logs the summary line", async () => {
   const first = await collect(opts(fakeClient()));
   assert.ok(first.added > 0);
   assert.match(lines.at(-1), /^added=\d+ requests=\d+ stopped=none$/);
+});
+
+const baseOpts = (client, dir, extra = {}) => ({
+  client, fetch: feeds403, dataDir: dir, today: "2026-12-22T00:05:00.000Z", log: quiet, ...extra,
+});
+
+test("sort defaults to date in every search, Tunisian pass included", async () => {
+  const client = fakeClient();
+  await collect(baseOpts(client, await tmp(), { perCategoryNew: 1 }));
+  assert.ok(client.searches.length > 0);
+  assert.ok(client.searches.every((s) => s.sort === "date"));
+});
+
+test("sort option is passed to every searchPatterns call", async () => {
+  const client = fakeClient();
+  await collect(baseOpts(client, await tmp(), { perCategoryNew: 1, sort: "popularity" }));
+  assert.ok(client.searches.some((s) => s.pa === "tunisian"));
+  assert.ok(client.searches.some((s) => s.pa !== "tunisian"));
+  assert.ok(client.searches.every((s) => s.sort === "popularity"));
+});
+
+test("Tunisian searches all happen before the first non-Tunisian search", async () => {
+  const client = fakeClient();
+  await collect(baseOpts(client, await tmp(), { perCategoryNew: 1 }));
+  const flags = client.searches.map((s) => s.pa === "tunisian");
+  const firstMain = flags.indexOf(false);
+  const lastTunisian = flags.lastIndexOf(true);
+  assert.ok(lastTunisian >= 0, "no Tunisian search");
+  assert.ok(firstMain > lastTunisian, `first main ${firstMain}, last Tunisian ${lastTunisian}`);
+  assert.ok(client.searches.slice(0, firstMain).every((s) => s.pc && s.craft === "crochet" && s.page === 1));
+});
+
+test("a budget stop in the main loop does not starve the Tunisian pass", async () => {
+  const client = fakeClient({ failOnCall: 25 });
+  const res = await collect(baseOpts(client, await tmp(), { perCategoryNew: 1 }));
+  assert.equal(res.stopped, "429");
+  assert.ok(client.searches.filter((s) => s.pa === "tunisian").length >= 8);
+  assert.ok(client.searches.some((s) => s.pa !== "tunisian"), "stop must land in the main pass");
+});
+
+test("parseArgs: defaults unchanged", () => {
+  assert.deepEqual(parseArgs([], {}), { seed: 1, data: "site/data", perCategory: 30, sort: "date" });
+});
+
+test("parseArgs: --per-category and --sort flags", () => {
+  const a = parseArgs(["--per-category", "200", "--sort", "popularity", "--seed", "3"], {});
+  assert.equal(a.perCategory, 200);
+  assert.equal(a.sort, "popularity");
+  assert.equal(a.seed, 3);
+});
+
+test("parseArgs: env RAVELRY_PER_CATEGORY and RAVELRY_SORT; flags win", () => {
+  const env = { RAVELRY_PER_CATEGORY: "75", RAVELRY_SORT: "best" };
+  const e = parseArgs([], env);
+  assert.equal(e.perCategory, 75);
+  assert.equal(e.sort, "best");
+  const f = parseArgs(["--per-category", "10", "--sort", "date"], env);
+  assert.equal(f.perCategory, 10);
+  assert.equal(f.sort, "date");
+});
+
+test("parseArgs: junk per-category falls back to 30", () => {
+  assert.equal(parseArgs(["--per-category", "abc"], {}).perCategory, 30);
+  assert.equal(parseArgs([], { RAVELRY_PER_CATEGORY: "0" }).perCategory, 30);
 });
