@@ -1,9 +1,9 @@
 // Boot, hash routing, shell chrome. Imports cleanly in Node (no DOM at module top level).
-// Categories, grids and Yeni render through js/render.js (Task 9); the Model and
-// Beğendiklerim views below are still shell-level until Task 10.
+// Every screen renders through js/render.js; favourites live in js/favorites.js.
 import { createLoader } from "./data.js";
+import { openFavorites } from "./favorites.js";
 import { escapeHtml } from "./format.js";
-import { renderCategories, renderGrid, PHOTO_FAIL } from "./render.js";
+import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL } from "./render.js";
 
 export const COPY = {
   offline: "İnternet yok, son liste gösteriliyor.",
@@ -37,74 +37,75 @@ export function parseRoute(hash) {
 const WORDMARK_BRAND =
   '<h1 class="wordmark"><span class="wm-name">Emek Örgü</span><span class="wm-by">by Sevcan KOVAN</span></h1>';
 const WORDMARK_SMALL = '<div class="wordmark small">Emek Örgü</div>';
-const BACK_SVG =
-  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
-const HEART_SVG =
-  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7.5 2.5c0 5.4-7.5 10-7.5 10z"/></svg>';
-
-const photoUrl = (r) => {
-  const u = r && r.photos && r.photos[0] && r.photos[0].url;
-  return typeof u === "string" && /^https?:\/\//.test(u) ? u : "";
-};
-const img = (url, cls = "") =>
-  `<img${cls ? ` class="${cls}"` : ""} src="${escapeHtml(url)}" alt="" loading="lazy">`;
 const emptyHtml = (text, icon = "") => `<div class="empty">${icon}<p>${escapeHtml(text)}</p></div>`;
-const titlebar = (title, backHash) =>
-  `<div class="titlebar"><a class="back" href="${backHash}" aria-label="Geri">${BACK_SVG}</a>${title ? `<h1>${escapeHtml(title)}</h1>` : ""}</div>`;
 
 const nameOf = (index, key) =>
   ((index && index.categories) || []).find((c) => c.key === key)?.name || key;
 
 // ---------- views ----------
+// each view gets {loader, view, favorites, ids(), backHash}; the first three return a thunk
+// that boot() runs only if no newer route has taken over
+const favIds = async (favorites) => new Set((await favorites.list().catch(() => [])).map((r) => r.id));
+
 const views = {
-  // these three return a function; boot() runs it only if no newer route has taken over
-  async kategoriler({ loader, view }) {
-    const [index, fresh] = await Promise.all([
+  async kategoriler({ loader, view, favorites }) {
+    const [index, fresh, ids] = await Promise.all([
       loader.loadIndex(),
       loader.loadNew().catch(() => []),
+      favIds(favorites),
     ]);
     if (!((index && index.categories) || []).length) return emptyHtml(COPY.loadFail);
-    return () => renderCategories(view, index, fresh);
+    return () => renderCategories(view, index, fresh, (r) => ids.has(r.id));
   },
-  async kat({ loader, view }, route) {
-    const [list, index] = await Promise.all([
+  async kat({ loader, view, favorites }, route) {
+    const [list, index, ids] = await Promise.all([
       loader.loadCategory(route.key),
       loader.loadIndex().catch(() => null),
+      favIds(favorites),
     ]);
     return () =>
       renderGrid(view, Array.isArray(list) ? list : [], {
         title: nameOf(index, route.key),
         backHash: "#kategoriler",
         emptyText: COPY.emptyCategory,
+        isFavourite: (r) => ids.has(r.id),
       });
   },
-  async yeni({ loader, view }) {
-    const list = await loader.loadNew();
+  async yeni({ loader, view, favorites }) {
+    const [list, ids] = await Promise.all([loader.loadNew(), favIds(favorites)]);
     return () =>
       renderGrid(view, Array.isArray(list) ? list : [], {
         title: "Yeni",
         backHash: "#kategoriler",
         emptyText: COPY.noNew,
+        isFavourite: (r) => ids.has(r.id),
       });
   },
-  async begendiklerim() {
-    return (
-      `<div class="titlebar nobtn"><h1>Beğendiklerim</h1></div>` +
-      emptyHtml(COPY.noFavourites, HEART_SVG)
-    );
+  async begendiklerim({ view, favorites }) {
+    return () => renderFavorites(view, favorites);
   },
-  async model({ loader }, route) {
-    const head = titlebar("", "#kategoriler");
-    const files = [() => loader.loadNew()];
-    // category files come from the index when it is available
-    const index = await loader.loadIndex().catch(() => null);
-    for (const c of (index && index.categories) || []) files.push(() => loader.loadCategory(c.key));
-    for (const get of files) {
-      const list = await get().catch(() => []);
-      const hit = Array.isArray(list) && list.find((r) => r.id === route.id);
-      if (hit && photoUrl(hit)) return head + `<div class="thumbs single">${img(photoUrl(hit))}</div>`;
+  async model({ loader, view, favorites, backHash }, route) {
+    const find = (list) => (Array.isArray(list) ? list.find((r) => r && r.id === route.id) : undefined);
+    // a saved model is found locally first, so it opens offline too
+    let hit = find(await favorites.list().catch(() => []));
+    if (!hit) hit = find(await loader.loadNew().catch(() => []));
+    let index = null;
+    if (!hit) {
+      index = await loader.loadIndex().catch(() => null);
+      for (const c of (index && index.categories) || []) {
+        hit = find(await loader.loadCategory(c.key).catch(() => []));
+        if (hit) break;
+      }
     }
-    return head + emptyHtml(COPY.modelGone);
+    if (!hit) {
+      return (
+        `<div class="titlebar"><a class="back" href="${escapeHtml(backHash)}" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></div>` +
+        emptyHtml(COPY.modelGone)
+      );
+    }
+    if (!index) index = await loader.loadIndex().catch(() => null);
+    const heading = nameOf(index, (hit.categories || [])[0]);
+    return () => renderModel(view, hit, { favorites, backHash, heading: hit.categories && hit.categories[0] ? heading : "" });
   },
 };
 
@@ -116,7 +117,10 @@ function boot(doc = document, win = window) {
   const tabs = [...doc.querySelectorAll(".tab")];
   let usedCache = false;
   let lastTab = "kategoriler";
+  let lastHash = "#kategoriler"; // where the model's back arrow goes: the last screen that was not a model
   let token = 0;
+  // saved models; if IndexedDB is unusable the store runs in memory for this visit
+  const favoritesReady = openFavorites().catch(() => openFavorites({ indexedDB: undefined }));
   const loader = createLoader({ onCacheFallback: () => (usedCache = true) });
 
   // a photo that fails to open becomes the dark card and stays in the grid
@@ -125,6 +129,7 @@ function boot(doc = document, win = window) {
     (e) => {
       const el = e.target;
       if (!el || el.tagName !== "IMG" || el.hasAttribute("onerror")) return; // tiles carry their own handler
+      if (el.closest(".gallery")) return; // the gallery drops a missing photo and its dot itself
       const card = doc.createElement("div");
       card.className = el.classList.contains("ph") ? "ph-empty" : "photo-fail";
       if (card.className === "photo-fail") card.textContent = COPY.photoFail;
@@ -149,18 +154,26 @@ function boot(doc = document, win = window) {
   async function render() {
     const mine = ++token;
     const route = parseRoute(win.location.hash);
+    if (route.name !== "model") lastHash = win.location.hash || "#kategoriler";
     usedCache = false;
     setChrome(route);
     let html;
     try {
-      html = await views[route.name]({ loader, view }, route);
+      const favorites = await favoritesReady;
+      html = await views[route.name]({ loader, view, favorites, backHash: lastHash }, route);
     } catch {
       html = emptyHtml(COPY.loadFail);
       usedCache = false;
     }
     if (mine !== token) return; // a newer route took over
-    if (typeof html === "function") html();
-    else view.innerHTML = html;
+    try {
+      if (typeof html === "function") await html();
+      else view.innerHTML = html;
+    } catch {
+      view.innerHTML = emptyHtml(COPY.loadFail);
+      usedCache = false;
+    }
+    if (mine !== token) return;
     view.scrollTop = 0;
     notice.textContent = COPY.offline;
     notice.hidden = !usedCache;

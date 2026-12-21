@@ -1,5 +1,5 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
-import { chunk, escapeHtml, isNew } from "./format.js";
+import { chunk, difficultyWord, escapeHtml, isNew } from "./format.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
 const PAGE = 30;
@@ -34,12 +34,12 @@ export function gridTileHtml(record, { favourite = false, now = Date.now() } = {
 }
 
 /** Categories screen: "Yeni gelenler" strip (when there is anything new) then 2-column tiles. */
-export function categoriesHtml(index, newItems, now = Date.now()) {
+export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = () => false) {
   const cats = (index && index.categories) || [];
   const fresh = (Array.isArray(newItems) ? newItems : []).slice(0, STRIP_MAX);
   const strip = fresh.length
     ? `<h2 class="section-title">Yeni gelenler</h2><div class="strip">${fresh
-        .map((r) => gridTileHtml(r, { now }))
+        .map((r) => gridTileHtml(r, { now, favourite: isFavourite(r) }))
         .join("")}</div>`
     : "";
   const tiles = cats
@@ -56,14 +56,14 @@ export function categoriesHtml(index, newItems, now = Date.now()) {
   return `${strip}<h2 class="section-title">Kategoriler</h2><div class="grid">${tiles}</div>`;
 }
 
-export function renderCategories(root, index, newItems) {
-  root.innerHTML = categoriesHtml(index, newItems);
+export function renderCategories(root, index, newItems, isFavourite = () => false) {
+  root.innerHTML = categoriesHtml(index, newItems, Date.now(), isFavourite);
 }
 
 const titlebar = (title, backHash) =>
-  `<div class="titlebar"><a class="back" href="${escapeHtml(backHash)}" aria-label="Geri">${BACK_SVG}</a><h1>${escapeHtml(
-    title
-  )}</h1></div>`;
+  `<div class="titlebar"><a class="back" href="${escapeHtml(backHash)}" aria-label="Geri">${BACK_SVG}</a>${
+    title ? `<h1>${escapeHtml(title)}</h1>` : ""
+  }</div>`;
 
 /** Header plus an empty grid shell (or the empty text). Tiles are appended by renderGrid. */
 export function gridHtml(records, { title, backHash, emptyText }) {
@@ -125,4 +125,238 @@ export function renderGrid(root, records, opts) {
     observer.observe(sentinel);
   }
   return { more };
+}
+
+// ---------- Task 10: Model screen, favourites, hidden export ----------
+
+const HOOK_SVG =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 20L17 9"/><path d="M17 9c1.5-1.5 1.5-3.5 0-4.5"/></svg>';
+const ARROW_L =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+const ARROW_R =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+
+const isHttp = (u) => typeof u === "string" && /^https?:\/\//.test(u);
+
+/** Swipeable photo set: one slide per usable photo; arrows and dots only for 2 or more. */
+export function galleryHtml(photos) {
+  const urls = (Array.isArray(photos) ? photos : []).map((p) => p && p.url).filter(isHttp);
+  if (!urls.length) return `<div class="gallery"><div class="model-fail">${PHOTO_FAIL}</div></div>`;
+  const slides = urls
+    .map((u, i) => `<div class="slide"><img src="${escapeHtml(u)}" alt=""${i ? ' loading="lazy"' : ""} decoding="async"></div>`)
+    .join("");
+  const many = urls.length > 1;
+  const controls = many
+    ? `<button class="arrow" type="button" data-dir="-1" aria-label="Önceki fotoğraf">${ARROW_L}</button>` +
+      `<button class="arrow" type="button" data-dir="1" aria-label="Sonraki fotoğraf">${ARROW_R}</button>` +
+      `<div class="dots"${urls.length > 10 ? " data-many" : ""} aria-hidden="true">${urls.map((_, i) => `<span class="dot"${i ? "" : ' aria-current="true"'}></span>`).join("")}</div>`
+    : "";
+  return `<div class="gallery"><div class="gtrack" tabindex="0" aria-label="Fotoğraflar, ${urls.length} adet">${slides}</div>${controls}</div>`;
+}
+
+const row = (label, valueHtml) =>
+  `<div class="drow"><span class="dlabel">${label}</span><span class="dval">${valueHtml}</span></div>`;
+const meter = (n) =>
+  `<span class="meter" aria-hidden="true">${[1, 2, 3, 4, 5].map((i) => (i <= n ? '<i class="on"></i>' : "<i></i>")).join("")}</span>`;
+
+/** Detail block: the big Tek şişle badge when tunisian, then a row only for each label that exists. */
+export function detailRowsHtml(record) {
+  const l = (record && record.labels) || {};
+  const colors = Array.isArray(record && record.colors) ? record.colors.filter(Boolean) : [];
+  const feats = Array.isArray(l.ozellikler) ? l.ozellikler.filter(Boolean) : [];
+  const z = Number(l.zorluk);
+  let h = "";
+  if (record && record.tunisian) h += `<div class="tunus-big">${HOOK_SVG}Tek şişle örülür</div>`;
+  if (l.teknik) h += row("Teknik", escapeHtml(l.teknik));
+  if (l.ipKalinligi) h += row("İp kalınlığı", escapeHtml(l.ipKalinligi));
+  if (l.tigSis) h += row("Tığ / Şiş", escapeHtml(l.tigSis));
+  if (l.ipAdi) h += row("İp", escapeHtml(l.ipAdi));
+  if (l.iplik) h += row("İplik", escapeHtml(l.iplik));
+  if (colors.length) h += row("Renk", escapeHtml(colors.join(", ")));
+  if (feats.length)
+    h += `<div class="drow stack"><span class="dlabel">Özellikler</span><div class="dchips">${feats
+      .map((f) => `<span class="chip">${escapeHtml(f)}</span>`)
+      .join("")}</div></div>`;
+  if (l.beden) h += row("Beden", escapeHtml(l.beden));
+  if (z >= 1 && z <= 5) h += row("Zorluk", meter(z) + escapeHtml(difficultyWord(z)));
+  return h ? `<div class="details">${h}</div>` : "";
+}
+
+const heartHtml = (on) =>
+  `<button class="heart${on ? " on" : ""}" type="button" aria-pressed="${on ? "true" : "false"}" aria-label="${
+    on ? "Beğenmekten vazgeç" : "Beğen"
+  }"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="h-fill" d="${HEART_PATH}"/><path class="h-line" d="${HEART_PATH}"/></svg></button>`;
+
+/** emek-orgu-begendiklerim-<YYYY-MM-DD>.json (the day as seen in Istanbul). */
+export function exportFileName(now = new Date()) {
+  const day = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Istanbul" }).format(now);
+  return `emek-orgu-begendiklerim-${day}.json`;
+}
+
+let keyCleanup = null;
+
+function wireGallery(root) {
+  const track = root.querySelector(".gtrack");
+  if (!track) return;
+  const gal = root.querySelector(".gallery");
+  const reduce =
+    typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const slides = () => [...track.children];
+  const index = () => Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+
+  function update() {
+    const n = slides().length;
+    const i = Math.min(n - 1, Math.max(0, index()));
+    gal.querySelectorAll(".dot").forEach((d, k) => {
+      if (k === i) d.setAttribute("aria-current", "true");
+      else d.removeAttribute("aria-current");
+    });
+    gal.querySelectorAll(".arrow").forEach((a) => {
+      const dir = Number(a.dataset.dir);
+      a.disabled = (dir < 0 && i <= 0) || (dir > 0 && i >= n - 1);
+    });
+  }
+  function step(dir) {
+    const n = slides().length;
+    const i = Math.min(n - 1, Math.max(0, index() + dir));
+    track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? "auto" : "smooth" });
+  }
+  function dropSlide(img) {
+    const slide = img.closest(".slide");
+    if (!slide) return;
+    const all = slides();
+    if (all.length <= 1) {
+      gal.innerHTML = `<div class="model-fail">${PHOTO_FAIL}</div>`;
+      return;
+    }
+    const k = all.indexOf(slide);
+    slide.remove();
+    const dots = gal.querySelectorAll(".dot");
+    if (dots[k]) dots[k].remove();
+    if (slides().length <= 1) gal.querySelectorAll(".arrow, .dots").forEach((el) => el.remove());
+    update();
+  }
+
+  // a photo that will not open is skipped: its slide and its dot go away
+  track.addEventListener(
+    "error",
+    (e) => {
+      if (e.target && e.target.tagName === "IMG") dropSlide(e.target);
+    },
+    true
+  );
+  track.querySelectorAll("img").forEach((img) => {
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) dropSlide(img);
+  });
+  gal.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest(".arrow");
+    if (a && !a.disabled) step(Number(a.dataset.dir));
+  });
+  track.addEventListener("scroll", update, { passive: true });
+  update();
+
+  const doc = root.ownerDocument;
+  if (keyCleanup) keyCleanup();
+  const onKey = (e) => {
+    if (!track.isConnected) return keyCleanup && keyCleanup();
+    if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      step(-1);
+    } else if (e.key === "ArrowRight") {
+      e.preventDefault();
+      step(1);
+    }
+  };
+  doc.addEventListener("keydown", onKey);
+  keyCleanup = () => {
+    doc.removeEventListener("keydown", onKey);
+    keyCleanup = null;
+  };
+}
+
+/**
+ * Model screen: back arrow, gallery with the heart on it, detail block, then the source
+ * title small. Nothing about the source is shown.
+ */
+export async function renderModel(root, record, { favorites, backHash = "#kategoriler", heading = "" } = {}) {
+  let saved = false;
+  try {
+    saved = favorites ? await favorites.has(record.id) : false;
+  } catch {
+    saved = false;
+  }
+  root.innerHTML =
+    titlebar(heading, backHash) +
+    `<div class="gwrap">${galleryHtml(record.photos)}${heartHtml(saved)}</div>` +
+    detailRowsHtml(record) +
+    (record.title ? `<p class="model-title">${escapeHtml(record.title)}</p>` : "");
+  wireGallery(root);
+
+  const btn = root.querySelector(".heart");
+  let busy = false;
+  btn.addEventListener("click", async () => {
+    if (busy || !favorites) return;
+    busy = true;
+    try {
+      const was = btn.getAttribute("aria-pressed") === "true";
+      if (was) await favorites.remove(record.id);
+      else await favorites.add(record);
+      btn.classList.toggle("on", !was);
+      btn.setAttribute("aria-pressed", was ? "false" : "true");
+      btn.setAttribute("aria-label", was ? "Beğen" : "Beğenmekten vazgeç");
+    } catch {
+      // the store failed: leave the heart as it was
+    } finally {
+      busy = false;
+    }
+  });
+}
+
+const LONG_PRESS_MS = 600;
+
+/** Beğendiklerim: the saved models as a grid; a long press on the title reveals "Yedek al". */
+export async function renderFavorites(root, favorites) {
+  const list = await favorites.list();
+  const grid = renderGrid(root, list, {
+    title: "Beğendiklerim",
+    backHash: "#kategoriler",
+    emptyText: "Henüz beğendiğin model yok. Bir modelin kalbine bas.",
+    isFavourite: () => true,
+  });
+  const title = root.querySelector(".titlebar h1");
+  const bar = root.querySelector(".titlebar");
+  if (!title || !bar) return grid;
+  const doc = root.ownerDocument;
+  let timer = null;
+  const cancel = () => {
+    clearTimeout(timer);
+    timer = null;
+  };
+  const reveal = () => {
+    if (root.querySelector(".backup")) return;
+    const b = doc.createElement("button");
+    b.type = "button";
+    b.className = "backup";
+    b.textContent = "Yedek al";
+    b.addEventListener("click", async () => {
+      const text = await favorites.exportJson();
+      const url = URL.createObjectURL(new Blob([text], { type: "application/json" }));
+      const a = doc.createElement("a");
+      a.href = url;
+      a.download = exportFileName();
+      doc.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
+    bar.insertAdjacentElement("afterend", b);
+  };
+  title.classList.add("hold");
+  title.addEventListener("pointerdown", () => {
+    cancel();
+    timer = setTimeout(reveal, LONG_PRESS_MS);
+  });
+  for (const ev of ["pointerup", "pointerleave", "pointercancel"]) title.addEventListener(ev, cancel);
+  title.addEventListener("contextmenu", (e) => e.preventDefault());
+  return grid;
 }

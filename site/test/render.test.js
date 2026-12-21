@@ -1,6 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { gridTileHtml, categoriesHtml, gridHtml, renderGrid, renderCategories } from "../js/render.js";
+import {
+  gridTileHtml, categoriesHtml, gridHtml, renderGrid, renderCategories,
+  detailRowsHtml, galleryHtml, exportFileName,
+} from "../js/render.js";
 
 const NOW = Date.parse("2026-12-22T12:00:00Z");
 const H = 3600 * 1000;
@@ -135,4 +138,85 @@ test("renderCategories writes into root", () => {
   const root = fakeRoot();
   renderCategories(root, { categories: [{ key: "lif", name: "Lif", count: 1, cover: null }] }, []);
   assert.ok(root.innerHTML.includes('href="#kat-lif"'));
+});
+
+// ---------- Task 10: model screen ----------
+const full = (over = {}) =>
+  rec({
+    tunisian: false,
+    labels: { teknik: "Dantel", ipKalinligi: "Çok kalın", tigSis: "4 mm tığ", ipAdi: "Pamuk", iplik: "Pamuk ip", beden: "Yetişkin", zorluk: 1, ozellikler: ["Bebek", "Kolay"] },
+    colors: ["Beyaz", "Pembe"],
+    ...over,
+  });
+
+test("detailRowsHtml: Renk omitted when colors is empty, shown joined otherwise", () => {
+  assert.ok(!detailRowsHtml(full({ colors: [] })).includes("Renk"));
+  const html = detailRowsHtml(full());
+  assert.ok(html.includes("Renk"));
+  assert.ok(html.includes("Beyaz, Pembe"));
+});
+
+test("detailRowsHtml: Zorluk word, İp kalınlığı label, all rows in order", () => {
+  const html = detailRowsHtml(full());
+  assert.ok(html.includes("Kolay"));
+  assert.ok(html.includes("Çok kalın"));
+  const order = ["Teknik", "İp kalınlığı", "Tığ / Şiş", "İp<", "İplik", "Renk", "Özellikler", "Beden", "Zorluk"].map((s) => html.indexOf(s));
+  assert.ok(order.every((n) => n >= 0), String(order));
+  assert.deepEqual(order, [...order].sort((a, b) => a - b));
+  assert.ok(html.includes(">Bebek<") && html.includes(">Kolay<"));
+});
+
+test("detailRowsHtml: five zorluk dots filled to the level", () => {
+  const html = detailRowsHtml(full({ labels: { zorluk: 4, ozellikler: [] } }));
+  assert.equal(html.split('<i class="on"></i>').length - 1, 4);
+  assert.equal(html.split("<i></i>").length - 1, 1);
+  assert.ok(html.includes("Zor"));
+});
+
+test("detailRowsHtml: Tek şişle örülür only when tunisian; rows only when present", () => {
+  assert.ok(!detailRowsHtml(full({ tunisian: false })).includes("Tek şişle örülür"));
+  assert.ok(detailRowsHtml(full({ tunisian: true })).includes("Tek şişle örülür"));
+  const bare = detailRowsHtml(rec({ labels: { ozellikler: [] }, colors: [] }));
+  for (const w of ["Teknik", "İp kalınlığı", "Tığ", "İplik", "Renk", "Özellikler", "Beden", "Zorluk"]) {
+    assert.ok(!bare.includes(w), w);
+  }
+});
+
+test("detailRowsHtml: values are escaped; no source anywhere", () => {
+  const html = detailRowsHtml(full({ labels: { teknik: "<i>x</i>", ozellikler: [] }, sourceUrl: "https://src.example/a", source: "mimuu" }));
+  assert.ok(html.includes("&lt;i&gt;x&lt;/i&gt;"));
+  assert.ok(!html.includes("src.example"));
+  assert.ok(!html.includes("mimuu"));
+});
+
+test("galleryHtml: one photo has no dots and no arrows", () => {
+  const html = galleryHtml([{ url: "https://p/1.jpg" }]);
+  assert.ok(!html.includes('class="dots"'));
+  assert.ok(!html.includes('class="arrow"'));
+  assert.ok(html.includes("https://p/1.jpg"));
+});
+
+test("galleryHtml: three photos give 3 dots and 2 arrows, one slide each", () => {
+  const html = galleryHtml([{ url: "https://p/1.jpg" }, { url: "https://p/2.jpg" }, { url: "https://p/3.jpg" }]);
+  assert.equal(html.split('class="dot"').length - 1, 3);
+  assert.equal(html.split('class="arrow"').length - 1, 2);
+  assert.equal(html.split('class="slide"').length - 1, 3);
+  assert.ok(html.includes('class="dots"'));
+});
+
+test("galleryHtml: unusable urls are skipped; none left gives the dark card", () => {
+  const html = galleryHtml([{ url: "javascript:alert(1)" }, { url: "https://p/2.jpg" }]);
+  assert.ok(!html.includes("javascript:"));
+  assert.ok(!html.includes('class="arrow"'));
+  assert.ok(galleryHtml([]).includes("Fotoğraf şu an açılmıyor"));
+});
+
+test("exportFileName: emek-orgu-begendiklerim-<YYYY-MM-DD>.json, Istanbul day", () => {
+  assert.equal(exportFileName(new Date("2026-12-22T10:00:00Z")), "emek-orgu-begendiklerim-2026-12-22.json");
+  assert.equal(exportFileName(new Date("2026-12-22T22:30:00Z")), "emek-orgu-begendiklerim-2026-12-23.json");
+});
+
+test("categoriesHtml: strip tiles get the heart for saved items", () => {
+  const html = categoriesHtml({ categories: [] }, [rec({ id: "a" }), rec({ id: "b" })], NOW, (r) => r.id === "b");
+  assert.equal(html.split('class="fav"').length - 1, 1);
 });
