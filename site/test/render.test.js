@@ -54,12 +54,13 @@ test("gridTileHtml: lazy img with data-src for the retry, no inline onerror", ()
   assert.ok(!/onerror=/.test(html));
 });
 
-test("tileErrorStep: retry, retry, then fail; retryUrl adds r=<n>", () => {
+test("tileErrorStep: three retries, then fail; retryUrl adds r=<n>", () => {
   const img = { dataset: {} };
   assert.equal(tileErrorStep(img), "retry");
   assert.equal(tileErrorStep(img), "retry");
+  assert.equal(tileErrorStep(img), "retry");
   assert.equal(tileErrorStep(img), "fail");
-  assert.equal(img.dataset.retry, "2");
+  assert.equal(img.dataset.retry, "3");
   assert.equal(retryUrl("https://x/a.jpg", 1), "https://x/a.jpg?r=1");
   assert.equal(retryUrl("https://x/a.jpg?s=1", 2), "https://x/a.jpg?s=1&r=2");
 });

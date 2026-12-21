@@ -13,11 +13,11 @@ const HEART_FILLED = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${HEA
 
 const failCard = `<div class="photo-fail">${PHOTO_FAIL}</div>`;
 /**
- * A tile photo that failed to load: the first two times the answer is "retry" (the caller reloads it
+ * A tile photo that failed to load: the first three times the answer is "retry" (the caller reloads it
  * after a pause: mobile networks drop lazy images on fast scrolls), the third time "fail" (the card).
  * Keeps the count on img.dataset.retry.
  */
-export function tileErrorStep(img, maxRetries = 2) {
+export function tileErrorStep(img, maxRetries = 3) {
   const n = Number(img.dataset.retry || 0);
   if (n >= maxRetries) return "fail";
   img.dataset.retry = String(n + 1);

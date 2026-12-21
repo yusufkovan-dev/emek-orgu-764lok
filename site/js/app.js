@@ -186,9 +186,16 @@ function boot(doc = document, win = window) {
       if (el.closest(".gallery")) return; // the gallery drops a missing photo and its dot itself
       const src0 = el.dataset.src;
       if (src0 && tileErrorStep(el) === "retry") {
-        // a dropped lazy load on a mobile network: try the same photo again after a pause
+        // a dropped lazy load (fast scroll, weak signal): load the same photo again, but only once the
+        // tile is on screen, so a scroll cannot cancel the retry too
         const n = Number(el.dataset.retry);
-        win.setTimeout(() => { if (el.isConnected) el.src = retryUrl(src0, n); }, 700 * n);
+        const reload = () => win.setTimeout(() => { if (el.isConnected) el.src = retryUrl(src0, n); }, 500 * n);
+        if (typeof win.IntersectionObserver === "function") {
+          const io = new win.IntersectionObserver((entries) => {
+            if (entries.some((x) => x.isIntersecting)) { io.disconnect(); reload(); }
+          }, { root: view, rootMargin: "200px" });
+          io.observe(el);
+        } else reload();
         return;
       }
       const card = doc.createElement("div");
