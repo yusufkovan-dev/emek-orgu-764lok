@@ -33,12 +33,17 @@ export function gridTileHtml(record, { favourite = false, now = Date.now() } = {
   return `<a class="thumb" href="#model-${encodeURIComponent(record.id)}" title="${escapeHtml(record.title)}">${photo}${badges}</a>`;
 }
 
-/** Categories screen: "Yeni gelenler" strip (when there is anything new) then 2-column tiles. */
+/** Categories screen: strip ("Yeni gelenler" when some item is new, else "Bugünün seçkisi") then 2-column tiles. */
 export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = () => false) {
   const cats = (index && index.categories) || [];
-  const fresh = (Array.isArray(newItems) ? newItems : []).slice(0, STRIP_MAX);
+  const items = Array.isArray(newItems) ? newItems : [];
+  const news = items
+    .filter((r) => isNew(r, now))
+    .sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
+  const fresh = (news.length ? news : items).slice(0, STRIP_MAX);
+  const stripTitle = news.length ? "Yeni gelenler" : "Bugünün seçkisi";
   const strip = fresh.length
-    ? `<h2 class="section-title">Yeni gelenler</h2><div class="strip">${fresh
+    ? `<h2 class="section-title">${stripTitle}</h2><div class="strip">${fresh
         .map((r) => gridTileHtml(r, { now, favourite: isFavourite(r) }))
         .join("")}</div>`
     : "";

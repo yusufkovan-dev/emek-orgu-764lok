@@ -2,7 +2,7 @@
 // Every screen renders through js/render.js; favourites live in js/favorites.js.
 import { createLoader } from "./data.js";
 import { openFavorites } from "./favorites.js";
-import { escapeHtml } from "./format.js";
+import { dailyOrder, dailyPick, dayKeyOf, escapeHtml, isNew } from "./format.js";
 import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL } from "./render.js";
 
 export const COPY = {
@@ -47,6 +47,37 @@ const nameOf = (index, key) =>
 // that boot() runs only if no newer route has taken over
 const favIds = async (favorites) => new Set((await favorites.list().catch(() => [])).map((r) => r.id));
 
+const STRIP_MAX = 8;
+const asList = (x) => (Array.isArray(x) ? x : []);
+
+/**
+ * What the categories strip shows. Something new in new.json -> those (renderCategories titles
+ * and orders them). Nothing new -> "Bugünün seçkisi": 8 of all models, picked for today. The
+ * category files are loaded only then; if that fails the pick is made from new.json; no data -> [].
+ */
+export async function stripRecords(loader, index, fresh, now = Date.now()) {
+  const list = asList(fresh);
+  if (list.some((r) => isNew(r, now))) return list.filter((r) => isNew(r, now)).slice(0, STRIP_MAX);
+  const day = dayKeyOf(now);
+  const opts = { dayKey: day, salt: "seçki", now };
+  try {
+    const keys = ((index && index.categories) || []).map((c) => c.key);
+    const lists = await Promise.all(keys.map((k) => loader.loadCategory(k)));
+    const seen = new Set();
+    const all = [];
+    for (const r of lists.flatMap(asList)) {
+      if (r && !seen.has(r.id)) {
+        seen.add(r.id);
+        all.push(r);
+      }
+    }
+    if (all.length) return dailyPick(all, STRIP_MAX, opts);
+  } catch {
+    // a category file is unavailable: fall back to new.json below
+  }
+  return dailyPick(list, STRIP_MAX, opts);
+}
+
 const views = {
   async kategoriler({ loader, view, favorites }) {
     const [index, fresh, ids] = await Promise.all([
@@ -55,7 +86,8 @@ const views = {
       favIds(favorites),
     ]);
     if (!((index && index.categories) || []).length) return emptyHtml(COPY.loadFail);
-    return () => renderCategories(view, index, fresh, (r) => ids.has(r.id));
+    const strip = await stripRecords(loader, index, fresh);
+    return () => renderCategories(view, index, strip, (r) => ids.has(r.id));
   },
   async kat({ loader, view, favorites }, route) {
     const [list, index, ids] = await Promise.all([
@@ -64,7 +96,7 @@ const views = {
       favIds(favorites),
     ]);
     return () =>
-      renderGrid(view, Array.isArray(list) ? list : [], {
+      renderGrid(view, dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: route.key }), {
         title: nameOf(index, route.key),
         backHash: "#kategoriler",
         emptyText: COPY.emptyCategory,
@@ -74,7 +106,7 @@ const views = {
   async yeni({ loader, view, favorites }) {
     const [list, ids] = await Promise.all([loader.loadNew(), favIds(favorites)]);
     return () =>
-      renderGrid(view, Array.isArray(list) ? list : [], {
+      renderGrid(view, dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: "yeni" }), {
         title: "Yeni",
         backHash: "#kategoriler",
         emptyText: COPY.noNew,

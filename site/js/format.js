@@ -66,3 +66,55 @@ export function isSizeText(s) {
   if (!words.every((w) => SIZE_WORDS.has(w))) return false;
   return /\d/.test(s) || words.some((w) => SIZE_LETTERS.has(w));
 }
+
+// ---------- daily rotation ----------
+
+/** Local day "YYYY-MM-DD" as seen in Istanbul. */
+export function dayKeyOf(now = Date.now()) {
+  return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Istanbul" }).format(new Date(now));
+}
+
+/** FNV-1a, 32 bit. */
+function hashString(s) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;
+}
+
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/**
+ * New records (isNew) first, newest addedAt first; the rest in a shuffle that is fixed for
+ * the day (dayKey + salt) and different the next day. Returns a new array.
+ */
+export function dailyOrder(records, { dayKey, salt = "", now = Date.now() } = {}) {
+  const list = Array.isArray(records) ? records : [];
+  const fresh = [];
+  const rest = [];
+  list.forEach((r, i) => (isNew(r, now) ? fresh : rest).push({ r, i }));
+  fresh.sort((a, b) => Date.parse(b.r.addedAt) - Date.parse(a.r.addedAt) || a.i - b.i);
+  const out = rest.map((x) => x.r);
+  const rand = mulberry32(hashString(`${dayKey ?? dayKeyOf(now)}|${salt}`));
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return [...fresh.map((x) => x.r), ...out];
+}
+
+/** First n of dailyOrder. */
+export function dailyPick(records, n, opts) {
+  return dailyOrder(records, opts).slice(0, n);
+}
