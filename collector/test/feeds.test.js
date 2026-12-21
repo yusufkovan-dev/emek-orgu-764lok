@@ -5,8 +5,8 @@ import { FEEDS, parseFeed, cleanTitle, feedItemToRecord, fetchFeed } from "../fe
 
 const fx = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), "utf8");
 
-test("FEEDS lists the three Turkish feeds", () => {
-  assert.deepEqual(FEEDS.map((f) => f.source), ["mimuu", "edantel", "tgrt"]);
+test("FEEDS lists the two Turkish feeds (e-dantel dropped: watermarked photos)", () => {
+  assert.deepEqual(FEEDS.map((f) => f.source), ["mimuu", "tgrt"]);
   assert.equal(FEEDS[0].requireCategory, "Örgü Modelleri");
 });
 
@@ -20,7 +20,7 @@ test("parseFeed reads mimuu (RSS 2.0, CDATA categories)", () => {
   assert.equal(feedItemToRecord(knit, FEEDS[0], "2026-12-22"), null);
 });
 
-test("parseFeed reads edantel (Atom): categories and an image", () => {
+test("parseFeed reads Atom (edantel fixture, no longer in FEEDS): categories and an image", () => {
   const items = parseFeed(fx("edantel.xml"));
   assert.ok(items.length >= 1);
   assert.ok(items.some((i) => i.categories.length > 0));
@@ -28,7 +28,7 @@ test("parseFeed reads edantel (Atom): categories and an image", () => {
   assert.ok(items.every((i) => i.link.startsWith("http")));
 });
 
-test("parseFeed edantel: image is the full content img, not the s72 thumbnail crop", () => {
+test("parseFeed Atom fixture: image is the full content img, not the s72 thumbnail crop", () => {
   const items = parseFeed(fx("edantel.xml")).filter((i) => i.image);
   assert.ok(items.length >= 1);
   for (const i of items) {
@@ -90,8 +90,8 @@ const item = { id: "1", title: "Tunus işi bebek patiği yapımı", link: "https
 
 test("feedItemToRecord builds a record", () => {
   const r = feedItemToRecord(item, FEEDS[1], "2026-12-21");
-  assert.equal(r.id, "edantel:1");
-  assert.equal(r.source, "edantel");
+  assert.equal(r.id, "tgrt:1");
+  assert.equal(r.source, "tgrt");
   assert.deepEqual(r.categories, ["patik"]);
   assert.equal(r.tunisian, true);
   assert.equal(r.craft, "tunus");
@@ -104,12 +104,12 @@ test("feedItemToRecord builds a record", () => {
 });
 
 test("feedItemToRecord: craft and colours", () => {
-  const r = feedItemToRecord({ ...item, title: "Mavi Kırmızı tığ işi şal" }, FEEDS[2], "d");
+  const r = feedItemToRecord({ ...item, title: "Mavi Kırmızı tığ işi şal" }, FEEDS[1], "d");
   assert.equal(r.craft, "tig");
   assert.equal(r.tunisian, false);
   assert.deepEqual(r.colors, ["Mavi", "Kırmızı"]);
-  assert.equal(feedItemToRecord({ ...item, title: "Şiş ile yelek" }, FEEDS[2], "d").craft, "sis");
-  const u = feedItemToRecord({ ...item, title: "Örgü yelek" }, FEEDS[2], "d");
+  assert.equal(feedItemToRecord({ ...item, title: "Şiş ile yelek" }, FEEDS[1], "d").craft, "sis");
+  const u = feedItemToRecord({ ...item, title: "Örgü yelek" }, FEEDS[1], "d");
   assert.equal(u.craft, "bilinmiyor");
   assert.ok(!("teknik" in u.labels));
 });
@@ -136,10 +136,10 @@ test("fetchFeed: non-2xx or network error gives [] and one warning", async () =>
 
 test("fetchFeed: parses a 200 response and sends the User-Agent", async () => {
   let seen;
-  const out = await fetchFeed(FEEDS[2], {
+  const out = await fetchFeed(FEEDS[1], {
     fetch: async (url, opts) => { seen = { url, opts }; return new Response(fx("tgrt.xml"), { status: 200 }); },
   });
-  assert.equal(seen.url, FEEDS[2].url);
+  assert.equal(seen.url, FEEDS[1].url);
   assert.equal(seen.opts.headers["User-Agent"], "EmekOrgu/1.0");
   assert.ok(out.length >= 1);
 });

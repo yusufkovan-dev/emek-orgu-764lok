@@ -2,7 +2,6 @@ import { categoriesFromTitle, craftLabel } from "./dictionary.js";
 
 export const FEEDS = [
   { source: "mimuu", url: "https://mimuu.com/feed/", requireCategory: "Örgü Modelleri" },
-  { source: "edantel", url: "https://e-dantel.blogspot.com/feeds/posts/default?max-results=50" },
   { source: "tgrt", url: "https://www.tgrthaber.com/rss/orgu" },
 ];
 
