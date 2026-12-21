@@ -10,6 +10,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;font-size:var(--base);-webkit-font-smoothing:antialiased}
+html,body{touch-action:pan-y}
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 a{color:inherit;text-decoration:none}
 button,a.button{font:inherit;color:inherit}
 button:focus-visible,a:focus-visible{outline:4px solid #FFFFFF;outline-offset:2px}
