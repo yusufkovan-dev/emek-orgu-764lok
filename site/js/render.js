@@ -274,6 +274,19 @@ function wireGallery(root) {
     if (urls.length && at >= 0) openViewer(urls, at, { failText: PHOTO_FAIL });
   });
   track.addEventListener("pointercancel", () => (down = null));
+  // Android Chrome cancels pointer events on a scroll container at the slightest jitter, so a
+  // plain click (which a swipe never produces) is the reliable path for a tap on a photo.
+  let lastOpen = 0;
+  track.addEventListener("click", (e) => {
+    const img = e.target.closest && e.target.closest("img");
+    if (!img) return;
+    const now = Date.now();
+    if (now - lastOpen < 500) return;
+    lastOpen = now;
+    const urls = [...track.querySelectorAll("img")].map((im) => im.getAttribute("src"));
+    const at = urls.indexOf(img.getAttribute("src"));
+    if (urls.length && at >= 0) openViewer(urls, at, { failText: PHOTO_FAIL });
+  });
   track.addEventListener("scroll", update, { passive: true });
   update();
 
