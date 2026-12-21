@@ -17,6 +17,7 @@ const SHELL = [
   "js/format.js",
   "js/render.js",
   "js/seen.js",
+  "js/stuck.js",
   "js/favorites.js", // added by Task 10
   "js/viewer.js",
   "manifest.webmanifest",

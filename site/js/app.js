@@ -4,6 +4,7 @@ import { createLoader } from "./data.js";
 import { openFavorites } from "./favorites.js";
 import { dailyInterleave, dailyOrder, dayKeyOf, escapeHtml, interleaveByCategory, isNew, unseenFirst } from "./format.js";
 import { openSeen } from "./seen.js";
+import { watchStuck } from "./stuck.js";
 import { startCovers } from "./covers.js";
 import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL, tileErrorStep, retryUrl } from "./render.js";
 
@@ -322,6 +323,7 @@ function boot(doc = document, win = window) {
 
   win.addEventListener("hashchange", render);
   render();
+  watchStuck(win, doc);
 
   if ("serviceWorker" in win.navigator) {
     reloadOnTakeover(win);
