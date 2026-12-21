@@ -118,3 +118,51 @@ export function dailyOrder(records, { dayKey, salt = "", now = Date.now() } = {}
 export function dailyPick(records, n, opts) {
   return dailyOrder(records, opts).slice(0, n);
 }
+
+// ---------- category interleave ----------
+
+/** Same keys and order as the collector's category list (the site cannot import the collector). */
+export const CATEGORY_ORDER = ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "cetik", "atki", "sal", "cocuk"];
+
+/**
+ * Groups by each record's first category key (keys outside `order` follow the known ones, in
+ * first-seen order; no category counts as one unknown key), keeps each group's incoming order,
+ * then deals round-robin: one from each group in turn until all are placed. Returns a new array.
+ */
+export function interleaveByCategory(records, order = CATEGORY_ORDER) {
+  const list = Array.isArray(records) ? records : [];
+  const groups = new Map();
+  for (const r of list) {
+    const key = (r && Array.isArray(r.categories) && r.categories[0]) || "";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(r);
+  }
+  const keys = [
+    ...order.filter((k) => groups.has(k)),
+    ...[...groups.keys()].filter((k) => !order.includes(k)),
+  ];
+  const out = [];
+  for (let round = 0; out.length < list.length; round++) {
+    for (const k of keys) {
+      const g = groups.get(k);
+      if (round < g.length) out.push(g[round]);
+    }
+  }
+  return out;
+}
+
+/**
+ * dailyOrder per category group (same opts, so the same day gives the same order), then the
+ * groups are interleaved. Returns a new array.
+ */
+export function dailyInterleave(records, opts, order = CATEGORY_ORDER) {
+  const list = Array.isArray(records) ? records : [];
+  const groups = new Map();
+  for (const r of list) {
+    const key = (r && Array.isArray(r.categories) && r.categories[0]) || "";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(r);
+  }
+  const ordered = [...groups.values()].flatMap((g) => dailyOrder(g, opts));
+  return interleaveByCategory(ordered, order);
+}

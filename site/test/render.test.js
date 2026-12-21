@@ -280,3 +280,11 @@ test("renderModel: no source title, designer or model-title anywhere in the deta
   assert.ok(!root.innerHTML.includes('class="model-title"'));
   assert.ok(!detailRowsHtml(record).includes("Zz Designer Name"));
 });
+
+test("categoriesHtml: new items from several categories take turns in the strip", () => {
+  const mk = (id, c, h) => rec({ id, categories: [c], addedAt: new Date(NOW - h * H).toISOString() });
+  const items = [mk("a:1", "atki", 1), mk("a:2", "atki", 2), mk("a:3", "atki", 3), mk("p:1", "patik", 5), mk("s:1", "sal", 6)];
+  const html = categoriesHtml({ categories: [] }, items, NOW);
+  const at = (id) => html.indexOf(id);
+  assert.ok(at("p%3A1") < at("a%3A1") && at("a%3A1") < at("s%3A1") && at("s%3A1") < at("a%3A2") && at("a%3A2") < at("a%3A3"));
+});

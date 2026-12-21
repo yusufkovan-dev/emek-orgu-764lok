@@ -121,3 +121,61 @@ test("dailyPick: first n of dailyOrder", () => {
   assert.deepEqual(ids(pick), ids(dailyOrder(recs, opts).slice(0, 8)));
   assert.equal(dailyPick(many(3), 8, opts).length, 3);
 });
+
+// ---------- interleave by category ----------
+import { interleaveByCategory, CATEGORY_ORDER } from "../js/format.js";
+
+const ic = (id, ...categories) => ({ id, categories });
+
+test("CATEGORY_ORDER matches the collector's category list", () => {
+  assert.deepEqual(CATEGORY_ORDER, ["patik", "dantel", "paspas", "lif", "yelek", "sapka", "cetik", "atki", "sal", "cocuk"]);
+});
+
+test("interleaveByCategory: 5,1,1 items -> the first three come from three different categories; input unchanged", () => {
+  const recs = [
+    ic("a1", "atki"), ic("a2", "atki"), ic("a3", "atki"), ic("a4", "atki"), ic("a5", "atki"),
+    ic("p1", "patik"), ic("s1", "sal"),
+  ];
+  const before = JSON.stringify(recs);
+  const out = interleaveByCategory(recs);
+  assert.equal(JSON.stringify(recs), before);
+  assert.notEqual(out, recs);
+  assert.equal(out.length, 7);
+  assert.equal(new Set(out.slice(0, 3).map((r) => r.categories[0])).size, 3);
+  assert.deepEqual(ids(out), ["p1", "a1", "s1", "a2", "a3", "a4", "a5"]); // order: patik, atki, sal
+});
+
+test("interleaveByCategory: keeps each group's incoming order; unknown keys after the known, first-seen order", () => {
+  const recs = [ic("z1", "zzz"), ic("c1", "cocuk"), ic("y1", "yyy"), ic("c2", "cocuk"), ic("z2", "zzz"), ic("n1")];
+  assert.deepEqual(ids(interleaveByCategory(recs)), ["c1", "z1", "y1", "n1", "c2", "z2"]);
+});
+
+test("interleaveByCategory: a multi-category record belongs to its first category; empty and bad input are safe", () => {
+  const out = interleaveByCategory([ic("m1", "sal", "patik"), ic("p1", "patik")]);
+  assert.deepEqual(ids(out), ["p1", "m1"]);
+  assert.deepEqual(interleaveByCategory([]), []);
+  assert.deepEqual(interleaveByCategory(undefined), []);
+});
+
+test("interleaveByCategory: a custom order is honoured", () => {
+  const out = interleaveByCategory([ic("a", "atki"), ic("p", "patik")], ["atki", "patik"]);
+  assert.deepEqual(ids(out), ["a", "p"]);
+});
+
+import { dailyInterleave } from "../js/format.js";
+
+test("dailyInterleave: each category group is daily-ordered, then interleaved; input unchanged; stable within the day", () => {
+  const recs = [
+    ...Array.from({ length: 6 }, (_, i) => ({ id: "a:" + i, categories: ["atki"], addedAt: new Date(T0 - (100 + i) * HR).toISOString() })),
+    { id: "p:0", categories: ["patik"], addedAt: new Date(T0 - 100 * HR).toISOString() },
+    { id: "s:0", categories: ["sal"], addedAt: new Date(T0 - 100 * HR).toISOString() },
+  ];
+  const before = JSON.stringify(recs);
+  const opts = { dayKey: "2026-12-22", salt: "yeni", now: T0 };
+  const a = dailyInterleave(recs, opts);
+  assert.equal(JSON.stringify(recs), before);
+  assert.equal(a.length, 8);
+  assert.deepEqual(ids(a), ids(dailyInterleave(recs, opts)));
+  assert.deepEqual(a.slice(0, 3).map((r) => r.categories[0]), ["patik", "atki", "sal"]);
+  assert.deepEqual(dailyInterleave(undefined, opts), []);
+});

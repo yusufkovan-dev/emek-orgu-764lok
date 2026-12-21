@@ -79,6 +79,32 @@ export function mergeRecords(store, records, today) {
   return { added };
 }
 
+/**
+ * new.json list: every category with recent records is represented. Each record counts for its
+ * first known category; cap per category = floor(max / categories with recent records), newest
+ * first; leftover slots are filled newest-first from what was not taken. Result newest first.
+ */
+function pickFresh(recent, max) {
+  if (!(max > 0)) return [];
+  const groups = new Map();
+  for (const r of newestFirst(recent)) {
+    const key = (r.categories ?? []).find((k) => CATEGORY_KEYS.includes(k)) ?? "";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(r);
+  }
+  const cap = Math.max(1, Math.floor(max / groups.size));
+  const taken = new Set();
+  const leftovers = [];
+  for (const list of groups.values()) {
+    list.forEach((r, i) => (i < cap && taken.size < max ? taken.add(r) : leftovers.push(r)));
+  }
+  for (const r of newestFirst(leftovers)) {
+    if (taken.size >= max) break;
+    taken.add(r);
+  }
+  return newestFirst([...taken]);
+}
+
 export async function writeStore(dir, store, { today, newDays = 7, newMax = 60 } = {}) {
   const now = Date.parse(today);
   if (Number.isNaN(now)) throw new Error("writeStore needs today as an ISO date-time");
@@ -99,7 +125,7 @@ export async function writeStore(dir, store, { today, newDays = 7, newMax = 60 }
       }
     }
   }
-  const fresh = newestFirst(recent).slice(0, newMax);
+  const fresh = pickFresh(recent, newMax);
   await fs.writeFile(path.join(dir, "new.json"), serialise(fresh.map(canonicalRecord)));
   const index = { updatedAt: new Date(now).toISOString(), categories, newCount: fresh.length };
   await fs.writeFile(path.join(dir, "index.json"), serialise(index));

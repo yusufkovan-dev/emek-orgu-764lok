@@ -245,3 +245,40 @@ test("replaceRecords rebuilds the store from a kept list with the merge rules", 
     assert.equal(index.categories.find((c) => c.key === "atki").count, 2);
   });
 });
+
+test("new.json represents every category with recent records, even when one dominates", async () => {
+  await withDir(async (dir) => {
+    const store = await loadStore(dir);
+    const day = (d) => `2026-12-${String(d).padStart(2, "0")}T12:00:00.000Z`;
+    mergeRecords(store, [
+      rec("a:1", ["atki"], day(21)), rec("a:2", ["atki"], day(20)), rec("a:3", ["atki"], day(19)),
+      rec("a:4", ["atki"], day(18)), rec("a:5", ["atki"], day(17)),
+      rec("p:1", ["patik"], day(16)),
+      rec("s:1", ["sal"], day(15)),
+    ], TODAY);
+    await writeStore(dir, store, { today: TODAY, newMax: 6 });
+    const fresh = JSON.parse(await fs.readFile(path.join(dir, "new.json"), "utf8"));
+    assert.equal(fresh.length, 6);
+    const cats = new Set(fresh.map((r) => r.categories[0]));
+    assert.deepEqual([...cats].sort(), ["atki", "patik", "sal"]);
+    // cap = floor(6/3) = 2 each -> a:1 a:2 p:1 s:1; 2 slots left filled newest-first from leftovers -> a:3 a:4
+    assert.deepEqual(fresh.map((r) => r.id), ["a:1", "a:2", "a:3", "a:4", "p:1", "s:1"]);
+    const index = JSON.parse(await fs.readFile(path.join(dir, "index.json"), "utf8"));
+    assert.equal(index.newCount, 6);
+  });
+});
+
+test("new.json: a multi-category record counts once, for its first category; max newMax holds", async () => {
+  await withDir(async (dir) => {
+    const store = await loadStore(dir);
+    const day = (d) => `2026-12-${String(d).padStart(2, "0")}T12:00:00.000Z`;
+    mergeRecords(store, [
+      rec("m:1", ["atki", "sal"], day(21)),
+      rec("a:1", ["atki"], day(20)),
+      rec("s:1", ["sal"], day(19)),
+    ], TODAY);
+    await writeStore(dir, store, { today: TODAY, newMax: 2 });
+    const fresh = JSON.parse(await fs.readFile(path.join(dir, "new.json"), "utf8"));
+    assert.deepEqual(fresh.map((r) => r.id), ["m:1", "s:1"]); // cap 1 each: atki -> m:1, sal -> s:1
+  });
+});

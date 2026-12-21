@@ -1,5 +1,5 @@
 // Screen rendering. Pure string builders plus thin DOM writers; imports cleanly in Node (no DOM at top level).
-import { chunk, difficultyWord, escapeHtml, isNew, isSizeText } from "./format.js";
+import { chunk, difficultyWord, escapeHtml, interleaveByCategory, isNew, isSizeText } from "./format.js";
 import { openViewer, isTap } from "./viewer.js";
 
 export const PHOTO_FAIL = "Fotoğraf şu an açılmıyor";
@@ -41,7 +41,7 @@ export function categoriesHtml(index, newItems, now = Date.now(), isFavourite = 
   const news = items
     .filter((r) => isNew(r, now))
     .sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
-  const fresh = (news.length ? news : items).slice(0, STRIP_MAX);
+  const fresh = (news.length ? interleaveByCategory(news) : items).slice(0, STRIP_MAX);
   const stripTitle = news.length ? "Yeni gelenler" : "Bugünün seçkisi";
   const strip = fresh.length
     ? `<h2 class="section-title">${stripTitle}</h2><div class="strip">${fresh

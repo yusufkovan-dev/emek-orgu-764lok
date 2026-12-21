@@ -2,7 +2,7 @@
 // Every screen renders through js/render.js; favourites live in js/favorites.js.
 import { createLoader } from "./data.js";
 import { openFavorites } from "./favorites.js";
-import { dailyOrder, dailyPick, dayKeyOf, escapeHtml, isNew } from "./format.js";
+import { dailyInterleave, dailyOrder, dayKeyOf, escapeHtml, interleaveByCategory, isNew } from "./format.js";
 import { renderCategories, renderGrid, renderModel, renderFavorites, PHOTO_FAIL } from "./render.js";
 
 export const COPY = {
@@ -57,7 +57,10 @@ const asList = (x) => (Array.isArray(x) ? x : []);
  */
 export async function stripRecords(loader, index, fresh, now = Date.now()) {
   const list = asList(fresh);
-  if (list.some((r) => isNew(r, now))) return list.filter((r) => isNew(r, now)).slice(0, STRIP_MAX);
+  if (list.some((r) => isNew(r, now))) {
+    const news = list.filter((r) => isNew(r, now)).sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
+    return interleaveByCategory(news).slice(0, STRIP_MAX);
+  }
   const day = dayKeyOf(now);
   const opts = { dayKey: day, salt: "seçki", now };
   try {
@@ -71,11 +74,11 @@ export async function stripRecords(loader, index, fresh, now = Date.now()) {
         all.push(r);
       }
     }
-    if (all.length) return dailyPick(all, STRIP_MAX, opts);
+    if (all.length) return dailyInterleave(all, opts).slice(0, STRIP_MAX);
   } catch {
     // a category file is unavailable: fall back to new.json below
   }
-  return dailyPick(list, STRIP_MAX, opts);
+  return dailyInterleave(list, opts).slice(0, STRIP_MAX);
 }
 
 const views = {
@@ -106,7 +109,7 @@ const views = {
   async yeni({ loader, view, favorites }) {
     const [list, ids] = await Promise.all([loader.loadNew(), favIds(favorites)]);
     return () =>
-      renderGrid(view, dailyOrder(asList(list), { dayKey: dayKeyOf(), salt: "yeni" }), {
+      renderGrid(view, dailyInterleave(asList(list), { dayKey: dayKeyOf(), salt: "yeni" }), {
         title: "Yeni",
         backHash: "#kategoriler",
         emptyText: COPY.noNew,
@@ -140,6 +143,22 @@ const views = {
     return () => renderModel(view, hit, { favorites, backHash, heading: hit.categories && hit.categories[0] ? heading : "" });
   },
 };
+
+/**
+ * A new service worker taking over means new shell files: reload once so the page runs them.
+ * Only when the page already had a controller at load (first install has nothing to replace);
+ * the flag keeps it from ever looping.
+ */
+export function reloadOnTakeover(win) {
+  const sw = win.navigator && win.navigator.serviceWorker;
+  if (!sw || typeof sw.addEventListener !== "function" || !sw.controller) return;
+  let reloaded = false;
+  sw.addEventListener("controllerchange", () => {
+    if (reloaded) return;
+    reloaded = true;
+    win.location.reload();
+  });
+}
 
 // ---------- chrome and boot ----------
 function boot(doc = document, win = window) {
@@ -215,6 +234,7 @@ function boot(doc = document, win = window) {
   render();
 
   if ("serviceWorker" in win.navigator) {
+    reloadOnTakeover(win);
     win.addEventListener("load", () => {
       win.navigator.serviceWorker.register("sw.js").catch(() => {});
     });
