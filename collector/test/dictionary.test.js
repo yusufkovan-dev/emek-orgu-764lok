@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {
   CATEGORY_KEYS, CATEGORIES, AGE_ATTRIBUTE_CATEGORIES, craftLabel, yarnWeightLabel,
   needleLabel, attributeLabels, difficultyLevel, colorFamilyLabel,
-  categoriesFromTitle, extraCategoriesFromAttributes,
+  categoriesFromTitle, extraCategoriesFromAttributes, PC_TO_KEY, categoryFromPatternCategories,
 } from "../dictionary.js";
 
 test("CATEGORY_KEYS has the ten categories in plan order", () => {
@@ -50,11 +50,39 @@ test("yarnWeightLabel", () => {
 });
 
 test("needleLabel", () => {
-  assert.equal(needleLabel({ pretty_metric: "8.0 mm", hook: "8L", crochet: true }, false), "8.0 mm tığ");
-  assert.equal(needleLabel({ pretty_metric: "8.0 mm", hook: "8L", crochet: true }, true), "8.0 mm gagalı şiş");
-  assert.equal(needleLabel({ metric: 4, knitting: true }, false), "4 mm şiş");
+  // real Ravelry shape: metric is a number, pretty_metric has no unit, hook is a letter
+  const crochet = { metric: 8, pretty_metric: "8", hook: "L", crochet: true, knitting: false };
+  assert.equal(needleLabel(crochet, false), "8.0 mm tığ");
+  assert.equal(needleLabel(crochet, true), "8.0 mm gagalı şiş");
+  assert.equal(needleLabel({ metric: 8, pretty_metric: "8", hook: "L", knitting: true, crochet: false }, false), "8.0 mm şiş");
+  assert.equal(needleLabel({ metric: 3.5, pretty_metric: "3.5", knitting: true, crochet: false }, false), "3.5 mm şiş");
+  assert.equal(needleLabel({ metric: 3.5, crochet: true, knitting: false }, false), "3.5 mm tığ");
+  assert.equal(needleLabel({ metric: 2.25, knitting: true }, false), "2.25 mm şiş");
+  assert.equal(needleLabel({ metric: 4, knitting: true }, false), "4.0 mm şiş");
+  assert.equal(needleLabel({ pretty_metric: "5", hook: "H" }, false), "5 mm tığ");
+  assert.equal(needleLabel({ pretty_metric: "5" }, false), "5 mm şiş");
   assert.equal(needleLabel({ metric: 0 }, false), undefined);
+  assert.equal(needleLabel({ hook: "L" }, false), undefined);
   assert.equal(needleLabel(undefined, false), undefined);
+});
+
+test("PC_TO_KEY maps Ravelry pattern categories to our keys", () => {
+  assert.deepEqual(PC_TO_KEY, {
+    slippers: "patik", doily: "dantel", tablerunner: "dantel", tablecloth: "dantel", placemat: "dantel",
+    rug: "paspas", washcloth: "lif", bathmitt: "lif", scrubber: "lif", vest: "yelek", hat: "sapka",
+    scarf: "atki", "shawl-wrap": "sal",
+  });
+});
+
+test("categoryFromPatternCategories uses own permalink or any ancestor's", () => {
+  const slippers = [{ permalink: "slippers", parent: { permalink: "feet-legs", parent: { permalink: "accessories" } } }];
+  assert.equal(categoryFromPatternCategories(slippers), "patik");
+  const beanie = [{ permalink: "beanie-toque", parent: { permalink: "hat", parent: { permalink: "head" } } }];
+  assert.equal(categoryFromPatternCategories(beanie), "sapka");
+  assert.equal(categoryFromPatternCategories([{ permalink: "sweater", parent: { permalink: "clothing" } }]), undefined);
+  assert.equal(categoryFromPatternCategories([{ permalink: "sweater" }, { permalink: "scarf" }]), "atki");
+  assert.equal(categoryFromPatternCategories([]), undefined);
+  assert.equal(categoryFromPatternCategories(undefined), undefined);
 });
 
 test("attributeLabels drops unknown, keeps order, no duplicates", () => {

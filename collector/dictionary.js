@@ -56,13 +56,45 @@ export function yarnWeightLabel(name) {
   return name !== undefined && Object.hasOwn(YARN_WEIGHTS, name) ? YARN_WEIGHTS[name] : undefined;
 }
 
+// Ravelry sends metric as a number (8) and pretty_metric without a unit ("8").
+function millimetres(size) {
+  if (size.metric) {
+    const text = String(size.metric);
+    return (text.includes(".") ? text : text + ".0") + " mm";
+  }
+  return size.pretty_metric ? size.pretty_metric + " mm" : undefined;
+}
+
 export function needleLabel(size, tunisian) {
   if (!size) return undefined;
-  const value = size.pretty_metric ?? (size.metric ? size.metric + " mm" : undefined);
+  const value = millimetres(size);
   if (!value) return undefined;
   if (tunisian) return value + " gagalı şiş";
-  if (size.hook || size.crochet) return value + " tığ";
+  if (size.crochet === true) return value + " tığ";
+  if (size.knitting === true) return value + " şiş";
+  if (size.hook) return value + " tığ";
   return value + " şiş";
+}
+
+// Ravelry pattern-category permalink -> our object category (children map via their ancestors).
+export const PC_TO_KEY = {
+  slippers: "patik",
+  doily: "dantel", tablerunner: "dantel", tablecloth: "dantel", placemat: "dantel",
+  rug: "paspas",
+  washcloth: "lif", bathmitt: "lif", scrubber: "lif",
+  vest: "yelek",
+  hat: "sapka",
+  scarf: "atki",
+  "shawl-wrap": "sal",
+};
+
+export function categoryFromPatternCategories(patternCategories) {
+  for (const pc of patternCategories ?? []) {
+    for (let node = pc; node; node = node.parent) {
+      if (Object.hasOwn(PC_TO_KEY, node.permalink)) return PC_TO_KEY[node.permalink];
+    }
+  }
+  return undefined;
 }
 
 const ATTRIBUTES = {
