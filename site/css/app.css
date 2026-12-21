@@ -17,7 +17,9 @@ button,a.button{font:inherit;color:inherit}
 button:focus-visible,a:focus-visible{outline:4px solid #FFFFFF;outline-offset:2px}
 
 /* ---------- app frame ---------- */
-#app{display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:640px;margin:0 auto;background:var(--bg)}
+/* the shell is pinned to the viewport: the document itself never scrolls, so the tab bar cannot drift when the view is scrolled */
+body{overflow:hidden;overscroll-behavior:none}
+#app{position:fixed;inset:0;display:flex;flex-direction:column;max-width:640px;margin:0 auto;background:var(--bg)}
 .view{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
 .view::-webkit-scrollbar{display:none}
 
@@ -44,7 +46,7 @@ button:focus-visible,a:focus-visible{outline:4px solid #FFFFFF;outline-offset:2p
 .back svg{width:40px;height:40px}
 
 /* ---------- tabs ---------- */
-.tabbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:84px;background:var(--bg);border-top:3px solid var(--surface-2);flex:none}
+.tabbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:calc(84px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;background:var(--bg);border-top:3px solid var(--surface-2);flex:none}
 .tab{background:transparent;color:var(--text-2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:17px;font-weight:600;cursor:pointer;min-height:56px;min-width:0;white-space:nowrap}
 .tab svg{width:30px;height:30px}
 .tab[aria-current="page"]{color:var(--text);background:var(--surface);font-weight:700}
