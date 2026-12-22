@@ -26035,6 +26035,39 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:434520",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Crazy Easy Kid Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Red Heart With Love Premium (Solids)",
+   "beden": "toddler size 7 (with instructions to increase size)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çocuk"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/musiquebelle313/184952433/dsc_0044done_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/musiquebelle313/184952459/dsc_0046done_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/crazy-easy-kid-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:905148",
   "source": "ravelry",
   "categories": [
@@ -26073,6 +26106,215 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/cable-owl-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:174770",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Crochet Button Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Hobby Lobby I Love This Cotton!",
+   "beden": "Women US SM 5/6, MED 7/8, LARGE 9/10",
+   "zorluk": 1,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Dikişsiz"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/heleninkorea/96102173/SANY0178_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/a11i50n2202/85194602/Picture_180_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/crochet-button-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:53124",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Felted Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "8.0 mm şiş",
+   "beden": "Child Medium / Women's S, M, L / Men's S, M, L",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Düz örülür",
+    "Yetişkin",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TooCozy/582041743/2155797305_0d4f4aa37a_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CheeseSticks/580682873/2853468030_91392c9aa9_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/1/5/2155797305/2155797305.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CheeseSticks/579454893/2853468030_91392c9aa9_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/felted-slippers-6",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:142526",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Crocheted Slipper Socks",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "3.75 mm tığ",
+   "ipAdi": "Caron Simply Soft",
+   "beden": "small, medium, large",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Emalahowski/211474078/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/crochetkim/14651049/crochetedslippersocks_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/crocheted-slipper-socks",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:44801",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Pikasniikkerit Quick Sneakers",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Novita 7 Veljestä",
+   "beden": "Medium",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Helmis/523217671/256185528_bf4c6a7daf_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Helmis/523271255/256185528_bf4c6a7daf_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HildeC/574168397/2607694779_a60aedaa3b_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HildeC/573912889/2607694721_75e454cb17_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Helmis/566658993/1704157854_2fe5a757a1_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mirella/529466999/3390086924_480b7487ea_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/4/7/1/4715944923/4715944923.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sauvageblue/523697580/2591190758_2e7765e8b9_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/fairytale80/523263696/2195053051_afe1f881a5_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Helmis/566928776/1704157854_2fe5a757a1_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/pikasniikkerit-quick-sneakers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:142527",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Knitted Slipper Socks",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Caron Simply Soft",
+   "beden": "small, medium, large",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Lastik örgü",
+    "Dikişli",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MaryleeK/276178488/112NK_KnitSlipperSocks_SC_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/crochetkim/14651243/knittedslippersocks_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/knitted-slipper-socks",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -26528,6 +26770,47 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:7444",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Felted Mocs For the Whole Family",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Bartlettyarns 3-ply",
+   "beden": "Infant, Toddler, Child, Teen (5-8), Women (8-10), Man (10-13…",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Bebek",
+    "Çocuk",
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/1/9/1/1910299642/1910299642.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/1/5/2155105110/2155105110.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marrisa/561926456/399993399_566dcdc095_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/felted-mocs-for-the-whole-family",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:54827",
   "source": "ravelry",
   "categories": [
@@ -26877,6 +27160,43 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:25618",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "En pointe -tossut",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Sandnes Garn Tove",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hasbu/563859183/1514116312_b725fa3728_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hasbu/563903506/1513264331_99faa972eb_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/1/0/9/1093740331/1093740331.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/en-pointe--tossut",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:706801",
   "source": "ravelry",
   "categories": [
@@ -26914,6 +27234,52 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/cold-winter-warm-feet",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:107205",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "113-4 Compass Points",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "2.5 mm şiş",
+   "ipAdi": "Garnstudio DROPS Fabel",
+   "beden": "See notes below",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Dikişli",
+    "Düz örülür",
+    "Kadın",
+    "Genç"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/460829046/4-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/460829044/4b-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/9/3/3937431184/3937431184.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kotka/13220490/slippersdrops_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kotka/17211265/slippersky301_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/113-4-compass-points",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -27861,6 +28227,53 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:215755",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Soxie's",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Malabrigo Yarn Rios",
+   "beden": "Small, Medium, Large",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Burgulu",
+    "Lastik örgü",
+    "Tek parça",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BobbySoxie/47084105/Soxies1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BobbySoxie/47084185/Soxies2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BobbySoxie/47084255/Soxies3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BobbySoxie/47084298/Soxies4_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/soxies",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:413563",
   "source": "ravelry",
   "categories": [
@@ -27922,6 +28335,53 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/150-4-little-red-riding-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:394281",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Children's Sizes 10-2 Bunny Hops The Classic and Year-Round Slipper",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "3.75 mm tığ",
+   "ipAdi": "Lion Brand Wool Ease Solids, Heathers, Twists",
+   "beden": "Children's sizes 10, 11, 12, 13, 1 and 2",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yuvarlak örülür",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/155085648/il_570xn.441026742_5khn_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/155085721/il_570xn.441026096_ef1y_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/155085856/il_570xn.441026446_gty2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/155085775/il_570xn.441026348_5fak_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/155085907/il_570xn.441026580_1pjm_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/childrens-sizes-10-2-bunny-hops-the-classic-and-year-round-slipper",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -28490,6 +28950,43 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:2586",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Felt Ballerina Slippers (AC14)",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "6.5 mm şiş",
+   "beden": "Child's small through Women's large; finished sizes approx 6…",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Çocuk",
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FTknits/222059/ac14_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/haddy/561648476/530860879_a772d205b8_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/felt-ballerina-slippers-ac14",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:27237",
   "source": "ravelry",
   "categories": [
@@ -28531,6 +29028,40 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/keep-away-felted-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:141901",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Snuggly Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "TLC Essentials Solid",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mintyfresh/14414438/Gifts_booties_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/snuggly-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -29355,6 +29886,61 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:276672",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Little Duffers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "beden": "Finished foot lengths between 4\" & 7½\"",
+   "zorluk": 1,
+   "ozellikler": [
+    "Bebek",
+    "Çocuk",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Dikişsiz"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mindie/79152621/LDuffers1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nijntjefliegt/198317344/file0_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Pemby/260199741/IMG_20141022_111851_114_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mindie/79152686/LDuffers2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mindie/79152858/LDuffers4_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ortsandaughts/217111538/Little_Duffers__02_and__03_and__04D_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mindie/79152973/LDuffers3_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mindie/79153130/L_BDuffers_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/little-duffers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:195946",
   "source": "ravelry",
   "categories": [
@@ -29565,6 +30151,41 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:443032",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Toddler Little Dot Mary Janes",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "3.75 mm tığ",
+   "ipAdi": "Caron Simply Soft",
+   "beden": "5, 6, 7, 8",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bethydeary/444631175/crochettoddlerlittledotmaryjanespattern7WM_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bethydeary/444631172/crochettoddlerlittledotmaryjanespattern4WM_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bethydeary/190794305/ToddlerLittleDotMaryJanesCrochetPattern_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/toddler-little-dot-mary-janes",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:373782",
   "source": "ravelry",
   "categories": [
@@ -29604,6 +30225,37 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/tot-hops-toddler-bunny-slipper-the-classic-and-year-round-slipper",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:535194",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Basetøfler",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Rauma Vamsegarn",
+   "beden": "S-M-L",
+   "zorluk": 2,
+   "ozellikler": [
+    "Keçeleştirilmiş",
+    "Dikişsiz",
+    "Yukarıdan aşağı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dottelot/275097261/sutsko_-_steen_3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/basetfler",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -29784,6 +30436,52 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/dzonba---the-himalayan-slipper",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:81902",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "109-57 Court Jester",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "6.5 mm şiş",
+   "ipAdi": "Garnstudio DROPS Snow",
+   "beden": "See notes below",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür",
+    "Genç",
+    "Çizgili",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/theladywyvern/1627491/57-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/864781619/57b-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/2/0/3204113370/3204113370.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/8/0/2800849372/2800849372.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/109-57-court-jester",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -30386,6 +31084,47 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:175147",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Men's & Lady's Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Bernat Super Value Solids (Vintage)",
+   "beden": "Ladies' 7/8 (Men's 9/10)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Dikişli",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jenspin/26638211/image_4756_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/funkmaster/82082858/P1050332_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sandeleh/53051653/adult_slipper_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/8/1/7/8171464525/8171464525.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mens--ladys-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:280551",
   "source": "ravelry",
   "categories": [
@@ -30473,6 +31212,276 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:401877",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Shlippers - Felted Slippers, super EASY pattern!",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.5 mm şiş",
+   "beden": "U.S. Women's sizes: SM (6-7.5), MED (8 -9.5), L (10 - 10.5),…",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür",
+    "Keçeleştirilmiş"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/160573204/orange_5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TinaCAR/495633112/ezwuhsumrct-becndjld2pvvhi27nhejgfywfoyif6xnrfmmble2wvtx40zp3ouklqyfzqq3ltywbfemabbsex4ozcczdnpyyj7-_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/crochetwithbeads/397315445/SAM_0379_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mumut2/159191562/yarma_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kierre/372201650/image_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Etha/159049761/shlippers3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/160573256/MVC-007L_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kweeve/194509689/Image_1_-_Version_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kweeve/194509823/IMG_0300_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/spksfroggy/279831540/SAM_3567_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/alberh/159768170/IMG_2885_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/spksfroggy/295544782/SAM_3768_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Antalee/258816829/IMG_9403_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kierre/372201651/image_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitnspin/160005320/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/alberh/159768046/IMG_2883_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/160573246/Pink_sunlight_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dimdgrl/160164295/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/160573382/blu_stripe_10_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/160573402/group_shot3_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/160573495/White_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/shlippers---felted-slippers-super-easy-pattern",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:3231",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mary Jane Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Bulky or Chunky yarn",
+   "beden": "women's shoe sizes 5 - 9",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Dokulu",
+    "Dikişli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PurlsWannaHaveFun/561846921/494785237_67d0d3ea59_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/katbaro/568251522/230977740_2883336299_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/katbaro/566688759/236855618_c3f266f088_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/katbaro/579509710/236855501_2ba9ec6db0_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mary-jane-slippers-11",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:425079",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "8-Row Felted Slippers, Crochet Scuffies",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Kalın",
+   "tigSis": "10.0 mm tığ",
+   "beden": "U.S. Women's sizes: Sm = 6/7, Med = 7.5/8.5, Lg = 9/9.5, XL …",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/178095238/photo_68_b_medium_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/1/0/9/10955481233/10955481233.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/178095754/thumb_8579_64221_8RowSlippersCrochetScuffies_5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/178095710/thumb_1467_64221_8RowSlippersCrochetScuffies_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/9/4/2/9424471078/9424471078.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kriskrafter/178095370/photo_59__medium_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/9/4/2/9423770808/9423770808.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TBForest/176455267/8row3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TBForest/176455357/8row4_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/8-row-felted-slippers-crochet-scuffies",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:20188",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Tropical Punch Slipper Socks",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Jaeger Matchmaker Merino Aran",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MamaBear/563172413/1358786505_2bd37ea69b_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MamaBear/563129170/1321394588_968a227abd_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MamaBear/563146106/1321394784_bb916ea671_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MamaBear/563126568/1320507171_685c7e2284_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MamaBear/579815249/2842933228_9a18184665_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tropical-punch-slipper-socks",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:113156",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "60. Huovutetut tossut kukkakoristeella",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "10.0 mm tığ",
+   "ipAdi": "Novita Huopanen",
+   "beden": "37, 38, 39, 40",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Dikişsiz",
+    "Yuvarlak örülür",
+    "Düz örülür",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jachica/13283088/IMG_3146_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/1/7/3175907503/3175907503.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/60-huovutetut-tossut-kukkakoristeella",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:222519",
   "source": "ravelry",
   "categories": [
@@ -30553,6 +31562,58 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/felted-slippers-9",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:355676",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Furryluscious Women's Crochet Boot",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Knit Picks Brava Bulky",
+   "beden": "Women's sizes 5-11",
+   "zorluk": 2,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/126649799/il_570xn.387687284_e0ke_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nadody/226882878/document_upload26155-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/126648504/il_570xn.387686315_avi2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/126649311/il_570xn.387687326_hxnp_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/126649500/il_570xn.387687348_8cpy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/126649695/il_570xn.387687376_hiot_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Brittney89/126303384/2012-10-22_13.00.35_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twogirlspatterns/126755718/il_570xn.386484982_6wx0_medium_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/furryluscious-womens-crochet-boot",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -30669,6 +31730,102 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/velvety-soft-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:13944",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Little Snugs",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittypace/2263913/child_snugs_kicking_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittypace/2264005/child_snugs_kicking_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitandfit/580223047/2257820649_906dd8b327_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/GraceIvy/581465335/1419530888_6a2743e31a_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/1/4/1/1419530890/1419530890.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/8/4/2843287859/2843287859.jpg"
+   },
+   {
+    "url": "https://farm3.static.flickr.com/2060/2125294209_63091c5eb0_z.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Pezdiva/580172096/1588063317_a3bc2a7c45_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/little-snugs",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:327088",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "142-39 Splash Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Garnstudio DROPS Big Fabel",
+   "beden": "Foot length: 22-24-27 cm / 8¾”-9½”-10½”",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/1148144490/39-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knispeltante/199130430/20131208_135737_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/1148144493/39b-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/alfa4bravo/202642679/DSC_6921_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/142-39-splash-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -30875,6 +32032,94 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/bed-peds",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:173682",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Summer Cable Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "TLC Cotton Plus Solid",
+   "beden": "Women's Small - Medium - Large - X-L",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Burgulu",
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KLC/22766035/Mom_Knitting_Pictures_2010_028_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/summer-cable-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:618910",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Farmhouse Flats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Berroco Vintage® Chunky",
+   "beden": "Infant, Child S, Child M, Child L, Adult S, Adult M, Adult L",
+   "zorluk": 1,
+   "ozellikler": [
+    "Bebek",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Tek parça"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MelissaStajda/786168837/86F86D27-9CE3-48A4-86E6-99A58198C8BD_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MelissaStajda/786168840/4A574245-26DE-4E01-B337-97E4CCD9B199_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MelissaStajda/786168839/BCC0D5F5-BC5D-4E69-B3C9-17DD0E9AA34E_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MelissaStajda/786168841/F2CB63AE-CF62-4493-AAFF-D94B874CD7EA_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MelissaStajda/786168838/76E4AA52-2118-49B8-AD80-31884083D99C_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/andypanda/479477896/SimpleSlippers2_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/andypanda/479477929/SimpleSlippers1_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/andypanda/479477894/SimpleSlippers3_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/farmhouse-flats",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -31320,6 +32565,117 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/crochet-baby-slipper-3",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:150573",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Easy Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "5.5 mm şiş",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Lastik örgü",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenbird/17132114/slippers1_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CMMurray/193827331/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CMMurray/201526176/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Aprilmk/85949385/IMG_3400_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rosannaf/152153504/1362874986366_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nzsusan/32094683/004_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jennifer810/78708274/IMG_6138_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dharmabarbie/114474668/0_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/the-megan-show/136228130/IMGP0432_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenbird/20538089/slipper_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/il2kacwy/187352774/DSC03860_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/the-megan-show/194456089/60605_10101583085930390_1792526050_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Shortstack/202790486/20131227_093043_1__medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kittythemilkmaid/82077834/382575_10150480188746001_725156000_10703192_653587030_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ctam4444/74899049/slippers1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenbird/20538021/knit_slipper4_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Aprilmk/85949904/IMG_3403_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/IvyTurtle/51146954/P1160704_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/easy-slippers-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:502248",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Non-Felted Slippers - Magic Loop Version",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Red Heart Super Saver (Solids)",
+   "beden": "Adult",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mdomingue/240073449/non-felted_slippers_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/non-felted-slippers---magic-loop-version",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -32076,6 +33432,34 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:125515",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Tøfler eller nattsokker",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Sandnes Garn Kitten Mohair",
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/heisto/10326693/solveigtofler_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tfler-eller-nattsokker",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:780931",
   "source": "ravelry",
   "categories": [
@@ -32555,6 +33939,124 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:203400",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Infinite Ways Ballet Slipper",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.5 mm tığ",
+   "beden": "Small, Medium, and Large",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Keçeleştirilmiş"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MrsGillis/41602864/IMG_0104_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MrsGillis/41602935/IMG_0103_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/infinite-ways-ballet-slipper",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:12067",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Alpine Boot Slippers (AC81)",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "9.0 mm şiş",
+   "ipAdi": "Naturally Temptation",
+   "beden": "Women's sm, med & lg (to fit shoe size up to 6.5, 8.5, 10.5)…",
+   "zorluk": 2,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FTknits/218911/ac-81_medium2.gif"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gritsintn/24189433/IMG_5881_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/vamanta/523045038/1733033565_f7d8419fdb_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/alpine-boot-slippers-ac81",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:36710",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Gestrickte Filzpantoffeln",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm şiş",
+   "ipAdi": "Schachenmayr Wash + Filz-it! Solids",
+   "beden": "German size 35 - 47",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Keçeleştirilmiş"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lasore13/53535786/IMG_0019_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/2/0/7/2075129063/2075129063.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/livanja/45958563/IMG_1148_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/0/7/3076916829/3076916829.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nyneela/96103466/IMG_5612_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Guzzi/19796247/gevilte_sloffen1_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/gestrickte-filzpantoffeln",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:1134294",
   "source": "ravelry",
   "categories": [
@@ -32652,6 +34154,83 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/loopy-love-toddler-booties",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:461770",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Granny Stitch Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Red Heart Super Saver (Solids)",
+   "beden": "from Baby to Adult Male",
+   "zorluk": 1,
+   "ozellikler": [
+    "Bebek",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Unisex",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kelleyjogirl/210762734/009_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nadaibrahim/224101808/slipper_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bobwilson123/206470163/granny_stitch_slipper_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kelleyjogirl/210762754/008_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Shantilee/210233129/IMG_4327_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Shantilee/210443534/IMG_20140129_122406_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Shantilee/211132944/IMG_20140201_132438_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mnemosyn/199694609/100_2023_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yuanpao/242799889/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kelleyjogirl/210762765/010_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SolusUmbra/214923017/IMG_0750_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SolusUmbra/214923035/IMG_0751_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hookercrochet/290017115/slippers1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/NicolaKnits/275272269/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/karg107/245060533/20140801_181949_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/granny-stitch-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -32891,6 +34470,53 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:1812",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Stripey Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Bebek",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Dokulu",
+    "Tek parça",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/littleturtle/264672/1856308588_4e3a1ae924_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/littleturtle/264639/redblue_stripeyslippers_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/littleturtle/264654/1856308458_02cad4f9fe_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/twouglyducks/31066506/IMG_6984_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/littleturtle/264661/1856308480_634fc1e970_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/stripey-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:187158",
   "source": "ravelry",
   "categories": [
@@ -33112,6 +34738,40 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:140021",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Ladybug Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm tığ",
+   "ipAdi": "PolarKnit Chunky",
+   "beden": "S,M,L",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Dikişli",
+    "Yuvarlak örülür",
+    "Unisex"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/9/4/3943893012/3943893012.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ladybug-slippers-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:178937",
   "source": "ravelry",
   "categories": [
@@ -33213,6 +34873,35 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:82320",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Quick Chunky Socks",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm şiş",
+   "beden": "medium to large adult",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/swampy/3660482/socks_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittedandpurled/49578540/quick_chunky_socks_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/quick-chunky-socks",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:237469",
   "source": "ravelry",
   "categories": [
@@ -33279,6 +34968,56 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/p85-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:266593",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Summer Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Bendigo Woollen Mills Classic 8 Ply",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kathykoo/91388712/Birthday_Slippers__4__medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kathykoo/74148465/tanyas_slippers__3__medium2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kathykoo/74148522/amandas_slippers__282_29_medium_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kathykoo/74229271/kaz_slippers__3__medium2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kathykoo/74148621/kaz_slippers__6__medium2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kathykoo/74229327/bday_present_for_jess__5__medium2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kathykoo/74148562/bday_present_for_jess__6__medium2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/summer-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -33362,6 +35101,38 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/high-top-slipper-socks",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:213781",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Pavo Slipper Socks",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "Plymouth Yarn Galway Worsted",
+   "beden": "6”, 8” foot circumference",
+   "zorluk": 2,
+   "ozellikler": [
+    "Burgulu"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/chrissyg/49384397/GardinerSocks1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/chrissyg/49384458/GardinerSocks2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/pavo-slipper-socks",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -33565,6 +35336,35 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/two-tone-ballet-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:187184",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Feet Eaters",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "zorluk": 2,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mochimochiland/30945689/feeteaters_ravelry_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Armida21/101021243/IMG_1700_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/feet-eaters",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -33893,6 +35693,82 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/desert-boots-and-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:199076",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Cabled Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Bernat Softee Chunky Solids & Marls (Bulky)",
+   "beden": "men's 4-12, women's 5-12",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Burgulu",
+    "Dokulu",
+    "Dikişli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/natalya1905/36022424/Lime1sm_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/natalya1905/36022417/Lime4sm_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/natalya1905/86100853/Pink2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sweptfromthesea/86077307/IMGP8194_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/6/4/8/6487453469/6487453469.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cabled-slippers-6",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:212748",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Toddler Ankle Boots",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "I used 100% cotton, but they look great with any kind of yarn",
+   "beden": "12 months - 4.5\" foot length  18 months - 5\" foot length  2 …",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/5/1/9/5195884848/5195884848.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/5/1/9/5195286303/5195286303.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/toddler-ankle-boots",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -34510,6 +36386,147 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:146401",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Easy Norwegian House Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Knit Picks Wool of the Andes Worsted",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Prillarguri/107950729/20120616_083928_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bayoujac/16223442/IMG_1949_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/easy-norwegian-house-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:418065",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "149-25 Piqué",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm tığ",
+   "ipAdi": "Garnstudio DROPS Snow",
+   "beden": "US: 5/6½ - 7½/9 - 10/12 / EU: 35/37 - 38/40 – 42/44",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Düz örülür",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/172818456/25-2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/149-25-pique",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:200424",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Felted Men's Slip-ons",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "ipAdi": "Patons North America Classic Wool Worsted",
+   "beden": "Mens Sizes 7-14 or Womens Sizes 8.5-14.5",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Çift taraflı",
+    "Keçeleştirilmiş",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tearaleaf/36574362/Picture_1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tearaleaf/36574396/Picture_2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/felted-mens-slip-ons",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:18653",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Indoor Felted Boots",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.5 mm şiş",
+   "ipAdi": "Reynolds The Original Lopi",
+   "beden": "Women’s US shoe size 7.5-8.5",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sleepknitting/584671805/2228190077_91772a1153_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/2/9/3298815062/3298815062.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/indoor-felted-boots",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:830043",
   "source": "ravelry",
   "categories": [
@@ -34910,6 +36927,39 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:683686",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Ipanema Espadrilles",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Wool and the Gang Mixtape ",
+   "beden": "US 5 to 10 / UK 3 to 8 / EU 36 to 41",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/woolandtheganghq/393755619/11_Ipanema_Espadrilles_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/woolandtheganghq/393755680/12_Ipanema_Espadrilles_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ipanema-espadrilles",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:550650",
   "source": "ravelry",
   "categories": [
@@ -35300,6 +37350,40 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/quickie-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:173870",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Winter and Summer Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "ipAdi": "Classic Elite Yarns Summer Set",
+   "zorluk": 2,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VeronikAvery/970879672/Winter_slippers-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/burntviolet/122893583/P1140384_copy_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/winter-and-summer-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -35707,6 +37791,44 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:3433",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Suede Soled Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Yetişkin",
+    "Lastik örgü",
+    "Dikişli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/norahknits/523421249/2118713583_8c516d1ffa_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/norahknits/523421264/1459804715_b76a7a0c97_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/betsyogara/523422576/2214822679_f7ee230cf4_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/suede-soled-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:374817",
   "source": "ravelry",
   "categories": [
@@ -35779,6 +37901,108 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/toesties-garter--rib-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:305578",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "As You Go Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Malabrigo Yarn Rios",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çizgili",
+    "Tek parça",
+    "Dikişli",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233944/01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233741/As_You_Go_slippers_by_Lena_Fedotova_V1_Cover_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233740/As_You_Go_slippers_by_Lena_Fedotova_V1_FP_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233858/001_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233859/FLATLAY_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233857/bosnian003_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233856/Bosnian_slippers__2__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233863/003_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233860/002_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233854/1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/1174233855/_01_sl_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/482667394/bosnian_slippers_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ravliki/289546858/BS_002_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/runawayknitter/97385012/slippers_007_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/as-you-go-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:208678",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "pattern106- mary jane slipper pattern",
+  "labels": {
+   "teknik": "Tığ",
+   "ipAdi": "vannas choice",
+   "beden": "one size fits most",
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/crochetmylove/43937324/slipper_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/crochetmylove/43937608/slipper2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/pattern106--mary-jane-slipper-pattern",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -36169,6 +38393,40 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/peek-a-boo-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:48157",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Toddler Moc-a-Soc - Booties",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "Knit Picks Shine Sport",
+   "beden": "1, 2, and 3 years",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Dikişli",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebekahJoy/567109802/2235012937_4269b0616e_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebekahJoy/523298602/2235014649_8f361d8e55_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/toddler-moc-a-soc---booties",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -36784,6 +39042,43 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:143965",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Toe-Up Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Red Heart Super Saver (Solids)",
+   "beden": "Women's shoe size 3–6 (small), 6–9 (medium), 8–12 (large)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cattybabbs/15103583/WR1942_pompslipps_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/llall/51358178/P1000010_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MaryleeK/125758800/871235_08_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/toe-up-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:534662",
   "source": "ravelry",
   "categories": [
@@ -36880,6 +39175,107 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/148-29-nelle",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:115705",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Toddler/Child Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Lion Brand Cotton-Ease 50/50",
+   "beden": "Small (5-7) Medium (8-10) Large (11-13)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Dokulu",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/7190383/IMGP3990_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/7190494/IMGP4003_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/7190536/IMGP3992_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/287048470/IMG_9708_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/287048483/IMG_9691_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/287048527/IMG_9662_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/287048711/IMG_9742_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/287048815/IMG_9753_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/toddler-child-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:17042",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Cable Guy Felted Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.5 mm şiş",
+   "ipAdi": "Gjestal Garn Naturgarn No. 1",
+   "beden": "medium and wide widths are both shown.",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Burgulu",
+    "Keçeleştirilmiş",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitfaery/43671571/101_0771_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ChristineP/16690778/5949_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/8/4/2840907149/2840907149.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/magsterrat/201210031/uploadedImage_medium2.png"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/1/5/5/155176469/155176469.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cable-guy-felted-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -37948,6 +40344,72 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:883059",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Velvet Ballet Pom Pom Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Bernat Velvet",
+   "beden": "Children Sizes  9/10 (11/12, 13/1, 2/3, 4/5) Adult Sizes 4/5…",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çocuk",
+    "Yetişkin",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773347/velvet_slipper5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773340/velvet_slipper9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773350/velvet_slippers2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773343/velvet_slipper8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773346/velvet_slipper3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773351/velvet_slipper11_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773342/PicMonkey_Collage15_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773344/velvet_slipper7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773352/PicMonkey_Collage13_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773355/velvet_slipper4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773348/velvet_slippers_pin_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/587773345/slipper_pin_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/velvet-ballet-pom-pom-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:520564",
   "source": "ravelry",
   "categories": [
@@ -38289,6 +40751,35 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/simple-pleasures-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:305732",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Ballet Flat Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.5 mm tığ",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/beccalovely/172348254/slippers_2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ballet-flat-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -38958,6 +41449,38 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:129806",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "06-08b Tova tøfler",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Sandnes Garn Fritidsgarn",
+   "beden": "2-4 y, 6-8 y, 10-12 y, woman, man",
+   "zorluk": 1,
+   "ozellikler": [
+    "Keçeleştirilmiş",
+    "Çocuk",
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/6/8/3681741933/3681741933.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/06-08b-tova-tfler",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:797683",
   "source": "ravelry",
   "categories": [
@@ -39467,6 +41990,91 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:87907",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "stricken und verfilzen",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "9.0 mm şiş",
+   "ipAdi": "Schachenmayr Wash + Filz-it! Solids",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Bebek",
+    "Çocuk",
+    "Yetişkin",
+    "Çizgili",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hannahknits/3324096/blogIMG_7958_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Inselrose/2428731/dscn0277_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/1/0/3103217360/3103217360.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hannahknits/3324102/blogIMG_7968_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DreaK/9405455/181SchwarzKirschFertig3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/stricken-und-verfilzen",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:264589",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Edna Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Red Heart Super Saver (Solids)",
+   "beden": "To fit women's 6–9 U.S. shoe size (9–11 U.S. sock size)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Dikişli",
+    "Granny kare"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/fairisle/73189617/edna_20slippers_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/fairisle/73190509/edna_20slippers_20detail_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/edna-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:131622",
   "source": "ravelry",
   "categories": [
@@ -39563,6 +42171,41 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/bieldy",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:100153",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Kids One Piece No-Sew Booties",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Caron Simply Soft",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Tek parça",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/1/5/3153256395/3153256395.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TerryCoon/175667226/100_1697_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/kids-one-piece-no-sew-booties",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -39727,6 +42370,40 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/hexagon-slippers-3",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:3271",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "House Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "9.0 mm şiş",
+   "ipAdi": "Manos del Uruguay Wool Clasica",
+   "beden": "to fit women’s men’s shoe size 5-7 (7-9, 9-11) 3½-5½ (5½-7½,…",
+   "zorluk": 1,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Dikişsiz",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/melc/573646907/2576798681_2421c5cce5_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/house-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -40138,6 +42815,92 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/toddler-slippers-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:720539",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Quick and Cushy Crochet Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Kalın",
+   "tigSis": "10.0 mm tığ",
+   "ipAdi": "Lion Brand Homespun",
+   "beden": "Women's Shoe Sizes: 5/6, 7/8, 9/10, 11/12",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/607321046/IMG_5772_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423647440/PatternOverlayCrochet_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/481841810/2017-11-12_0013_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lilmama3567/423726279/20170118_161755_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/481841815/2017-11-12_0012_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sarablake/423729101/IMG_8358_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648973/BrianaKDesings_1090_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/chelsie83/423683427/DSC_0056crop_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648994/BrianaKDesings_1096_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423647815/sock_20measurement_1000w_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423647947/BrianaKDesings_1049_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423647948/BrianaKDesings_1050_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648975/BrianaKDesings_1091_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648974/BrianaKDesings_1088_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648978/BrianaKDesings_1093_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648979/BrianaKDesings_1087_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648985/BrianaKDesings_1092_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648983/BrianaKDesings_1097_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648993/BrianaKDesings_1089_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/423648997/BrianaKDesings_1098_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/quick-and-cushy-crochet-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -40582,6 +43345,44 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:9269",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "acrylic or wool bulky yarn",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Unisex",
+    "Yetişkin",
+    "Dokulu",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Belinda/523700447/795223872_1224f672fe_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/pumpkinbutter/80286947/GetInline-6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisabee/562148980/757169238_9d4cc3693d_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/slippers-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:642129",
   "source": "ravelry",
   "categories": [
@@ -40665,6 +43466,85 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:625511",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Non-Stop Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm tığ",
+   "beden": "Baby (0-6 months, 6-12 months), Child (s, m, l), Adult (s, m…",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Bebek",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Tek parça"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PiaThadani/337116345/3_sizes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Victorianpotato/890732342/20221203_133849_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PiaThadani/337116467/Adult_slipper_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PiaThadani/337116503/with_embelishment_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PiaThadani/337116529/baby_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Yallara/476676795/20171013_231225_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Wazeau/454514729/IMG_20170621_181545795_BURST001_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sylvia1002/347628689/NonStop_Slippers_9_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AmazonQueenn/343705974/10404891_1074552579244344_5581676806231613218_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nyctale/343166974/file_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nyctale/343167352/file_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/marla3206/341112418/20151205_082256_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mintjellyjam/341158366/IMG_1598_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TwistedNattyB/339968987/a6fe5dde-3e93-49a3-a837-b55c72572d5e_zpskanje6n0_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittin4sanity/339149784/1125150716a_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/silphi/329655146/Non_Stop_Slippers_1__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/non-stop-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:101326",
   "source": "ravelry",
   "categories": [
@@ -40693,6 +43573,111 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/simple-man-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:205829",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Men's Felted Moc Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "8.0 mm şiş",
+   "ipAdi": "Berkshire Bulky from Webs",
+   "beden": "8 1/2 - 13",
+   "zorluk": 2,
+   "ozellikler": [
+    "Keçeleştirilmiş"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/854735350/DSCN5205_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/854735349/IMG_20170414_153704961_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/854735348/DSCN6445_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/42624073/DSCN2243_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/42624101/DSCN2245_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/42624143/DSCN2246_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/411033588/DSCN4134_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lavenderhillknits/854735351/IMG_20181214_131312455_HDR_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mens-felted-moc-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:170513",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Family Foot-Warmer Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.5 mm şiş",
+   "beden": "Child (Sm Adult, Adult, Lg Adult)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sandinmysocks/25013357/0125000913_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Theyarnengineer/161800870/010_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Duckbunni/215808530/alligator_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SailorGirlKnits/193744716/SSPX0028_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SailorGirlKnits/193744712/SSPX0020_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sandeleh/53539395/pizzaz_slippers_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sandinmysocks/25013429/0126001317_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sandeleh/53539473/rh_soft_boots_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/family-foot-warmer-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -41009,6 +43994,55 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/slocks-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:14571",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Big Snugs",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "beden": "women's, large",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittypace/2264374/snugs_on_wood_floor_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittypace/448688519/snugs_in_dooway_front_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittypace/2265308/paceboot_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittypace/2264380/snugs_in_doorway_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BlessedMess/568963009/1346476957_6468dd2110_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Painty/562127365/758446659_3769b180f9_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/big-snugs",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -41353,6 +44387,78 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:7083",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Dorm Boots",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "beden": "XS(S,M,L,XL)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Lastik örgü",
+    "Dikişli",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/brendazuk/182416467/P1030044_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/brendazuk/182416470/P1030042_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/brendazuk/182416468/P1030043_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/dorm-boots",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:427268",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Toe Cozies",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Thorobred 4ply 100% Cotton Mercerized",
+   "ozellikler": [
+    "Yetişkin",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cmardix/179803101/image_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/toe-cozies-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:175136",
   "source": "ravelry",
   "categories": [
@@ -41500,6 +44606,44 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/fuzzy-foot-socks-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:409157",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Nelly's Bosnian slippers/Nellys Bosnia tofflor",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Ullcentrum 3-ply Worsted",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür",
+    "Çizgili",
+    "Yukarıdan aşağı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Ullcentrum/165928903/bosniatoffel_3_519df2f4e087c342403e19ee_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Ullcentrum/165928895/bosniatoffel_4_519df2ffe087c3426bdbdc19_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Ullcentrum/165928889/bosniatoffel_1_519df2e4ddf2b36b91d54760_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/nellys-bosnian-slippers-nellys-bosnia-tofflor",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -41755,6 +44899,39 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:100261",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Fuzzy Boot Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "6.5 mm tığ",
+   "ipAdi": "Red Heart Light & Lofty Solid",
+   "beden": "Women's shoe 3-10",
+   "zorluk": 2,
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Dikişli",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mintyfresh/14065763/ctjf09boots_2001_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fuzzy-boot-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:349202",
   "source": "ravelry",
   "categories": [
@@ -41793,6 +44970,41 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/panzer-slippers-pattern-tiger-i",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:7832",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Striped Slipper Socks",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "8.0 mm şiş",
+   "ipAdi": "Harrisville Designs Highland",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Çizgili",
+    "Keçeleştirilmiş",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Spinsagoodyarn/574299957/2340675990_9ba8e6ae04_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LadySunkist/523739437/2262924767_9d2afbe42f_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/striped-slipper-socks",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -41866,6 +45078,58 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/booties-for-grown-ups",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:327905",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Little Oma Slippers (6 sizes)",
+  "labels": {
+   "teknik": "Tığ",
+   "tigSis": "6.5 mm tığ",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Bebek",
+    "Çocuk",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/151410972/20130305-IMG_3626-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/108723443/20120621-IMG_7365_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/108723472/20120621-IMG_7371_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/108723516/20120621-IMG_7372_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/108723560/20120618-IMG_7360_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/151411069/20130305-IMG_3671-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/151411358/20130305-IMG_3643-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mamachee/151411405/20130305-IMG_3647-2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/little-oma-slippers-6-sizes",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -42250,6 +45514,38 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:103276",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "One Piece, No Sew Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm tığ",
+   "beden": "Womens size 9",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/1/9/3193311483/3193311483.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/one-piece-no-sew-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:289445",
   "source": "ravelry",
   "categories": [
@@ -42359,6 +45655,41 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/sea-breeze-houndstooth-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:245224",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Operation Christmas Box Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.5 mm tığ",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Yuvarlak örülür",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/peanutzmom/63008321/CIMG1802_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/peanutzmom/63008403/CIMG1806_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/operation-christmas-box-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -43142,6 +46473,73 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:183556",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Babouches",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "beden": "small, medium, large",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Granny kare",
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SylvChezPlum/590604095/babouche3_medium2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/starfish15/29930573/IMG_1034_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PearlyP/216658137/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eLoomanator/120137388/DSCN2277_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Kyuuki/161382672/IMG_1999_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/4/6/7/4673295358/4673295358.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/5/0/4/5046470817/5046470817.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SylvChezPlum/29676293/babouche6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SylvChezPlum/29676334/babouche2small_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SylvChezPlum/29686552/AdBabouche_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SylvChezPlum/590603980/MontagePin3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/babouches",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:531925",
   "source": "ravelry",
   "categories": [
@@ -43273,6 +46671,83 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/cool-cotton-slip-ons",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:74528",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Felted Slippers with Rolled Cuff",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Patons North America Classic Wool Worsted",
+   "beden": "S, M, L (Shoe Size 5/6, 7/8, 9/10)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Unisex",
+    "Genç"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/beljulia/438011662/2836_1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/6/8/1/6811408383/6811408383.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Deborah55/22389627/IMG_0570_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/8/5/2859956431/2859956431.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/felted-slippers-with-rolled-cuff",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:7627",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Alpine Boots (CH47)",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "9.0 mm şiş",
+   "ipAdi": "Naturally Temptation",
+   "beden": "Child: x-small, small, medium, large, x-large",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çocuk",
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RhubarbSky/522913608/1129678220_f9e915eedb_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/FTknits/218892/ch47_medium2.gif"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/alpine-boots-ch47",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -43437,6 +46912,43 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/mini-muk-luks",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:11199",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mother's Day Cotton Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Mission Falls 1824 Cotton",
+   "beden": "US shoe size 7 to 9",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Dokulu",
+    "Dikişli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/katewhite/25701622/IMG_4792_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gar528/85570704/DSC05940_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mothers-day-cotton-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -44052,6 +47564,38 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:96316",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Slippers for Women",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm tığ",
+   "beden": "Small (5-6), Medium (7-8) and Large (9-10)",
+   "zorluk": 3,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Dikişli",
+    "Granny kare",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SylvChezPlum/583822680/3055767743_bb258471d5_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/slippers-for-women",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:763937",
   "source": "ravelry",
   "categories": [
@@ -44517,6 +48061,62 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/monster-slippers-2",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:1189298",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Hvita Crochet Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Knit Picks Provincial Tweed",
+   "beden": "S, M, L",
+   "zorluk": 2,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Düz örülür",
+    "Yuvarlak örülür",
+    "Çizgili",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/820798391/day_4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/820798394/Day_4_crochet_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/820798396/day_4__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/820798392/day_3__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/820798390/day_2-no_embroidery_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/820798393/Day_2-emboridery_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/817286765/Turkey_Trot-2021_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/817286774/Turkey_Trot-2019-2020-2021animate_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/hvita-crochet-slippers",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
@@ -45462,6 +49062,44 @@
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
+  "id": "ravelry:32751",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Bosnian slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Spar Kjøp Safirgarn",
+   "beden": "any",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Musseblomman/529455975/2325931276_e817cecfe6_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/susannesofie/3944249/dsc-0622-jpg-thumbnail1_580x435_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/1/9/0/1908767479/1908767479.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/1/9/0/1909650216/1909650216.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bosnian-slippers",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
   "id": "ravelry:870463",
   "source": "ravelry",
   "categories": [
@@ -45615,6 +49253,51 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/131-43-chili",
+  "addedAt": "2026-12-20T16:00:00.000Z"
+ },
+ {
+  "id": "ravelry:439491",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Trim Clogs",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.5 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220® Heathers",
+   "beden": "Child’s X-Small (Child’s Small, Child’s Medium, Child’s Larg…",
+   "zorluk": 2,
+   "ozellikler": [
+    "Keçeleştirilmiş",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KatieStartzman/188414985/Screen_Shot_2013-10-10_at_9.52.00_AM_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jenneb/257916505/photo-2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/duolaura/202496509/12.13teal1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/STCcraft/185960695/KnittedSlipperBook_p59_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnaBrophyKnits/198993935/DSC_0365_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/trim-clogs",
   "addedAt": "2026-12-20T16:00:00.000Z"
  },
  {
