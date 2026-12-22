@@ -1,5 +1,34 @@
 [
  {
+  "id": "ravelry:1195099",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Seasons Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Ístex Léttlopi",
+   "beden": "1 Women S,M (2) Women L",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ozetta/947929928/IMG_6123_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ozetta/947930046/IMG_2026_2_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/seasons-slippers",
+  "addedAt": "2026-12-22T04:40:35.676Z"
+ },
+ {
   "id": "ravelry:7390238",
   "source": "ravelry",
   "categories": [
