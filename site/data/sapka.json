@@ -1,5 +1,916 @@
 [
  {
+  "id": "ravelry:1192604",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Urg Hat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Lion Brand Wool Ease Solids, Heathers, Twists",
+   "beden": "Small Medium Large",
+   "ozellikler": [
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Çift taraflı",
+    "Dikişsiz",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819691459/IMG_20211121_102449870_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819691555/IMG_20211121_102542838_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307890/IMG_20211118_152343389_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307888/IMG_20211118_152305164_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307886/IMG_20211118_152101462_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307889/IMG_20211118_152024327_3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/urg-hat",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:808522",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Heading North Hat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Dusty Tree DyeWorks Branch",
+   "beden": "One Size (fits 19-22inch head circumference)",
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/997891505/heading-north-hat-removebg-preview_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/997891514/upload_medium2"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/heading-north-hat-2",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586851",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Wild Things Hat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "The Lamb & Kid Tod Worsted ",
+   "beden": "Sizes 1 (2)",
+   "ozellikler": [
+    "Yetişkin",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870113/Wild_Things_Hat_3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870117/Wild_Things_Hat_6_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870110/Wild_Things_Hat_2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870114/Wild_Things_Hat_7_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190947431/971654CC-2E5B-4955-9D96-A9C9A433BA59_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870115/Wild_Things_Hat_8_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870111/Wild_Things_Hat_4_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870112/Wild_Things_Hat_5_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/wild-things-hat-2",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586853",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Harvest Ear Warmer",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Loops & Threads Facets Worsted",
+   "beden": "Adult/Teen",
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872192/Harvest_Ear_Warmer_6_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872189/Harvest_Ear_Warmer_5_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872193/Harvest_Ear_Warmer_4_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872188/Harvest_Ear_Warmer_3_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872191/Harvest_Ear_Warmer_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872190/Harvest_Ear_Warmer_1_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/harvest-ear-warmer-2",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586698",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Argyle Lattice Beanie",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm tığ",
+   "beden": "to fit a 51 cm (20.1 in) head",
+   "ozellikler": [
+    "Lastik örgü",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731286/01-Beanie-Front_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731419/02-Beanie-Detail_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731465/03-Beanie-Shape_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731512/04-Argyle-Swatch_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/argyle-lattice-beanie",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1294189",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Nick's Night Cap",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "15.0 mm tığ",
+   "ipAdi": "Lion Brand Wool Ease Thick & Quick",
+   "beden": "Teen/Adult Finished Hat Size: 18”-23“/ 51-56 cm in circumfer…",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466795/Nicks_Night_Cap_red_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466797/Nicks_Night_Cap_red_4_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466796/Nicks_Night_Cap_red_3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466794/Nicks_Night_Cap_red_2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466800/Nicks_Night_Cap_red_close_up_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/nicks-night-cap",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1348016",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Sweet Pea Beanie",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "Height: 9″, Circumference: 20″.",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/934337527/sweet-pea-beanie-1squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/934337528/sweet-pea-beanie-2ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/934337526/sweet-pea-beanie-3ver_1200_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sweet-pea-beanie-4",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1070256",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Whetstone",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Anzula Cricket DK",
+   "beden": "Ladies size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Burgulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarthaWissing/730993677/20200922_132544-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarthaWissing/730993673/20200922_132311-01__1__medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarthaWissing/730993674/20200922_132537-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mcwillow/746040726/IMG_7358__2__medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/IMIT/731958279/CFA8B8E0-9FDF-4741-A293-1BBCEF56075F_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarthaWissing/730993668/20200922_132259-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarthaWissing/730993671/20200922_132443-01_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/whetstone",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7544029",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Caroline Cloche",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Malabrigo Yarn Rios",
+   "beden": "XS, S, M, L",
+   "ozellikler": [
+    "Kadın",
+    "Aşağıdan yukarı",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ninaknits/1148181407/Caroline_2_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ninaknits/1148181408/Gold_Caroline_2_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ninaknits/1148181403/Caroline_3_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ninaknits/1148181414/Gold_Caroline_3_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ninaknits/1148181410/Gold_Caroline_1_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ninaknits/1148181404/Caroline_4_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ninaknits/1148181402/Caroline_1_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/caroline-cloche",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7580473",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Edgewater Balaclava",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.5 mm tığ",
+   "ipAdi": "Lion Brand Heartland",
+   "beden": "Toddler-Child (Teen / Adult S, Adult M / L, Adult Oversized)",
+   "ozellikler": [
+    "Çocuk",
+    "Yetişkin",
+    "Dokulu",
+    "Dikişli",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185829646/Edgewater_Crochet_Balaclava-Marly_Bird-Enhanced_LR--07_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185829644/Edgewater_Crochet_Balaclava-Marly_Bird-Enhanced_LR--39_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185828686/01_Original-22_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185829643/Edgewater_Crochet_Balaclava-Marly_Bird-Enhanced_LR--42_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185829648/Edgewater_Crochet_Balaclava-Marly_Bird-Enhanced_LR--01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185829649/Edgewater_Crochet_Balaclava-Marly_Bird-Enhanced_LR--36_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185829647/Edgewater_Crochet_Balaclava-Marly_Bird-Enhanced_LR--28_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185828688/04_Original-40_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185829645/Edgewater_Crochet_Balaclava-Marly_Bird-Enhanced_LR--37_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185828689/02_Original-12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarlyBird/1185828691/06_Schematic_Inches_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/edgewater-balaclava",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586903",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Heidel Hat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Sandnes Garn Atlas",
+   "beden": "One size",
+   "ozellikler": [
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisatea/1190934470/IMG_5668_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisatea/1190934495/IMG_5669_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisatea/1190934463/IMG_5666_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisatea/1190934455/IMG_5667_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisatea/1190934391/IMG_5645_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisatea/1190934309/IMG_7467_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lisatea/1190934300/IMG_7466_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/heidel-hat",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7508932",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Rum Runner",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Magpie Fibers Nest Worsted ",
+   "beden": "16.75(20,23.25)”/42.5(50.75,59)cm circumference around head.",
+   "zorluk": 3,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Burgulu",
+    "Lastik örgü",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149948/IMG_5723_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149924/IMG_5655_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149205/IMG_7238_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149928/IMG_5704_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149930/IMG_5728_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149202/IMG_7209_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149925/IMG_5737_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/babycocktails/1128149201/IMG_7233_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/rum-runner",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586955",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Palimne",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "La Bien Aimée Merino DK",
+   "beden": "3 Sizes",
+   "ozellikler": [
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarGueNee/1191019693/IMG_5340_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarGueNee/1191019975/IMG_5322_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarGueNee/1191019836/IMG_5344_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarGueNee/1191019854/IMG_5330_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarGueNee/1191019783/IMG_5339_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarGueNee/1191019752/IMG_5327_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/palimne",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586927",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "cap ear warmer",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Himalaya Super Soft",
+   "ozellikler": [
+    "Tek parça"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitmeshop/1190982605/photo_2026-12-23_00-56-24_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cap-ear-warmer",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7495135",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Granny Jester Hat",
+  "labels": {
+   "teknik": "Tığ",
+   "ozellikler": [
+    "Dikişli",
+    "Tek parça",
+    "Granny kare",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1121745975/855f5791-ffde-4e44-aba4-1fdbd5b9b329_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1121745976/d4dfcc3e-04bc-47cf-9d79-4285d0a2c95d_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1121745980/b6deca2f-2e33-433f-a174-9bc1fbc9d428_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1121745974/775043ff-ae10-47bb-a85b-3f626d1d55f3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1121745977/441afb20-3f21-49e7-81af-79ac6dc9744f_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1121745978/163efe50-8665-4541-95f2-19a65a4cb512_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1121745979/e6a0c4f9-0c61-4e44-852d-7dca1753cb5e_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326925/cf841524-73cf-43bf-a267-07e0377b034e_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326926/fdd8d09b-3721-41bb-a946-3f423651301f_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326928/ee5d8bac-a8c6-4b7c-ae44-f714c7b97e69_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326943/e778f94c-a683-4440-a1f6-f0321f635fa1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326927/e67c2535-3fcb-4964-9925-c651599f9194_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326929/d3fadabc-3af4-40da-9a98-b8765359e134_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326922/b44505b2-29d6-42e6-b7de-aa474996cdb0__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326941/b7de1813-5942-49b9-bff8-900edb7a4eb6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326932/b6ca44e3-a885-44dd-9b5e-09cb0d85e7ff_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326931/3773892c-016a-4fca-9441-03007510ecb5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326923/4d7a46bc-b800-4cb5-ba49-975a2acfed82_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326930/4c265c41-fc57-47be-a56b-308c33290bad_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326924/4b6e5e17-efb4-49ce-93cd-89bf25ca2255_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LizzieB777/1116326921/3e2dc311-d619-4b6f-b13d-7d40bb03219b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/granny-jester-hat",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586168",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Reporanka Hat / Reporanka-pipo",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "2.5 mm şiş",
+   "ipAdi": "Filcolana Arwetta ",
+   "beden": "Head circumference 21.3–22 in / 54–56 cm",
+   "ozellikler": [
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Kaaleppi/1176405443/IMG_20261023_122929_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Kaaleppi/1176404969/IMG_20261023_122939_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/reporanka-hat---reporanka-pipo",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7578195",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Bibi Hood",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Rauma Lun Merino",
+   "beden": "1",
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015467/B5B452C0-A670-4587-9076-8CF9E2A29B97_2_medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015491/IMG_1677_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015478/IMG_1469_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015496/IMG_1983_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015466/IMG_1660_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015471/IMG_1707_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015469/IMG_1471_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015481/IMG_1715_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015476/IMG_1741_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015484/IMG_1908_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015486/IMG_1952_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015479/IMG_1600_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ingriddyb/1184015470/862F4D3D-06D8-48E1-99A0-6CEE0374C772_medium2.PNG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bibi-hood",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7321923",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "The Brioche Beanie",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Garnstudio DROPS Baby Merino",
+   "beden": "S/M (M/L)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür",
+    "Çizgili",
+    "Çift taraflı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/martekamperud/980446780/IMG_9248_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/martekamperud/980446774/IMG_9235_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/martekamperud/980446775/IMG_9245_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/martekamperud/980446779/IMG_9240_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/martekamperud/980446773/IMG_9292_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/the-brioche-beanie",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:806516",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Bold Four by Four Ribbed Hat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Noro Big Kureyon",
+   "beden": "Adult",
+   "zorluk": 1,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Lastik örgü",
+    "Dikişli",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/qpknits/498645637/hat4x4tan_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/qpknits/501346006/hat4x4gren_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bold-four-by-four-ribbed-hat",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
   "id": "ravelry:7586572",
   "source": "ravelry",
   "categories": [

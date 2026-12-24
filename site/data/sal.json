@@ -1,5 +1,901 @@
 [
  {
+  "id": "ravelry:7389436",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Coral Reef Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Qing Fibre Melted Baby Suri",
+   "beden": "Length: 197 cm / 77.5“, depth: 90 cm / 35.5“, adjustable",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Çift taraflı",
+    "Lastik örgü",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425659/Coral_Reef_Shawl_L_10_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425654/Coral_Reef_Shawl_L_03_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425661/Coral_Reef_Shawl_L_02_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425656/Coral_Reef_Shawl_L_01_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425651/Coral_Reef_Shawl_L_04_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425650/Coral_Reef_Shawl_L_09_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425652/Coral_Reef_Shawl_L_06_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425653/Coral_Reef_Shawl_L_05_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425649/Coral_Reef_Shawl_L_08_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425655/Coral_Reef_Shawl_L_07_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023426103/Coral_Reef_Shawl_RS_s_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023426104/Coral_Reef_Shawl_WS_s_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/coral-reef-shawl-6",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1188961",
+  "source": "ravelry",
+  "categories": [
+   "sal",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Cast the Circle Wrap",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "7.0 mm şiş",
+   "ipAdi": "Lion Brand Heartland",
+   "ozellikler": [
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Saçaklı",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084271/IMG_20211107_125109936_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084269/IMG_20211107_125109936_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084273/IMG_20211107_124659434_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084272/IMG_20211107_124718394_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084270/IMG_20211107_124729891_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084274/IMG_20211107_125752832_2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cast-the-circle-wrap",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:621585",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Lotus Garden Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Zwerger Garn Opal Uni Solid 4-ply / 4-fach",
+   "beden": "S-M-L",
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335535003/LotuskuvaS2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335533677/IMG_0659_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335533619/IMG_0706_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnaSi/346009650/WP_20151229_006_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335533622/IMG_0696_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/lotus-garden-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1299346",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Starlight Cable Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "16.5″ wide. 69″ long.",
+   "ozellikler": [
+    "Yetişkin",
+    "Burgulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502646/crochet-cable-stitch-shawl-pattern-3squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502647/crochet-cable-stitch-shawl-pattern-6squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502645/crochet-cable-stitch-shawl-pattern-2hor_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502648/crochet-cable-stitch-shawl-pattern-1ver_1200_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/starlight-cable-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:806360",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Sailing Stone Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Universal Yarn Deluxe Chunky",
+   "beden": "One Size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Kadın",
+    "Unisex",
+    "Yetişkin",
+    "Burgulu",
+    "Çift taraflı",
+    "Tek parça",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503016/Sailing_Stone_back_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503010/Sailing_Stone_back_detail_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503012/Sailing_Stone_tassel_detail_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503013/Sailing_Stone_three_quarter_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503018/Sailing_Stone_back_inside_out_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503014/Sailing_Stone_back_over_shoulder_hi-res_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sailing-stone-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586552",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Bernadette Shawl Pentagon",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "2.25 mm tığ",
+   "ipAdi": "Daisy Monet Art",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612831/IMG_20260407_105636.jpg_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612848/IMG_20260728_075925_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612997/IMG_20260406_172049_2.jpg_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612909/IMG_20260406_172728.jpg_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612849/IMG_20260728_075859_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bernadette-shawl-pentagon",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1320643",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Tulip Fields Rectangle Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "15″ wide, 70″ long",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595313/tulip-fields-rectangle-shawl-4ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595312/tulip-fields-rectangle-shawl-2ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595311/tulip-fields-rectangle-shawl-1squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595315/tulip-fields-rectangle-shawl-3ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595314/tulip-fields-rectangle-shawl-5hor_1200_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tulip-fields-rectangle-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:849424",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Newgrange",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Stolen Stitches Nua Sport",
+   "beden": "One Size",
+   "zorluk": 4,
+   "ozellikler": [
+    "Burgulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lucyhague/640738195/newgrange-mid-8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lucyhague/640738310/newgrange-mid-7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lucyhague/640738337/newgrange-mid-4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lucyhague/640738319/newgrange-mid-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Littlefellers/536532220/Newgrange_IMG_3052_Lo_Res__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Littlefellers/536532323/Newgrange_IMG_3071_Lo_Res__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Littlefellers/536532321/Newgrange_IMG_3039_Lo_Res__1__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/newgrange",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586582",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Golden Hour Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Malabrigo Yarn Caprino",
+   "beden": "Unique Size",
+   "ozellikler": [
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190618594/Golden_Hour_Shawl__3__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190618601/Golden_Hour_Shawl__4__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190618568/Golden_Hour_Shawl__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190618569/Golden_Hour_Shawl__2__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190618602/Golden_Hour_Shawl__5__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/golden-hour-shawl-3",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7296766",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Weekend Away",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "The Lamb & Kid Birdie",
+   "beden": "One Size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheLambAndKid/960235230/IMG_5809_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheLambAndKid/960235231/IMG_5807_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheLambAndKid/960235226/IMG_5806_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheLambAndKid/960235232/IMG_5808_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/weekend-away",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586581",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Metta Wrap",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Malabrigo Yarn Caprino",
+   "beden": "Unique Size",
+   "ozellikler": [
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190621336/Metta_Wrap__3__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190621356/Metta_Wrap__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190621337/Metta_Wrap__4__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kristelnc/1190621357/Metta_Wrap__2__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/metta-wrap",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7539681",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Bouquet Basket Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Qing Fibre Yak Single",
+   "beden": "One Size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Yukarıdan aşağı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1152222877/5_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1153202532/Bouquet_Basket_Shawl_9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1152222882/2_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1152222886/3_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1152222875/6_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1152222883/1_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1153202568/Bouquet_Basket_Shawl_24_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1153202578/Bouquet_Basket_Shawl_28_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/westknits/1152222876/4_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bouquet-basket-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586788",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Marzipan Snowflakes",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Dusty Tree DyeWorks Root | wish",
+   "beden": "one size",
+   "ozellikler": [
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/1185757306/PXL_20261019_200556217__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/1185757304/PXL_20261127_205902880_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/1190825393/Screenshot_2026-12-22_075651_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/1185757301/PXL_20261127_210045523_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/1185757298/stickers_uuid_70178a87-8ae8-48df-b587-ab05a485684f_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/marzipan-snowflakes",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586907",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Spring Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ozellikler": [
+    "Kadın",
+    "Dantelli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VivianW3/1190938354/maxresdefault__1__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/spring-shawl-26",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1344853",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Labyrinth Rectangle Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "16″ wide, 68″ long",
+   "ozellikler": [
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/931822839/labyrinth-lace-crochet-rectangle-shawl-2ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/931822840/labyrinth-lace-crochet-rectangle-shawl-4ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/931822837/labyrinth-lace-crochet-rectangle-shawl-5squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/931822838/labyrinth-lace-crochet-rectangle-shawl-1squ_1200_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/labyrinth-rectangle-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:978861",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Fade into Advent",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Artemis Yarns Sock",
+   "beden": "One Size (108\"/274cm x 22.5\"/57cm)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660004421/IMG_0782-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000613/IMG_0946_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000558/IMG_0780_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000589/IMG_0929_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000554/IMG_0935_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000565/IMG_0896_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000528/IMG_0758_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000607/IMG_0910_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000574/IMG_1013_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000527/IMG_0898_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaperDaisy1/660000553/IMG_1031_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fade-into-advent",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586867",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "MGLISTY LAS",
+  "labels": {
+   "teknik": "Tığ",
+   "tigSis": "3.0 mm tığ",
+   "beden": "approx. 180-190 cm",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MotaNina/1190884585/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MotaNina/1190884465/upload_medium2"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mglisty-las",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7569363",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Fisherrow",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.25 mm şiş",
+   "ipAdi": "Sandnes Garn Cashmere",
+   "beden": "1 (2) 3",
+   "zorluk": 2,
+   "ozellikler": [
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebeccaClow/1175905107/9N0A3477_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebeccaClow/1175905114/9N0A3415_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebeccaClow/1175905122/9N0A3448_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebeccaClow/1175905113/9N0A3409_copy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebeccaClow/1175905109/9N0A3473_copy__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RebeccaClow/1175905124/9N0A3431_copy_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fisherrow",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:790502",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Acorn shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Brooklyn Tweed Loft",
+   "beden": "210 cm wingspan, 50 cm deep at the deepest part",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/1188847478/DSC_8327_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/1188847477/DSC_8361_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/1188847480/DSC_8368_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567612/IMG_4508_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/1188847474/DSC_8373_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567605/IMG_4506_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kehley/539879045/89F0D4F1-EA1B-46B2-9161-965915BC8470_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/497521565/IMG_5454_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/misaku/542077351/IMG_20180823_013715_923_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/497521562/IMG_5453_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567616/IMG_4514_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567830/IMG_4588_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567827/IMG_4589_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567824/IMG_4584_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567618/IMG_4512_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567613/IMG_4511_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567610/IMG_4507_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/irenelin1125/482567619/IMG_4520_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/acorn-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
   "id": "ravelry:805291",
   "source": "ravelry",
   "categories": [

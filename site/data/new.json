@@ -1,60 +1,453 @@
 [
  {
-  "id": "ravelry:805291",
+  "id": "ravelry:49475",
   "source": "ravelry",
   "categories": [
-   "sal"
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Garden Tablecloth",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "7.0 mm tığ",
+   "ipAdi": "Debbie Bliss Cotton DK",
+   "beden": "44 x 36 inches",
+   "ozellikler": [
+    "Dantelli",
+    "Dikişsiz",
+    "Düz örülür",
+    "Dokulu",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kaet/8972243/Spring2009_assorted_060_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/garden-tablecloth",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586571",
+  "source": "ravelry",
+  "categories": [
+   "atki"
   ],
   "tunisian": false,
   "craft": "sis",
-  "title": "Foulard Scarf",
+  "title": "Peppi Scarf",
   "labels": {
    "teknik": "Şiş",
    "ipKalinligi": "Orta",
-   "tigSis": "4.5 mm şiş",
-   "ipAdi": "Katia Paint",
-   "zorluk": 1,
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Lana Gatto New Baby Alpaca 70",
+   "beden": "One size",
    "ozellikler": [
-    "Çift taraflı",
-    "Dokulu",
-    "Tek parça",
+    "Yetişkin",
+    "Burgulu",
+    "Dikişsiz",
     "Düz örülür"
    ]
   },
   "colors": [],
   "photos": [
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Alhana/497717436/pattern-knit-crochet-woman-shawl-autumn-winter-katia-8024-376-g_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/vida-knits/1190328560/44E20E8C-BF75-4E44-AE90-A9C776B90986_medium2.jpeg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Alhana/497717495/pattern-knit-crochet-woman-shawl-autumn-winter-katia-8024-376-01-g_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/vida-knits/1190328557/EEA2265E-C81B-4BDA-B9FC-38873DB8DCF0_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/vida-knits/1190328562/17704144-F5E6-400C-B02C-C3EF521DD6F2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/vida-knits/1190328556/502386FD-7579-4A02-BE96-197EC3511F4A_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/vida-knits/1190328553/2CB855B5-AE8E-418E-A34E-EC537837E4A5_medium2.jpeg"
    }
   ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/foulard-scarf",
-  "addedAt": "2026-12-23T03:52:20.833Z"
+  "sourceUrl": "https://www.ravelry.com/patterns/library/peppi-scarf",
+  "addedAt": "2026-12-24T03:56:38.580Z"
  },
  {
-  "id": "ravelry:1350304",
+  "id": "ravelry:606218",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Simple Knit Dishcloth",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Red Heart Scrubby",
+   "beden": "7 1/2\" square",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/djstinson/324254894/LW4789_inset_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maddiebear/415527164/IMG_2282_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/djstinson/324254897/LW4789_project_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/simple-knit-dishcloth",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:17024",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Queen Anne's Lace Tablecloth #7050",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "1.5 mm tığ",
+   "ipAdi": "Coats Big Ball 20 3 Cord Crochet",
+   "beden": "60\" x 80\"",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dantelli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/5/2/2528898888/2528898888.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/QueerJoe/564376633/1556800404_67543d864c_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mym/522898087/1035120530_7e3f9d0280_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/queen-annes-lace-tablecloth-7050",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1192604",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Urg Hat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Lion Brand Wool Ease Solids, Heathers, Twists",
+   "beden": "Small Medium Large",
+   "ozellikler": [
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Çift taraflı",
+    "Dikişsiz",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819691459/IMG_20211121_102449870_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819691555/IMG_20211121_102542838_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307890/IMG_20211118_152343389_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307888/IMG_20211118_152305164_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307886/IMG_20211118_152101462_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/819307889/IMG_20211118_152024327_3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/urg-hat",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7531444",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Cecilia Check Sweater & Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Knitting for Olive Merino",
+   "beden": "(1, 2) 3, 4, 5 (6, 7, 8) 9, 10",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048274/DSC01969_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048284/DSC02083_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048275/DSC01944_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048282/DSC02090_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048268/DSC01981_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048263/DSC01980_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048280/DSC01960_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048273/DSC02082_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048286/DSC02049_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048283/DSC02068_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048271/DSC02062_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146048267/DSC01972_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146277073/cecilia_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/famkeeva/1146277064/cecilia__2__medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cecilia-check-sweater--scarf",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7420951",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Hecate Altar Cloth",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "2.5 mm tığ",
+   "ipAdi": "Alize Bella 100",
+   "beden": "14.1 inches diameter",
+   "ozellikler": [
+    "Unisex",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AfroditeGai/1058386564/logo1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AfroditeGai/1058386558/logo3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AfroditeGai/1058386570/logo_4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AfroditeGai/1058386556/IMG_20250402_154603_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AfroditeGai/1058386566/IMG_20250402_154637_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AfroditeGai/1058386560/logo_2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/hecate-altar-cloth",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:402647",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Flower Face Cleansing Pads / Scrubbies",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Lion Brand Kitchen Cotton (New)",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/petalstopicots/161187782/wm_graphic-8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/uploads/SageChocolate/650972298/BAE5A7C2-798E-4817-975C-05046006F30A_small2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JennifertheWitch/465045284/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/picofemto/430306332/IMG_2147_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mntncrone/438315936/IMG_0248_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OlgaSoleil/267391904/20141128_114501a_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/amonterz/264495579/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PaganPrefect/246313197/flower1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Artemis68/194981135/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/petalstopicots/161187785/wm_graphic-4-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/petalstopicots/161187783/wm_graphic-2-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/petalstopicots/161187784/wm_graphic-3-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/petalstopicots/161187786/wm_graphic-5-3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/flower-face-cleansing-pads---scrubbies",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:4500",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Tribble",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dikişli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/cudbnitten/586236003/3108160099_74df14af7f_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Arielluria/34979712/p1030973_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/4/5/5/4558748027/4558748027.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/brozomama/28886679/P1080802_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/0/9/3094761662/3094761662.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Charmy/562057843/732786167_4547e37868_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Arielluria/31069320/p1020451_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tribble",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7389436",
   "source": "ravelry",
   "categories": [
    "sal"
   ],
   "tunisian": false,
   "craft": "sis",
-  "title": "Moorland shawl",
+  "title": "Coral Reef Shawl",
   "labels": {
    "teknik": "Şiş",
    "ipKalinligi": "Orta",
-   "tigSis": "5.0 mm şiş",
-   "ipAdi": "Höner och Eir Nutiden ",
-   "beden": "Large, medium",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Qing Fibre Melted Baby Suri",
+   "beden": "Length: 197 cm / 77.5“, depth: 90 cm / 35.5“, adjustable",
    "zorluk": 2,
    "ozellikler": [
     "Unisex",
-    "Genç",
     "Yetişkin",
-    "Dokulu",
+    "Çift taraflı",
+    "Lastik örgü",
     "Tek parça",
+    "Dikişsiz",
     "Düz örülür",
     "Erkek",
     "Kadın"
@@ -63,1045 +456,667 @@
   "colors": [],
   "photos": [
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Taniatc/936034778/DSCF2832-1_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425659/Coral_Reef_Shawl_L_10_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitbc/934243062/IMG_8936_medium2.jpeg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425654/Coral_Reef_Shawl_L_03_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/nadelundspiel/936231848/IMG_4159_medium2.jpeg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425661/Coral_Reef_Shawl_L_02_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/ShirleyDurmaz/929438821/IMG_4093_medium2.jpeg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425656/Coral_Reef_Shawl_L_01_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Oricon/933543213/DSC_0109_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425651/Coral_Reef_Shawl_L_04_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/SusQ/932273715/IMG_9443_medium2.jpeg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425650/Coral_Reef_Shawl_L_09_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/cotncozy/934376649/20230715_141117_2_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425652/Coral_Reef_Shawl_L_06_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Highway11/936063094/IMG_4402_medium2.jpeg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425653/Coral_Reef_Shawl_L_05_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Taniatc/936035089/DSCF3340-1_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425649/Coral_Reef_Shawl_L_08_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Taniatc/936035114/DSCF3332-1_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023425655/Coral_Reef_Shawl_L_07_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Taniatc/936035132/DSCF3403-8_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023426103/Coral_Reef_Shawl_RS_s_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/Taniatc/936035157/DSCF3281-4_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/kollane/931932469/received_988647072491581_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Taniatc/936036482/DSCF3283-5_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Taniatc/936036707/DSCF3274-3_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/maliha/1023426104/Coral_Reef_Shawl_WS_s_medium2.jpg"
    }
   ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/moorland-shawl-3",
-  "addedAt": "2026-12-23T03:52:20.833Z"
+  "sourceUrl": "https://www.ravelry.com/patterns/library/coral-reef-shawl-6",
+  "addedAt": "2026-12-24T03:56:38.580Z"
  },
  {
-  "id": "ravelry:7586572",
+  "id": "ravelry:7568404",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Christmas Vibes Pot Scrubbie",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Estelle Yarns Estelle Sudz Cotton Solids - Olive",
+   "beden": "Small, Large",
+   "ozellikler": [
+    "Çizgili",
+    "Dokulu",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1164523549/Picture1_Christmas_Vibes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1164527235/Picture3_Christmas_Vibes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1164527234/Picture2_Christmas_Vibes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1164523565/Picture4_Christmas_Vibes_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/christmas-vibes-pot-scrubbie",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1147480",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Spiral Scrubby",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Yarn Bee Scrub-Ology Scrub It!",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheClicketySticks/789980736/Scubby_Pic_1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheClicketySticks/790951100/5542231F-03D0-409E-B071-BAD6DB4C4122_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheClicketySticks/789980734/Scrubby_Pic_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheClicketySticks/789980737/Scrubby_Pic_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheClicketySticks/789980739/Scrubby_Pic_2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/spiral-scrubby-2",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7568410",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Summer Vibes Pot Scrubbie",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Estelle Yarns Estelle Sudz Cotton Solids - Ocean",
+   "beden": "Small, Large",
+   "ozellikler": [
+    "Çizgili",
+    "Dokulu",
+    "Dikişli",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1165360156/Picture1_Summer_Vibes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1165360162/Picture2_Summer_Vibes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1165360159/Picture3_Summer_Vibes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gvansteelandt/1165360155/Picture4_Summer_Vibes_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/summer-vibes-pot-scrubbie",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7548335",
+  "source": "ravelry",
+  "categories": [
+   "yelek"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Ancher",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Filcolana Pernilla",
+   "beden": "S (M) L (XL)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Yetişkin",
+    "Burgulu",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Annepande/1158766634/ES_Ancher_01_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Annepande/1158766635/ES_Ancher_02_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Annepande/1158766633/ES_Ancher_04_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Annepande/1158766632/ES_Ancher_03_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ancher",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:811350",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "made for mermaids",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "madelinetosh Tosh Merino Light",
+   "beden": "one size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maschenmolch/502504599/mermaid1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maschenmolch/502731507/mermaid4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maschenmolch/502731519/mermaid6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/feiersalamander/395495017/mini4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sulora/502751950/Mermaid_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maschenmolch/502452932/100H2O2_20180211_135414_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/made-for-mermaids",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:808522",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Heading North Hat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Dusty Tree DyeWorks Branch",
+   "beden": "One Size (fits 19-22inch head circumference)",
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/997891505/heading-north-hat-removebg-preview_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/dustytreeknits/997891514/upload_medium2"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/heading-north-hat-2",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:48641",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Ovale Decke ",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "1.25 mm tığ",
+   "ipAdi": "Coats Mez Liana 10",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/confusa/2154273/biedermeier_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nibelungenland/568675120/2240009620_f0150658d6_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ovale-decke",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1188961",
+  "source": "ravelry",
+  "categories": [
+   "sal",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Cast the Circle Wrap",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "7.0 mm şiş",
+   "ipAdi": "Lion Brand Heartland",
+   "ozellikler": [
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Saçaklı",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084271/IMG_20211107_125109936_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084269/IMG_20211107_125109936_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084273/IMG_20211107_124659434_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084272/IMG_20211107_124718394_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084270/IMG_20211107_124729891_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tinkerandfern/817084274/IMG_20211107_125752832_2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cast-the-circle-wrap",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1259580",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Jaspe Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Feliz y Punto Seda 40",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KekaGuillen/868062094/IMG_8854_jpg_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KekaGuillen/868062110/IMG_8857_jpg_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KekaGuillen/868062130/IMG_8859_jpg_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KekaGuillen/868062151/IMG_8852_jpg_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KekaGuillen/868062187/IMG_8845_jpg_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KekaGuillen/868062203/IMG_8814_jpg_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KekaGuillen/868062195/IMG_8817_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/jaspe-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1304812",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Boxed Bobbles Scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "7\" x 60\"",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/901433266/boxed-bobbles-scarf-1ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/901433265/boxed-bobbles-scarf-7squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/901433264/boxed-bobbles-scarf-5ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/901433263/boxed-bobbles-scarf-process1_1200_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/boxed-bobbles-scarf",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7424800",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Seed Scrubber",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Herrschners Suds & Scrub",
+   "beden": "XS, S, M, L",
+   "ozellikler": [
+    "Çift taraflı",
+    "Dokulu",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LoisSilva/1045016916/IMG_1480_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LoisSilva/1045016915/IMG_1479_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/seed-scrubber",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586851",
   "source": "ravelry",
   "categories": [
    "sapka"
   ],
   "tunisian": false,
   "craft": "sis",
-  "title": "Blizzard Hat",
+  "title": "Wild Things Hat",
   "labels": {
    "teknik": "Şiş",
-   "ipKalinligi": "Orta",
-   "tigSis": "5.0 mm şiş",
-   "ipAdi": "Malabrigo Yarn Rios",
-   "beden": "Adult (easily adjustable to any size)",
-   "ozellikler": [
-    "Dikişsiz",
-    "Aşağıdan yukarı",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/MeredithHaataja/1190632876/IMG_5417_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/MeredithHaataja/1190632873/IMG_5418_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/MeredithHaataja/1190632874/IMG_5420_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/MeredithHaataja/1190632875/IMG_5419_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/blizzard-hat-5",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:1319852",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Lotus Tablecloth",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Orta",
-   "tigSis": "2.75 mm tığ",
-   "ipAdi": "Circulo Natural Cotton 4/4",
-   "beden": "40.5” diameter",
-   "zorluk": 2,
-   "ozellikler": [
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/CIRCULOUSA/913062235/Screenshot_2023-03-15_122527_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/CIRCULOUSA/913062233/Screenshot_2023-03-15_122410_medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/lotus-tablecloth",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:108378",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Late Night Table Runner",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "6.0 mm şiş",
-   "ipAdi": "Pisgah Yarn & Dyeing Co. Peaches & Creme Solids",
-   "beden": "8\", 10\", 12\" wide, any length",
-   "ozellikler": [
-    "Tek parça",
-    "Aşağıdan yukarı",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/sunkawakan/5630609/Late_Nite_Table_Runner2_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/late-night-table-runner",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7538688",
-  "source": "ravelry",
-  "categories": [
-   "lif"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Hi-Bubble Hobbang Scrubber",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "İnce-orta",
-   "tigSis": "4.0 mm tığ",
-   "ipAdi": "Banul (바늘이야기) Hi-bubble 하이버블",
-   "beden": "One size",
-   "ozellikler": [
-    "Dikişsiz",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358006/1_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358046/2_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358048/3_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358040/4_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358029/5_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358041/6_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358038/7_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358030/8_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358035/9_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358042/10_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358031/11_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358019/12_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358016/13_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358015/14_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358020/15_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358039/16_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358017/17_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358013/18_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358011/19_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358009/20_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358021/21_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358014/22_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/banulkorea/1152358012/23_medium2.JPG"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/hi-bubble-hobbang-scrubber",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:1044973",
-  "source": "ravelry",
-  "categories": [
-   "lif"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "0-1494 Radiant Scrubbies",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "İnce-orta",
-   "tigSis": "3.0 mm tığ",
-   "ipAdi": "Garnstudio DROPS Safran",
-   "zorluk": 1,
-   "ozellikler": [
-    "Dokulu",
-    "Tek parça",
-    "Dikişsiz",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Drops/712294926/1494-2_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Drops/712294928/1494b-2_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/0-1494-radiant-scrubbies",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:94501",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Snow Forest Yule Table Runner/Napkin Rings",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "ipAdi": "Twilleys of Stamford Lyscordet",
-   "beden": "12\" x 78\"",
-   "zorluk": 2,
-   "ozellikler": [
-    "Dantelli",
-    "Dokulu",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/583084562/3021961139_ccf85af898_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/582890087/3022041091_d70e0e7989_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/585216751/3022779674_13049806c6_z_medium2.jpg"
-   },
-   {
-    "url": "https://images4-g.ravelrycache.com/flickr/3/0/2/3021951643/3021951643.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/582938794/3022786024_bf00f2633f_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/583430418/3022788728_8f26ba9285_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/584203975/3021949197_0876ba786e_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/583141762/3021948391_014791c954_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/585459011/3021945419_38f2b8c0cd_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-h.ravelrycache.com/flickr/3/0/2/3021942077/3021942077.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/KnitYoga/583609134/3021939209_e5d02acab7_b_medium2.jpg"
-   },
-   {
-    "url": "https://images4-g.ravelrycache.com/flickr/3/0/2/3022766654/3022766654.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/snow-forest-yule-table-runner-napkin-rings",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:109167",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Meadowood Table Runner",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta",
+   "ipKalinligi": "Orta ince",
    "tigSis": "4.5 mm şiş",
-   "ipAdi": "Cascade Yarns ® Pima Tencel",
-   "beden": "12\" x 49\"",
-   "zorluk": 2,
+   "ipAdi": "The Lamb & Kid Tod Worsted ",
+   "beden": "Sizes 1 (2)",
    "ozellikler": [
-    "Dantelli",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/jenhagan/138897305/big_easy_005_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/IDknitster/64156709/002_medium2.JPG"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/meadowood-table-runner",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7376949",
-  "source": "ravelry",
-  "categories": [
-   "sal"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Matcha Mood",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Kalın",
-   "tigSis": "5.5 mm şiş",
-   "ipAdi": "Walk Collection Big Kid Mohair",
-   "beden": "74.25\" / 186 cm x 24.5\" / 61 cm",
-   "zorluk": 2,
-   "ozellikler": [
-    "Genç",
     "Yetişkin",
-    "Dantelli",
-    "Dokulu",
-    "Tek parça",
-    "Dikişsiz",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657101/IMG_4635_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/cwc/1184204852/walkcollection-20_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mjlafknit/1075201937/IMG_4269_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657091/IMG_4683_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/JuliaM-Tricote/1022416426/IMG_1440_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657093/IMG_4690_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/athenarides/1097352172/IMG_0723_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657099/IMG_4817_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/piskaralotixi/1021289990/20241013_161353_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657092/IMG_4766_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/cwc/1184213254/Walkcollection__medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657098/IMG_4791lang_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Merlings90/1020869199/IMG_5758_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657107/IMG_4877_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657097/IMG_4857_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lilahula/1025941318/Schal_lila_1_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657094/IMG_4672_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657104/IMG_4736_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/piskaralotixi/1021290193/20241013_161555_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657103/IMG_4849_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657105/IMG_4791__Kopie__medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/MerleLust/1021706208/20241015_175908_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657100/IMG_4790_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657108/IMG_4702_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/piskaralotixi/1021290845/20241013_161323_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657106/IMG_4680_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657102/IMG_4647_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mairlynd/1020657095/IMG_4637_medium2.JPG"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/matcha-mood",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:1136608",
-  "source": "ravelry",
-  "categories": [
-   "lif"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Face scrubbie + Mesh bag",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "4.0 mm tığ",
-   "ipAdi": "Loops & Threads Crème Cotton",
-   "beden": "N/A",
-   "zorluk": 1,
-   "ozellikler": []
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/zamiguz/782622764/Ravelry_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/zamiguz/782622817/Etsy-2_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/zamiguz/782622837/ravelry-2_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mickiswing/894378710/849CCF05-DBA6-4122-9DC3-0BB261A5A0E3_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/BeyondCrochetToo/872635928/Approximately_45_long__3_across_at_head__and_2_across_at_body__approximately_5_in_circumference_.__1__medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/BeyondCrochetToo/872635950/Approximately_45_long__3_across_at_head__and_2_across_at_body__approximately_5_in_circumference_.__6__medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/BeyondCrochetToo/872279921/Untitled_design__9__medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/BeyondCrochetToo/872279905/Untitled_design__12__medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/face-scrubbie--mesh-bag",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7535419",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Valhalla",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "İnce",
-   "tigSis": "3.0 mm tığ",
-   "ipAdi": "Scheepjes Whirl",
-   "beden": "100cm",
-   "ozellikler": [
-    "Dantelli"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461704/IMG_E4176_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461730/IMG_5355_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461710/IMG_E4185_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461700/IMG_5353_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461702/IMG_E4184_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461708/IMG_E4178_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461720/IMG_5356_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461706/IMG_E4182_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461729/IMG_5354_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461709/IMG_E4179_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/theguywiththehook/1149461698/da2b5e9b-62ca-4d0a-98f1-3eb227e4da43_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/valhalla-3",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:1246925",
-  "source": "ravelry",
-  "categories": [
-   "lif"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Crochet Pot Scrubber",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Orta",
-   "tigSis": "5.0 mm tığ",
-   "ipAdi": "Lion Brand Stitch Soak Scrub",
-   "beden": "one size",
-   "ozellikler": []
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/CAABCrochet/858771838/crochet_pot_scrubber_PLAIN_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/CAABCrochet/858771836/crochet_pot_scrubber_CLOSE_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/CAABCrochet/858771837/crochet_pot_scrubber_YARN_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/crochet-pot-scrubber",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7557683",
-  "source": "ravelry",
-  "categories": [
-   "sal"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Skwaer Shawl",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Çok ince (dantel ipi)",
-   "tigSis": "4.0 mm şiş",
-   "ipAdi": "ITO Sensai",
-   "beden": "onesize, adjustable for different gauges",
-   "ozellikler": [
-    "Unisex",
-    "Genç",
-    "Yetişkin",
-    "Tek parça",
-    "Dikişsiz",
-    "Yukarıdan aşağı",
     "Aşağıdan yukarı",
-    "Düz örülür",
-    "Erkek",
-    "Kadın"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/teli/1167937303/_P1A1627_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/funkysheep/1159369741/IMG_0740_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/teli/1167937304/_P1A1620_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Jaanuska76/1163256018/1000061416_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/teli/1167937301/_P1A1631_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Jaanuska76/1162813009/1000061087_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Kitten-Knittin/1162052025/20260819_164900_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/skwaer-shawl",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586411",
-  "source": "ravelry",
-  "categories": [
-   "atki"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Tyler Scarf",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Çok kalın",
-   "tigSis": "8.0 mm tığ",
-   "ipAdi": "Cascade Yarns ® 220 Superwash® Grande",
-   "beden": "Teen/Adult.",
-   "ozellikler": [
-    "Unisex",
-    "Genç",
-    "Yetişkin",
-    "Dokulu",
-    "Dikişli",
-    "Düz örülür",
     "Yuvarlak örülür",
-    "Çizgili",
-    "Erkek",
-    "Kadın"
+    "Çizgili"
    ]
   },
   "colors": [],
   "photos": [
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/MarieInNYC/1190496300/Tyler_Scarf_free_crochet_pattern_by_Underground_Crafter_1_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870113/Wild_Things_Hat_3_medium2.jpeg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/MarieInNYC/1190496301/Tyler_Scarf_free_crochet_pattern_by_Underground_Crafter_2_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870117/Wild_Things_Hat_6_medium2.jpeg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/MarieInNYC/1190496302/Tyler_Scarf_free_crochet_pattern_by_Underground_Crafter_3_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870110/Wild_Things_Hat_2_medium2.jpeg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/MarieInNYC/1190496303/Tyler_Scarf_free_crochet_pattern_by_Underground_Crafter_4_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870114/Wild_Things_Hat_7_medium2.jpeg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/MarieInNYC/1190496299/Tyler_Scarf_free_crochet_pattern_by_Underground_Crafter_5_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190947431/971654CC-2E5B-4955-9D96-A9C9A433BA59_medium2.jpeg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/MarieInNYC/1190496304/Tyler_Scarf_free_crochet_pattern_by_Underground_Crafter_6_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870115/Wild_Things_Hat_8_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870111/Wild_Things_Hat_4_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/makenaomi/1190870112/Wild_Things_Hat_5_medium2.jpeg"
    }
   ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/tyler-scarf",
-  "addedAt": "2026-12-23T03:52:20.833Z"
+  "sourceUrl": "https://www.ravelry.com/patterns/library/wild-things-hat-2",
+  "addedAt": "2026-12-24T03:56:38.580Z"
  },
  {
-  "id": "ravelry:864356",
+  "id": "ravelry:44517",
   "source": "ravelry",
   "categories": [
    "dantel"
   ],
   "tunisian": false,
   "craft": "tig",
-  "title": "Grand Lace Tablecloth",
+  "title": "Round and Round Tablecloth",
   "labels": {
    "teknik": "Tığ",
    "ipKalinligi": "İplik (dantel ipi)",
-   "zorluk": 4,
+   "tigSis": "1.65 mm tığ",
+   "ipAdi": "American Thread Company The Famous Puritan Bedspread Cotton",
+   "beden": "86''",
    "ozellikler": [
-    "Dantelli"
+    "Yuvarlak örülür"
    ]
   },
   "colors": [],
   "photos": [
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/OlgaAlex8/548037816/P9193442_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/OlgaAlex8/548037824/P9193440_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/OlgaAlex8/548037819/P9193431_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/OlgaAlex8/548037832/P9193427_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/OlgaAlex8/548037820/P6113260_medium2.JPG"
+    "url": "https://images4-a.ravelrycache.com/uploads/manwithyarn/584004158/2981992842_bc59a6f64f_b_medium2.jpg"
    }
   ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/grand-lace-tablecloth",
-  "addedAt": "2026-12-23T03:52:20.833Z"
+  "sourceUrl": "https://www.ravelry.com/patterns/library/round-and-round-tablecloth",
+  "addedAt": "2026-12-24T03:56:38.580Z"
  },
  {
-  "id": "ravelry:103148",
+  "id": "ravelry:7586853",
   "source": "ravelry",
   "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Tansu Table Runner",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "tigSis": "3.25 mm şiş",
-   "ipAdi": "Hemp for Knitting Allhemp3",
-   "beden": "66cm [26”] x 26cm [10.25”]",
-   "zorluk": 1,
-   "ozellikler": [
-    "Dantelli",
-    "Dikişsiz",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-g.ravelrycache.com/flickr/3/1/9/3193496186/3193496186.jpg"
-   },
-   {
-    "url": "https://images4-g.ravelrycache.com/flickr/3/1/9/3193496272/3193496272.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/tansu-table-runner",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7550053",
-  "source": "ravelry",
-  "categories": [
-   "lif"
+   "sapka"
   ],
   "tunisian": false,
   "craft": "tig",
-  "title": "Happy Little Scrubby",
+  "title": "Harvest Ear Warmer",
   "labels": {
    "teknik": "Tığ",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "4.5 mm tığ",
-   "ipAdi": "Jubilee Yarn Scrubby Dish ",
-   "ozellikler": []
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774604/MVIMG_20260204_092254_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774612/MVIMG_20260204_090335_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774532/MVIMG_20260204_090014_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774529/MVIMG_20260204_085937_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774530/MVIMG_20260204_085915_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774444/MVIMG_20260204_092024_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774443/MVIMG_20260204_091914_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774442/MVIMG_20260204_090818_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Crochetbkristy/1161774249/MVIMG_20260204_102748_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/happy-little-scrubby",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:91902",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Bamboo Stitch Table Runner",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "5.5 mm şiş",
-   "ipAdi": "Lion Brand Cotton-Ease 50/50",
-   "beden": "45 inches to 90 inches",
-   "zorluk": 1,
-   "ozellikler": [
-    "Çizgili",
-    "Dokulu",
-    "Tek parça",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-h.ravelrycache.com/flickr/2/9/6/2966842233/2966842233.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/bamboo-stitch-table-runner",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:96654",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Elegant Evening Table Runner",
-  "labels": {
-   "teknik": "Şiş",
    "ipKalinligi": "Orta",
-   "tigSis": "6.0 mm şiş",
-   "ipAdi": "Lion Brand Glitterspun (Aran)",
-   "beden": "13\" x 19\"",
-   "zorluk": 1,
-   "ozellikler": [
-    "Dantelli",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-h.ravelrycache.com/flickr/3/0/7/3074848598/3074848598.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/elegant-evening-table-runner",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586779",
-  "source": "ravelry",
-  "categories": [
-   "atki"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Still Air Scarf",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Kalın",
-   "tigSis": "4.5 mm şiş",
-   "ipAdi": "Copenhagen Fibers Brushed Alpaca",
-   "beden": "One Size",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Loops & Threads Facets Worsted",
+   "beden": "Adult/Teen",
    "ozellikler": [
     "Kadın",
     "Genç",
     "Yetişkin",
-    "Burgulu"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/vannmelon/1190817175/images_medium2.jpeg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/still-air-scarf",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:1330503",
-  "source": "ravelry",
-  "categories": [
-   "lif"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Crochet Face Scrubby Cloths",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Orta",
-   "tigSis": "5.0 mm tığ",
-   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
-   "zorluk": 1,
-   "ozellikler": [
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/sarahstearns/921141498/crochet-face-scrubbie-4-2.jpg__1__medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/sarahstearns/921141502/crochet-face-scrubbie-3-2.jpg__1__medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/sarahstearns/921141499/crochet-face-scrubbie-2-2_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/crochet-face-scrubby-cloths",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7411280",
-  "source": "ravelry",
-  "categories": [
-   "atki"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Dog and Bird Porcelain Scarf",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "tigSis": "2.0 mm şiş",
-   "zorluk": 3,
-   "ozellikler": [
-    "Unisex",
-    "Genç",
-    "Yetişkin",
-    "Çift taraflı",
+    "Dikişli",
+    "Tek parça",
     "Düz örülür"
    ]
   },
   "colors": [],
   "photos": [
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/KathiKun/1050660069/WhatsApp_Bild_2025-02-25_um_08.22.59_f72a1700_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872192/Harvest_Ear_Warmer_6_medium2.JPG"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/KathiKun/1050660071/WhatsApp_Bild_2025-02-25_um_08.23.18_08ff070b_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872189/Harvest_Ear_Warmer_5_medium2.JPG"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/KathiKun/1050660073/WhatsApp_Bild_2025-02-25_um_08.23.55_8a6c8ca5_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872193/Harvest_Ear_Warmer_4_medium2.JPG"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/KathiKun/1050660074/WhatsApp_Bild_2025-02-25_um_08.23.40_df2ffb24_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872188/Harvest_Ear_Warmer_3_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872191/Harvest_Ear_Warmer_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/RichTexturesC/1190872190/Harvest_Ear_Warmer_1_medium2.JPG"
    }
   ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/dog-and-bird-porcelain-scarf",
-  "addedAt": "2026-12-23T03:52:20.833Z"
+  "sourceUrl": "https://www.ravelry.com/patterns/library/harvest-ear-warmer-2",
+  "addedAt": "2026-12-24T03:56:38.580Z"
  },
  {
-  "id": "ravelry:1294439",
+  "id": "ravelry:44514",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Summer Snowflake Tablecloth #7530",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "1.4 mm tığ",
+   "ipAdi": "Clark's O.N.T. Six Cord Mercerized Crochet 20",
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LuAnnBS/67343776/Snowflake_Motif_Doily_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/summer-snowflake-tablecloth-7530",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7494352",
   "source": "ravelry",
   "categories": [
    "atki"
   ],
   "tunisian": false,
   "craft": "tig",
-  "title": "Cobblestone Scarf",
+  "title": "Fireside Symphony Scarf",
   "labels": {
    "teknik": "Tığ",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "6.0 mm tığ",
-   "ipAdi": "Red Heart Hygge Charm",
-   "beden": "One Size",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.5 mm tığ",
+   "ipAdi": "Bernat Symphony",
+   "beden": "One size, easily adjustable",
    "ozellikler": [
+    "Çift taraflı",
+    "Dokulu",
     "Tek parça",
     "Dikişsiz",
     "Düz örülür"
@@ -1110,68 +1125,992 @@
   "colors": [],
   "photos": [
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/tamarairene/1080934412/upload_medium2"
+    "url": "https://images4-a.ravelrycache.com/uploads/merripurdy/1115769906/FS1_medium2.png"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/tamarairene/1080934426/upload_medium2"
+    "url": "https://images4-a.ravelrycache.com/uploads/merripurdy/1115771224/FS5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/merripurdy/1115770444/FS4_medium2.jpg"
    }
   ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/cobblestone-scarf-7",
-  "addedAt": "2026-12-23T03:52:20.833Z"
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fireside-symphony-scarf",
+  "addedAt": "2026-12-24T03:56:38.580Z"
  },
  {
-  "id": "ravelry:592369",
+  "id": "ravelry:766218",
   "source": "ravelry",
   "categories": [
    "lif"
   ],
   "tunisian": false,
   "craft": "sis",
-  "title": "Coffee Tea or Therapy Dishcloth",
+  "title": "Facial Scrubbies",
   "labels": {
    "teknik": "Şiş",
    "ipKalinligi": "Orta",
-   "tigSis": "5.5 mm şiş",
+   "tigSis": "3.75 mm şiş",
    "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
-   "beden": "7 1/2\" wide x 8 1/2\" high (not including handle)",
+   "beden": "one size",
    "zorluk": 1,
    "ozellikler": [
+    "Çift taraflı",
+    "Tek parça"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Aleknit/463743983/20170809_165843-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ElegantWorld/545681251/IMG_6685_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Julie256/699867841/CD9A8227-F417-4117-94D7-7799117364FC_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marlene78/621098189/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Aleknit/463743995/20170809_165738-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Aleknit/518693162/20180331_101749-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/weary80/668669909/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Aleknit/518693166/20180331_101644-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maryzona/506234448/5D451631-7B6F-4501-8C8E-AAB93CFFBAF7_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Documentgeek/474925584/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AlbaNature/522779978/376DEB43-A75E-49B0-BFBE-4E5B95F0F3E7_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Aleknit/463743979/20170808_090933-01_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/tia6/527322165/20180609_114251_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/facial-scrubbies-4",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7553289",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Isolea",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Underbart Garn Silky Singles",
+   "beden": "One size",
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür",
+    "Çizgili",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Linnah/1164465871/Foto_2026-08-30_20_02_23_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Linnah/1164465868/Foto_2026-08-31_08_03_14_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Linnah/1164465867/Foto_2026-08-30_20_03_15_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Linnah/1164465898/Foto_2026-08-30_20_02_57_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Linnah/1164465872/Foto_2026-08-30_20_01_41_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Linnah/1164465876/Foto_2026-08-30_20_00_56_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Linnah/1164465881/Foto_2026-08-31_12_16_58_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/isolea",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586698",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Argyle Lattice Beanie",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm tığ",
+   "beden": "to fit a 51 cm (20.1 in) head",
+   "ozellikler": [
+    "Lastik örgü",
+    "Tek parça",
     "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731286/01-Beanie-Front_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731419/02-Beanie-Detail_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731465/03-Beanie-Shape_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SunnyCrochetPop/1190731512/04-Argyle-Swatch_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/argyle-lattice-beanie",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:924252",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mini Crazy Eights Dishcloths",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Ombres)",
+   "beden": "one size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Düz örülür",
+    "Çift taraflı",
+    "Dikişli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JuleeQue/622328174/coffeeandcoasters2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JuleeQue/622328372/coasters_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mini-crazy-eights-dishcloths",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1294189",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Nick's Night Cap",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "15.0 mm tığ",
+   "ipAdi": "Lion Brand Wool Ease Thick & Quick",
+   "beden": "Teen/Adult Finished Hat Size: 18”-23“/ 51-56 cm in circumfer…",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466795/Nicks_Night_Cap_red_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466797/Nicks_Night_Cap_red_4_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466796/Nicks_Night_Cap_red_3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466794/Nicks_Night_Cap_red_2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Carrowaycrochet1/891466800/Nicks_Night_Cap_red_close_up_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/nicks-night-cap",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:621585",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Lotus Garden Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Zwerger Garn Opal Uni Solid 4-ply / 4-fach",
+   "beden": "S-M-L",
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335535003/LotuskuvaS2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335533677/IMG_0659_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335533619/IMG_0706_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnaSi/346009650/WP_20151229_006_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/villiputti/335533622/IMG_0696_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/lotus-garden-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7583110",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "The Starlight Meadow Set",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Lion Brand Mandala Sparkle",
+   "beden": "one size- fits average adult female",
+   "ozellikler": [
+    "Kadın",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238624/IMG_0995_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238627/IMG_0971_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238625/IMG_0989_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238623/IMG_0979_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238530/IMG_0961_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238533/IMG_0960_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238532/IMG_0959_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238514/IMG_0912_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238515/IMG_0868_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238517/IMG_0763_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238526/IMG_0759_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238527/IMG_0757_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238528/IMG_0749_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EvelynAndPeter/1187238518/IMG_0731_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/the-starlight-meadow-set",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1348016",
+  "source": "ravelry",
+  "categories": [
+   "sapka"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Sweet Pea Beanie",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "Height: 9″, Circumference: 20″.",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/934337527/sweet-pea-beanie-1squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/934337528/sweet-pea-beanie-2ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/934337526/sweet-pea-beanie-3ver_1200_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sweet-pea-beanie-4",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:35114",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Summer Flowers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "1.75 mm tığ",
+   "ipAdi": "DMC Petra Crochet Cotton 5",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnettePetavy/569249184/2321619862_57edcb6fc4_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnettePetavy/582002404/2321620012_12ba42db6b_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnettePetavy/582040543/2321620172_9a1f86b0af_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnettePetavy/569130268/2320804463_91273e3fd6_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/summer-flowers",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:44395",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Governor's Lady Tablecloth #7622",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "1.3 mm tığ",
+   "ipAdi": "J&P Coats Best Six Cord Mercerized Crochet, Size 30",
+   "beden": "66\" x 88\"",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kellerina/523655323/2187022531_b7af2d769f_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ronan/163523361/lacecurtainblock_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/6/6/3665706467/3665706467.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EthelCat/8486914/gov_20_003_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/debgeroux/1050289304/spool202_no7622_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/debgeroux/1050289277/pg24_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/governors-lady-tablecloth-7622",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7365624",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Cluster V-Stitch Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Loops & Threads Impeccable Mouline / Solids",
+   "beden": "US Women's Shoe Size 6.5/7 (7.5/8, 8.5/9 9.5/10)",
+   "ozellikler": [
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheLavenderChair/1012941700/Cluster_V-Stitch_Slippers_-_Free_Crochet_Pattern_-_The_Lavender_Chair_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cluster-v-stitch-slippers",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1299346",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Starlight Cable Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "16.5″ wide. 69″ long.",
+   "ozellikler": [
+    "Yetişkin",
+    "Burgulu",
+    "Tek parça",
+    "Dikişsiz",
     "Düz örülür"
    ]
   },
   "colors": [],
   "photos": [
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/granmama/313123385/P1090629__1024x848__medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502646/crochet-cable-stitch-shawl-pattern-3squ_1200_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/TudorTutor/937107645/PXL_20230731_135605501_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502647/crochet-cable-stitch-shawl-pattern-6squ_1200_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/55yrknitter/328492407/image_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502645/crochet-cable-stitch-shawl-pattern-2hor_1200_medium2.jpg"
    },
    {
-    "url": "https://images4-a.ravelrycache.com/uploads/granmama/442163173/file0_medium2"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/granmama/313114648/P1090500_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/granmama/452797351/file0_medium2"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Patty7737/456176092/zxrh_nyd5hhc9dsrp5eib4v_sza0cg75acfnhsp2wbi_utt-zaevmbmkvztxp14qevbp7vwd-dc5mmmw212hronwnmjwbiw4j26n_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/TattooedFish/435196761/2017-03-10_14.19.08_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Patty7737/313182055/l1080926_medium2.jpg"
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/896502648/crochet-cable-stitch-shawl-pattern-1ver_1200_medium2.jpg"
    }
   ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/coffee-tea-or-therapy-dishcloth",
-  "addedAt": "2026-12-23T03:52:20.833Z"
+  "sourceUrl": "https://www.ravelry.com/patterns/library/starlight-cable-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1166763",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Polstjärna - slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Järbo  Junior Raggi",
+   "beden": "38-39",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078037/92696_07_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078036/92696_02_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078033/92696_06_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078029/92696_05_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078030/92696_04_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078032/92696_03_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078031/92696_08_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/799078035/92696_01_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/polstjarna---slippers",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:806360",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Sailing Stone Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Universal Yarn Deluxe Chunky",
+   "beden": "One Size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Kadın",
+    "Unisex",
+    "Yetişkin",
+    "Burgulu",
+    "Çift taraflı",
+    "Tek parça",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503016/Sailing_Stone_back_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503010/Sailing_Stone_back_detail_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503012/Sailing_Stone_tassel_detail_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503013/Sailing_Stone_three_quarter_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503018/Sailing_Stone_back_inside_out_hi-res_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/UniversalYarn/498503014/Sailing_Stone_back_over_shoulder_hi-res_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sailing-stone-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586552",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Bernadette Shawl Pentagon",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "2.25 mm tığ",
+   "ipAdi": "Daisy Monet Art",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612831/IMG_20260407_105636.jpg_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612848/IMG_20260728_075925_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612997/IMG_20260406_172049_2.jpg_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612909/IMG_20260406_172728.jpg_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/z-art/1190612849/IMG_20260728_075859_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bernadette-shawl-pentagon",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:1320643",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Tulip Fields Rectangle Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "15″ wide, 70″ long",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595313/tulip-fields-rectangle-shawl-4ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595312/tulip-fields-rectangle-shawl-2ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595311/tulip-fields-rectangle-shawl-1squ_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595315/tulip-fields-rectangle-shawl-3ver_1200_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kimguzman/913595314/tulip-fields-rectangle-shawl-5hor_1200_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tulip-fields-rectangle-shawl",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7456790",
+  "source": "ravelry",
+  "categories": [
+   "yelek"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Koala Vest",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "beden": "Finished bust: approx. 104 (118, 132, 146) cm / approx. 41 (…",
+   "zorluk": 2,
+   "ozellikler": [
+    "Yukarıdan aşağı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084742846/IMG_1422_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084742948/IMG_1451_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084742847/IMG_1432_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084742848/IMG_1445_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084742852/IMG_1446_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/koala-vest",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7456782",
+  "source": "ravelry",
+  "categories": [
+   "yelek"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Koala Long",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "beden": "Finished bust : approx 104 (118, 132, 146) cm / approx 41 (4…",
+   "ozellikler": [
+    "Yukarıdan aşağı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741386/IMG_1449_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741541/IMG_1440_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741542/IMG_1445_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741391/IMG_1425_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741372/B701752C-F1E7-494A-81BD-3DFB8FAAF05E_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741374/A8751A50-DBC6-42A9-A3AC-4612A9656F10_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741373/IMG_1427_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741384/IMG_1446_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/herajica/1084741376/IMG_1422_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/koala-long",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586433",
+  "source": "ravelry",
+  "categories": [
+   "yelek"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Bonbon Vest",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Ancalls 앵콜스 Argo 3 ply",
+   "beden": "One size (length and width adjustable)",
+   "ozellikler": [
+    "Burgulu",
+    "Lastik örgü",
+    "Dokulu",
+    "Aşağıdan yukarı",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509152/IMG_5403-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509164/IMG_5469-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509168/IMG_5468-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509160/IMG_5454-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509166/IMG_5452-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509159/IMG_5431-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509158/IMG_5416-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509157/IMG_5414-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509149/IMG_5374-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yessssl/1190509151/IMG_5371-2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bonbon-vest",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:47573",
+  "source": "ravelry",
+  "categories": [
+   "yelek",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Ribwarmer Revisited",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Bartlettyarns 3-ply",
+   "zorluk": 2,
+   "ozellikler": [
+    "Kadın",
+    "Unisex",
+    "Çocuk",
+    "Yetişkin",
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/turtlegirl76/523383548/2293870154_aac1eafe2f_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/turtlegirl76/523383539/2293083245_84a347ed6c_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/pennyj/523330705/2246946605_e93e0bf600_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/2/7/2278414336/2278414336.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/4/1/4/4147538919/4147538919.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ribwarmer-revisited",
+  "addedAt": "2026-12-24T03:56:38.580Z"
+ },
+ {
+  "id": "ravelry:7586982",
+  "source": "ravelry",
+  "categories": [
+   "yelek"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Balliol Vest",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Knit Picks Palette",
+   "beden": "Women’s XS (S, M, L, XL, 2XL), {3XL, 4XL, 5XL, 6XL}: to fit …",
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927320/1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927333/7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927332/8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927327/9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927319/4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927323/5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927321/6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927326/10_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927334/12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hibis411/1190927328/14_copy_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/balliol-vest",
+  "addedAt": "2026-12-24T03:56:38.580Z"
  },
  {
   "id": "ravelry:7586914",
@@ -1215,823 +2154,6 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/easy-alpine-vest",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586704",
-  "source": "ravelry",
-  "categories": [
-   "sapka"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Meow Balaclava",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta",
-   "tigSis": "4.0 mm şiş",
-   "ipAdi": "十刻 Olaf | 雪宝",
-   "beden": "F",
-   "ozellikler": [
-    "Yetişkin"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/inncloud/1190762660/IMG_3179_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/inncloud/1190762905/IMG_3185_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/inncloud/1190762665/IMG_3166_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/inncloud/1190762662/IMG_3176_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/inncloud/1190762663/IMG_3177_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/inncloud/1190762664/IMG_3178_medium2.jpeg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/meow-balaclava",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7584225",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Helena",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "İplik (dantel ipi)",
-   "tigSis": "1.75 mm tığ",
-   "ipAdi": "Aunt Lydia's Classic 10 Crochet Thread",
-   "beden": "41 cm",
-   "ozellikler": [
-    "Dantelli",
-    "Dokulu",
-    "Tek parça",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819233/20261213_153157_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819230/20261213_153113_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819235/20261213_153241_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819232/20261213_153142_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819242/20261213_152948_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819246/20261213_152916_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819236/20261213_152850_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819234/20261213_152553_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819229/20261213_152428_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819231/20261213_152338_-_Copy_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/FereshteTarband/1188819226/20261213_152330_-_Copy_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/helena-32",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586674",
-  "source": "ravelry",
-  "categories": [
-   "atki"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Easy Granny Stitch Scarf",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "3.75 mm tığ",
-   "ipAdi": "Yarn Bee Sugarwheel",
-   "beden": "5\" x 84\"",
-   "ozellikler": [
-    "Tek parça",
-    "Granny kare",
-    "Düz örülür",
-    "Çizgili"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/beatriceryan/1190740381/Easy_Granny_Stitch_Scarf_collage_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/beatriceryan/1190740372/Easy_Granny_Stitch_Scarf_Pink_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/beatriceryan/1190740373/Easy_Granny_Stitch_Scarf_Green_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/beatriceryan/1190740374/Easy_Granny_Stitch_Scarf_neck_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/beatriceryan/1190740368/Easy_Granny_St_medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/easy-granny-stitch-scarf",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:913992",
-  "source": "ravelry",
-  "categories": [
-   "dantel"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Virkad stjärnduk",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "İnce",
-   "tigSis": "2.5 mm tığ",
-   "ipAdi": "Järbo  8/4 Cotton",
-   "zorluk": 2,
-   "ozellikler": []
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/JarboGarn/614265174/91850_omslag_web_a4__1__medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/virkad-stjarnduk",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7513895",
-  "source": "ravelry",
-  "categories": [
-   "sapka",
-   "cocuk"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Leaf Hat",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce-orta",
-   "tigSis": "4.0 mm şiş",
-   "ipAdi": "Garnstudio DROPS Lima",
-   "beden": "This hat comes in 5 sizes: Newborn (0-3 months, 33-38cm), Ba…",
-   "ozellikler": [
-    "Unisex",
-    "Bebek",
-    "Çocuk",
-    "Genç",
-    "Yetişkin",
-    "Dikişsiz",
-    "Yuvarlak örülür",
-    "Erkek",
-    "Kadın"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1133257166/IMG_20260322_152813_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1163745305/IMG_20260825_095122_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ratstuff/1126902455/IMG_9333_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Mnemosyn/1130118636/20260311_162636_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1133257169/IMG_20260322_152723_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1133257167/IMG_20260322_152921_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389909/IMG_20260106_114609_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1132485475/photo_2026-02-09_23-39-061_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1132485476/photo_2026-02-09_23-39-041_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389898/IMG_20260106_121921_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389901/IMG_20260106_113859_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389897/IMG_20260106_113520_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1133257165/IMG_20260322_153110_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389902/IMG_20260106_113710_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389910/IMG_20260106_114343_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389912/IMG_20260106_114220_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1117389906/IMG_20260106_122010_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1133257168/IMG_20260325_124709_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/leaf-hat-10",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:1211502",
-  "source": "ravelry",
-  "categories": [
-   "sal"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Sock Yarn Shawl",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "tigSis": "4.0 mm şiş",
-   "ipAdi": "West Yorkshire Spinners Signature 4 ply Self Striping or Patterning",
-   "beden": "Any size",
-   "ozellikler": []
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/833922589/sockyarnshawl_mod3_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/833922595/sockyarnshawl_mod1_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/833922583/sockyarnshawl_mod2_medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/sock-yarn-shawl",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586658",
-  "source": "ravelry",
-  "categories": [
-   "atki"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Magic School Scarf (Older Kids to Adults)",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Kalın",
-   "tigSis": "6.0 mm şiş",
-   "ipAdi": "DMC Self-Striping Scarf Yarn",
-   "beden": "Older child to adult",
-   "ozellikler": [
-    "Genç",
-    "Yetişkin",
-    "Lastik örgü",
-    "Dikişsiz",
-    "Düz örülür",
-    "Çizgili"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ichikaknits/1190722470/magic-school-scarf-photo-01_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ichikaknits/1190722466/magic-school-scarf-photo-02_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ichikaknits/1190722468/magic-school-scarf-photo-03_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ichikaknits/1190722469/magic-school-scarf-photo-04_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ichikaknits/1190722465/magic-school-scarf-photo-05_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/magic-school-scarf-older-kids-to-adults",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7498583",
-  "source": "ravelry",
-  "categories": [
-   "atki"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Huxley",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "tigSis": "3.5 mm şiş",
-   "ipAdi": "Les Garçons British 4-Ply",
-   "beden": "One Size",
-   "ozellikler": [
-    "Unisex",
-    "Yetişkin",
-    "Tek parça",
-    "Dikişsiz",
-    "Yuvarlak örülür",
-    "Erkek",
-    "Kadın"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/maximtheknitter/1119544968/huxley-maxim-cyr-2-boutique-les-garcons_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/maximtheknitter/1119544990/huxley-maxim-cyr-3-boutique-les-garcons_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/maximtheknitter/1119544969/huxley-maxim-cyr-4-boutique-les-garcons_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/maximtheknitter/1119544970/huxley-maxim-cyr-5-boutique-les-garcons_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/maximtheknitter/1119544980/huxley-maxim-cyr-6-boutique-les-garcons_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/maximtheknitter/1119544976/huxley-maxim-cyr-7-boutique-les-garcons_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/maximtheknitter/1119544971/huxley-maxim-cyr-8-boutique-les-garcons_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/huxley-8",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586662",
-  "source": "ravelry",
-  "categories": [
-   "sal"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Serendipity Shawl",
-  "labels": {
-   "teknik": "Şiş",
-   "ozellikler": [
-    "Dokulu",
-    "Yetişkin",
-    "Çift taraflı",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Yarnover3000/1190940289/IMG_9333_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Yarnover3000/1190940288/IMG_9514_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Yarnover3000/1190725379/IMG_0362_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Yarnover3000/1190725377/IMG_0366_medium2.jpeg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/serendipity-shawl-10",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:770812",
-  "source": "ravelry",
-  "categories": [
-   "sal"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Raspberry Pi Shawl",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "tigSis": "4.0 mm şiş",
-   "ipAdi": "Debbie Bliss Fine Donegal",
-   "beden": "One size (approx. 145cm/57in) in diameter, but additional re…",
-   "ozellikler": [
-    "Dantelli"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/463136592/raspberrypi_hanging_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/463136431/RaspberryPi_blocking1_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/463136685/IMG_5696_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/463136871/IMG_5600_medium2.JPG"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/raspberry-pi-shawl",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7301699",
-  "source": "ravelry",
-  "categories": [
-   "sapka",
-   "cocuk"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Sock Yarn Beanie",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "tigSis": "2.0 mm şiş",
-   "ipAdi": "Regia 4-fädig Color",
-   "beden": "Newborn, 6 mths, Toddler/Child, Teen, Adult, Large Adult",
-   "zorluk": 1,
-   "ozellikler": [
-    "Bebek",
-    "Çocuk",
-    "Genç",
-    "Yetişkin",
-    "Yukarıdan aşağı"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/963869014/purplestripebeanie_modelled2_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/CapacKathy/964598877/IMG_7094_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Chilopoda/1100900804/PXL_20251111_185817214.MP_2_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Glenda/1131757063/upload_medium2"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/BobbyCB/1044872681/20250130_074046_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/963869013/pinkandbluebeanie_modelled1_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/963869011/zarasrainbow_plaincrown_medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/sock-yarn-beanie",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:923076",
-  "source": "ravelry",
-  "categories": [
-   "sapka"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Fisherman's Rib Hat",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "4.5 mm şiş",
-   "ipAdi": "Felt Fusion Organic merino aran",
-   "beden": "adult, very stretchy",
-   "ozellikler": [
-    "Genç",
-    "Yetişkin",
-    "Lastik örgü",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/621451949/Fishermansribhat_modelled_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/615380700/Fishermansribhat_side_modelled_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/615380662/Fishermansribhat_crown_flat_medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/fishermans-rib-hat-5",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7579413",
-  "source": "ravelry",
-  "categories": [
-   "sapka",
-   "cocuk"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Nisse Hat",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta kalın",
-   "tigSis": "4.5 mm şiş",
-   "ipAdi": "Lana Grossa Landlust Naturwolle",
-   "beden": "There are 6 sizes available: Newborn (0-3 months, 33-38cm), …",
-   "zorluk": 2,
-   "ozellikler": [
-    "Unisex",
-    "Bebek",
-    "Çocuk",
-    "Genç",
-    "Yetişkin",
-    "Tek parça",
-    "Dikişsiz",
-    "Aşağıdan yukarı",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1185091377/the_NIsse_Hat_Pattern_20261129_115110_0000_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660760/IMG_20261002_130455_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660748/IMG_20261106_114048_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179678411/IMG_20261106_114305_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ratstuff/1181723405/IMG_0334_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/ratstuff/1181647898/IMG_0334_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/mamalindstrom/1180268195/IMG_0044_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lors2013/1183820428/20261123_202048_1_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lors2013/1183820432/20261123_202231_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lors2013/1183820425/20261123_202044_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660754/IMG_20261106_113145_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660756/IMG_20261106_113103_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660759/IMG_20261106_113256_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Elizabeth11/1184864207/20261128_125928_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Elizabeth11/1180230035/20261108_192108_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/funkysheep/1181379895/IMG_0801_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/mamalindstrom/1180472510/IMG_0040_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/LizArti/1183786475/IMG_5010_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179678287/IMG_20261106_114157_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179678336/IMG_20261106_114231_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660746/IMG_20261106_113325_Burst01_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lilly-lein/1180231993/IMG_20261108_191538_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660750/IMG_20261106_113353_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Moni69/1181069828/20261112_091401_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660762/IMG_20261106_114024_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660763/IMG_20261106_114330_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1179660755/IMG_20261106_114419_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Wendlandrand/1185573617/Screenshot_2026_1129_222852_medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/nisse-hat",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:983056",
-  "source": "ravelry",
-  "categories": [
-   "sapka"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Snake's Heid",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce",
-   "tigSis": "2.5 mm şiş",
-   "ipAdi": "Blacker Yarns North Ronaldsay Aran",
-   "beden": "Teen, small adult, large adult",
-   "ozellikler": [
-    "Unisex",
-    "Genç",
-    "Yetişkin",
-    "Burgulu",
-    "Dantelli",
-    "Dokulu",
-    "Aşağıdan yukarı",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/643519221/snakesheid_aran_sideview_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/643519339/snakesheid_all_weights_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/stepstofindingme/1140290779/IMG_20260429_104211_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/643519274/snakesheid_4ply_sideview_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/643519230/pinkDK_onhead_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/flowform/643519189/snakesheid_aran_topview_medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/snakes-heid",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586749",
-  "source": "ravelry",
-  "categories": [
-   "yelek"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Butterfly",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta ince",
-   "tigSis": "4.5 mm şiş",
-   "ipAdi": "BC Garn Loch Lomond GOTS (DK)",
-   "beden": "one size",
-   "ozellikler": [
-    "Burgulu"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/romamor/1190799083/_20261028111525_1003_3_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/romamor/1190799652/_20261222182024_8_2_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/romamor/1190799579/_20261222182023_7_2_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/romamor/1190799148/_20261028111523_1001_3_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/romamor/1190799411/_20261028111518_996_3_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/romamor/1190799524/_20261028111524_1002_3_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/butterfly-172",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7586712",
-  "source": "ravelry",
-  "categories": [
-   "yelek",
-   "cocuk"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "PufferVest Kids",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Kalın",
-   "tigSis": "5.0 mm şiş",
-   "ipAdi": "Lamana Como Grande",
-   "beden": "1/2/3/4/5/6/7/8/9",
-   "ozellikler": [
-    "Unisex",
-    "Bebek",
-    "Çocuk",
-    "Genç",
-    "Lastik örgü",
-    "Dokulu",
-    "Düğmeli",
-    "Tek parça",
-    "Dikişsiz",
-    "Yukarıdan aşağı",
-    "Düz örülür",
-    "Erkek",
-    "Kadın"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/thisiscozyknits/1190777351/Facetune_17-12-2026-17-10-52_medium2.JPEG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/thisiscozyknits/1190777349/Facetune_17-12-2026-17-12-03_medium2.JPEG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/thisiscozyknits/1190777353/Facetune_17-12-2026-17-10-33_medium2.JPEG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/thisiscozyknits/1190777348/Facetune_17-12-2026-17-12-23_medium2.JPEG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/thisiscozyknits/1190777352/Facetune_17-12-2026-17-11-30_medium2.JPEG"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/puffervest-kids",
   "addedAt": "2026-12-23T03:52:20.833Z"
  },
  {
@@ -2177,231 +2299,6 @@
   "addedAt": "2026-12-23T03:52:20.833Z"
  },
  {
-  "id": "ravelry:1197943",
-  "source": "ravelry",
-  "categories": [
-   "yelek"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Othala",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta ince",
-   "tigSis": "3.5 mm şiş",
-   "ipAdi": "Echeveau Solidaire Corriedale DK",
-   "beden": "92 (100 / 110 / 117 / 127), 134 (145 / 152 / 159 / 170) cm 3…",
-   "zorluk": 1,
-   "ozellikler": [
-    "Dikişsiz",
-    "Yuvarlak örülür",
-    "Aşağıdan yukarı",
-    "Genç",
-    "Yetişkin",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/echeveausolidaire/826216923/DSC03969OK_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/echeveausolidaire/826215602/DSC04041OK_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/echeveausolidaire/826215902/DSC04024OK_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/echeveausolidaire/826216308/DSC04001OK_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/echeveausolidaire/826217749/DSC03893OK_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286428/1_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286424/4_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286429/3_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286431/2_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286426/5_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286427/6_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286430/7_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286425/8_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286398/schematic_medium2.png"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/YarnFlakes/826286399/Measurements_medium2.JPG"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/othala",
-  "addedAt": "2026-12-23T03:52:20.833Z"
- },
- {
-  "id": "ravelry:7458944",
-  "source": "ravelry",
-  "categories": [
-   "yelek"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Terra Vest",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta ince",
-   "tigSis": "4.5 mm şiş",
-   "ipAdi": "Hobbii Highland Wool",
-   "beden": "XS (S) M (L) XL (2XL) 3XL (4XL) 5XL",
-   "zorluk": 2,
-   "ozellikler": [
-    "Unisex",
-    "Genç",
-    "Yetişkin",
-    "Dikişsiz",
-    "Yukarıdan aşağı",
-    "Düz örülür",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lirioknits/1086417899/IMG_5635_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lirioknits/1086417959/IMG_5634_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lirioknits/1086417901/IMG_5637_medium2.JPG"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/lirioknits/1086417900/IMG_5633_medium2.JPG"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/terra-vest-3",
-  "addedAt": "2026-12-22T04:40:35.676Z"
- },
- {
-  "id": "ravelry:7563344",
-  "source": "ravelry",
-  "categories": [
-   "yelek"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Hatterist Cardigan or Vest",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "İnce-orta",
-   "tigSis": "4.0 mm şiş",
-   "ipAdi": "Feederbrook Farm Entropy DK",
-   "beden": "28(32.5, 36.75, 41, 45.5, 49.75)[54.25, 58.5, 63, 67.25, 71.…",
-   "ozellikler": [
-    "Genç",
-    "Yetişkin",
-    "Düğmeli",
-    "Tek parça",
-    "Aşağıdan yukarı",
-    "Düz örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642751/Hatterist_469_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642835/Hatterist_543_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171643091/Hatterist_582_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642173/Hatterist_402_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642029/Hatterist_379_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641405/Hatterist_015_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641531/Hatterist_054_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642647/Hatterist_187_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642918/Hatterist_564_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641859/Hatterist_349_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641848/Hatterist_339_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641731/Hatterist_305_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641710/Hatterist_293_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642060/Hatterist_383_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641373/Hatterist_008_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642240/Hatterist_718_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642291/Hatterist_729_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641653/Hatterist_102_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171643009/Hatterist_574_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641421/Hatterist_035_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642069/Hatterist_390_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171641546/Hatterist_055_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642407/Hatterist_200_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642459/Hatterist_253_Web_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/knitspot/1171642818/Hatterist_514_Web_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/hatterist-cardigan-or-vest",
-  "addedAt": "2026-12-22T04:40:35.676Z"
- },
- {
   "id": "ravelry:1195099",
   "source": "ravelry",
   "categories": [
@@ -2428,101 +2325,6 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/seasons-slippers",
-  "addedAt": "2026-12-22T04:40:35.676Z"
- },
- {
-  "id": "ravelry:7544019",
-  "source": "ravelry",
-  "categories": [
-   "yelek"
-  ],
-  "tunisian": false,
-  "craft": "sis",
-  "title": "Paloma",
-  "labels": {
-   "teknik": "Şiş",
-   "ipKalinligi": "Orta ince",
-   "tigSis": "4.0 mm şiş",
-   "ipAdi": "Cosy Posy Yarn Co. Fluff",
-   "beden": "XXS (XS, S, M, L) (XL, 2X, 3X, 4X)",
-   "zorluk": 1,
-   "ozellikler": [
-    "Kadın",
-    "Unisex",
-    "Tek parça",
-    "Dikişsiz",
-    "Aşağıdan yukarı",
-    "Düz örülür",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156723526/Photo-75_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156628453/3FE85487-AE92-49F6-9AB6-65B70A23FA1F_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156628452/E0F191F9-25C7-4094-BF28-ACB84C4C0A4A_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502912/Photo-79_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502909/Photo-73_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502914/Photo-75_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502798/Photo-80_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156628451/IMG_5136_medium2.jpeg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502801/Photo-85_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503044/Photo-88_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503047/Photo-84_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503042/Photo-87_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503053/Photo-89_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503046/Photo-86_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502913/Photo-74_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503049/Photo-82_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503045/Photo-83_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502911/Photo-78_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502910/Photo-77_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156502908/Photo-76_medium2.jpg"
-   },
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/EweKnitToronto/1156503050/Photo-81_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/paloma-26",
   "addedAt": "2026-12-22T04:40:35.676Z"
  },
  {
@@ -2629,35 +2431,6 @@
   "addedAt": "2026-12-20T16:22:49.351Z"
  },
  {
-  "id": "ravelry:640891",
-  "source": "ravelry",
-  "categories": [
-   "patik"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "Granny Square Bird Slippers",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Orta ince",
-   "tigSis": "3.5 mm tığ",
-   "ozellikler": [
-    "Dikişli",
-    "Granny kare",
-    "Düz örülür",
-    "Yuvarlak örülür"
-   ]
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/RhonddaM/1108479145/Granny_Square_Slippers__Instagram_Post__medium2.png"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/granny-square-bird-slippers",
-  "addedAt": "2026-12-20T16:22:49.351Z"
- },
- {
   "id": "ravelry:198229",
   "source": "ravelry",
   "categories": [
@@ -2689,32 +2462,6 @@
    }
   ],
   "sourceUrl": "https://www.ravelry.com/patterns/library/joyful-rainbow-rug",
-  "addedAt": "2026-12-20T16:22:49.351Z"
- },
- {
-  "id": "ravelry:797388",
-  "source": "ravelry",
-  "categories": [
-   "patik"
-  ],
-  "tunisian": false,
-  "craft": "tig",
-  "title": "One Hour Slippers",
-  "labels": {
-   "teknik": "Tığ",
-   "ipKalinligi": "Kalın",
-   "tigSis": "5.0 mm tığ",
-   "ipAdi": "Cascade Yarns ® Pacific® Chunky",
-   "zorluk": 1,
-   "ozellikler": []
-  },
-  "colors": [],
-  "photos": [
-   {
-    "url": "https://images4-a.ravelrycache.com/uploads/Kristi826/505327583/1-Hour-Crochet-Slippers_Large500_ID-2202459_medium2.jpg"
-   }
-  ],
-  "sourceUrl": "https://www.ravelry.com/patterns/library/one-hour-slippers-2",
   "addedAt": "2026-12-20T16:22:49.351Z"
  },
  {
