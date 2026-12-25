@@ -1,5 +1,42 @@
 [
  {
+  "id": "ravelry:7584010",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Seamless Slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm şiş",
+   "ipAdi": "Garnstudio DROPS Andes",
+   "beden": "EU 35/37, 38/40, 41/43, 44/46",
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Çizgili",
+    "Keçeleştirilmiş",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Franzi1710/1188540640/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Franzi1710/1188540634/upload_medium2"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/seamless-slippers-10",
+  "addedAt": "2026-12-25T03:42:08.669Z"
+ },
+ {
   "id": "ravelry:7365624",
   "source": "ravelry",
   "categories": [
