@@ -1,5 +1,1190 @@
 [
  {
+  "id": "ravelry:61218",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Old-Shale Tablecloth",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.75 mm şiş",
+   "beden": "72 inches diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/stixnsocks/30456183/IMG_1020_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/sumyrtlemay/325780117/20150917_141711_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/labiosa/96838506/DSC_0220_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SharonGCC/297935351/IMG_20140816_174125_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purltbloops/308965133/Old_Shale_Table_Topper_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/old-shale-tablecloth",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:62740",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Kirschblüten",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/zoe2/30544364/Anniversary_after_blocking_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lucy9292/491281833/Kirschbluten_Babydecke271217_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarinaSeva/369656024/1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/6/0/1/6010455035/6010455035.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lucy9292/482093155/20171113_173419_Kirschbluten_medium2.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/6/1/6/6169986382/6169986382.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/7/9/9/7994530425/7994530425.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/kirschbluten",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7549083",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Honey Weave Placemat",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Herrschners Cottage Cotton",
+   "beden": "One Size",
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811195/5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811198/17_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811205/16_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811204/11_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811190/15_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811206/14_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811201/13_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811191/12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811193/10_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811189/9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811202/8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811203/7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811194/6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811197/4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811199/3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811200/2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1160811196/1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/honey-weave-placemat",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:57005",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Duchrow 89 - Decke mit Rosenblattdessin",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.5 mm şiş",
+   "ipAdi": "Finca 4/c",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/6/1/5/6151199841/6151199841.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/9/1/3910564721/3910564721.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/4/0/3409774862/3409774862.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/8/5/3858323640/3858323640.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/duchrow-89---decke-mit-rosenblattdessin",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:64269",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Canterbury Tablecloth",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ossipeeknitter/574477916/2627930727_c781cc8848_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ossipeeknitter/574322932/2628749408_06d7f75757_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ossipeeknitter/574083688/2628748612_291e725acd_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/6/2/2628748976/2628748976.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ossipeeknitter/575996744/2627931563_1942dcf475_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/canterbury-tablecloth",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:55495",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mittelgroße runde Decke Fig 7",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.0 mm şiş",
+   "beden": "106 cm diameter.",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/6/6/5/6652783143/6652783143.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/4/6/3468007414/3468007414.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/6/8/9/6898584479/6898584479.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Sivani/244173830/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Monacensia/329059373/schirm3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/utlinde/571255089/2425305271_902d9d89a6_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mittelgroe-runde-decke-fig-7",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:64489",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Quadratische Decke 7014/01",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/3/5/3353147303/3353147303.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/4/2/7/4278173303/4278173303.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/carfieldma/242175651/Quadratische_Decke12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ThomasO/74378397/IMG_2358_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/alpach/66737798/_Burda_Special_E305-02_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lucy9292/481547427/20160401_120232_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/quadratische-decke-7014-01",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:60313",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Tablecloth",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Peaches and Cream Cotton",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnVG/523516051/2412995653_c3f84632d9_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tablecloth",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:56793",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Alpenrose",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/vcclark/52850079/img_0707_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/5/5/2551167228/2551167228.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mawelucky/523642964/2503047152_1118aea1ea_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/alpenrose",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:65865",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Lotos",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "ipAdi": "Lang Leienengarn",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Henriette/573507250/2395946678_92deab1847_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Ulla777/105445743/Spanische_Spitze_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/1/7/5/1756687755/1756687755.jpg"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/1/7/5/1757541314/1757541314.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/carfieldma/133346697/Dazzle2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/lotos",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:61796",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Minaret Doily #S-392",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.0 mm şiş",
+   "ipAdi": "J&P Coats Royale Fine Crochet Thread (Size 20)",
+   "beden": "21\" diameter",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mintyrae/29463128/S-392_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ShutUpAndKnit/237003241/6a00d83451c4e469e201a3fd205169970b-pi_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/arobic/109081736/23062012042_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LindaLovesLace/4913715/IMG_0969__2__medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LindaLovesLace/4913802/IMG_0971__2__medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/minaret-doily-s-392",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7586856",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "0-1705 Gingerbread Doily Set",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Garnstudio DROPS Belle",
+   "ozellikler": [
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/1190878159/1705-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/1190878163/1705e-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/1190878161/1705d-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/1190878162/1705c-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Drops/1190878160/1705b-3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/0-1705-gingerbread-doily-set",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:66062",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Pfirsich",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "ozellikler": [
+    "Saçaklı",
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kummulla/308851462/IMG_2009_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Henriette/573392149/2409161861_90ccea92cf_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/pfirsich",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:66061",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Christstern",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/brotherdavid/642400350/95D7143E-E171-4259-979C-4BF276165E97_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/toricon/107237574/P1110992_1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarinaSeva/237379992/1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitboi/90369601/Christstern5_medium2.JPG"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/3/2/4/3241359926/3241359926.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/toricon/107237904/P1110948_1_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Henriette/582419373/2409995250_9cf558c19d_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/christstern",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7459884",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Sunrise Coaster + Placemat",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm tığ",
+   "ipAdi": "Lion Brand 24/7 Cotton",
+   "beden": "One Size - Coaster measures 5.5\", placemat measures 13.5\"",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çift taraflı",
+    "Tek parça",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1086990341/2_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1086990344/3_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1086990337/1_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1086990336/4_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1086990335/5_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TLYarnCrafts/1086990358/6_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sunrise-coaster--placemat",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:58050",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Gloxiniaeflora ",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lv2knit/115682350/Glox_Top_Down.jpg_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitchickmelly/523612609/2420793530_4c5b939760_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarinaSeva/107834777/P1010215_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/gloxiniaeflora",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7550245",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Summertime Placemat",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Caron Cotton Painterly Cakes",
+   "beden": "one size",
+   "ozellikler": [
+    "Granny kare",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Justusmomma/1161955976/placematfinalphoto1_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Justusmomma/1161955990/placematfinalphoto2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Justusmomma/1161955991/placematfinalphoto3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Justusmomma/1161955977/placematfinalphoto4_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/summertime-placemat",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:55398",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Table Skirt",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Louet Euroflax Originals",
+   "beden": "to fit 16-18” (40.6-45.7cm) diameter table",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/melc/573663746/2576756047_f04de8b9b7_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/table-skirt",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:61515",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Teerose / Chrysanthemum",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/binux93/435482998/IMG_0323_medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/1/6/3162230055/3162230055.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/teerose---chrysanthemum",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7505765",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Stacked Petals Kitchen Set",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "beden": "XS (S, M, L, XL)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435967/4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125444419/10_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435964/9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435966/5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125444422/9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125444425/3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125444423/1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435965/7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435969/8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435971/6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435968/3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435963/2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1125435970/1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/stacked-petals-kitchen-set",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:65375",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Decke mit Blütendolden",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BoomerStarlet/83790679/Ichida_25__medium2.JPG"
+   },
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/3/2/5/3259408563/3259408563.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/decke-mit-bltendolden",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:66255",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Aprikose",
+  "labels": {
+   "teknik": "Şiş",
+   "ozellikler": [
+    "Dantelli",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/teresacurl/621585978/361.send-away.70970.Aprikose_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/aprikose",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:51069",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Maiglöckchen - Mughetti",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Anchor Artiste Mercer Crochet 60",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/4/1/1/4111833681/4111833681.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/stillerGast/139285307/niebling__mughetti08_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lankakomero/573239627/2271440572_468ebe80fe_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/maiglockchen---mughetti",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:931439",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Mandala Placemats",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "beden": "One size, approximately 14\" diameter each placemat depending…",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PHeckathorn/627469136/Mandala-PlacematsV1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PHeckathorn/627455605/Mandala-Placemat_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PHeckathorn/627455603/Mandala-Placemat-Closeup_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PHeckathorn/627455604/Mandala-Placemat-03_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mandala-placemats",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:54945",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Oma's Lace",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.25 mm şiş",
+   "ipAdi": "DMC Cordonnet Spécial 60",
+   "beden": "33\" unblocked",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maggieb/569671135/2321353539_2d9f34ff0a_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/omas-lace",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:51344",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Glockenblume",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "tigSis": "2.75 mm şiş",
+   "ipAdi": "DMC Cordonnet Spécial 40",
+   "zorluk": 3,
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bigalice/302076339/full_size_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/QueerJoe/524142855/2817713235_b374cffc1a_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MarinaSeva/131453914/P1020213_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/natalia070558/434393486/23_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/yfwdk2tog/88177786/Glockenblume_-_Pic_6_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maidenhuntress/6767338/IMGP1105_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/glockenblume-2",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:65971",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Rittersporn",
+  "labels": {
+   "teknik": "Şiş",
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/nunugrrl/523719716/2584446628_568acb46de_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/rittersporn",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7407088",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Cotton Placemats",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Paintbox Yarns Cotton Aran",
+   "beden": "One size",
+   "ozellikler": [
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Zoeyjoyful/1047192132/IMG_8811_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Zoeyjoyful/1047192127/IMG_8814_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Zoeyjoyful/1047192130/IMG_8813_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Zoeyjoyful/1047192134/IMG_8812_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cotton-placemats",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:66057",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Lilie",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İplik (dantel ipi)",
+   "ipAdi": "DMC Cordonnet Spécial 80",
+   "ozellikler": [
+    "Dantelli",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Henriette/583575360/2409160759_69da63dd4c_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/lilie",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587373",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Blackwork Tablecloth No.1",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "2.5 mm tığ",
+   "ipAdi": "BC Garn Lino",
+   "beden": "34 cm (13.5 in), 63 cm (25 in) and 90 cm (35.5 in) square, o…",
+   "ozellikler": [
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543048/01_hero_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543047/02_festive_table_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543049/03_whole_design_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543046/04_mosaic_bands_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543040/05_filet_mesh_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543043/06_linen_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543041/07_whats_inside_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MOSAICLOOP/1191543044/08_size_languages_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/blackwork-tablecloth-no1",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
   "id": "ravelry:60765",
   "source": "ravelry",
   "categories": [

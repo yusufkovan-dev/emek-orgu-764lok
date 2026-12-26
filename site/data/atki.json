@@ -1,5 +1,855 @@
 [
  {
+  "id": "ravelry:7463824",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Everyday scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Hobbii Frutta",
+   "beden": "Unique size, approx. 85x170cm",
+   "ozellikler": [
+    "Yetişkin",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1090058026/20250921_101239_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1090058028/20250921_101257_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1090058030/20250921_102809_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1090058025/20250921_101250_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1090058031/20250921_101234_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1090058027/20250921_101225_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/everyday-scarf-5",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7574264",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Brisa Herringbone Scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "8.0 mm tığ",
+   "ipAdi": "Katia Azteca",
+   "beden": "One Size",
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999129/8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999124/12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999128/11_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999120/10_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999121/9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999127/7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999122/6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999148/5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999130/4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999123/3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999125/2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/1180999126/1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/brisa-herringbone-scarf",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7383258",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Foliage Stitch Pattern",
+  "labels": {
+   "teknik": "Tığ",
+   "tigSis": "4.5 mm tığ",
+   "beden": "not specified",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LiudmylaHefny/1026228843/page-export__1__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/foliage-stitch-pattern",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587298",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Mofu Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Lana Grossa Basta",
+   "beden": "onesize",
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/itsmeiknits/1191166311/IMG_1113_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/itsmeiknits/1191166310/IMG_1116_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mofu-scarf",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7490171",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Miss Marples Winter Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Garnstudio DROPS Alaska ",
+   "beden": "One size",
+   "ozellikler": [
+    "Yetişkin",
+    "Düz örülür",
+    "Genç",
+    "Çift taraflı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittingPartner/1111075968/Miss_Marple_logo_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittingPartner/1111075986/Dobbeltstrik_4_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittingPartner/1111076058/Dobbeltstrik_5_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittingPartner/1111076137/Dobbeltstrik_2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittingPartner/1111076124/Dobbeltstrik_3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnittingPartner/1111076178/Dobbeltstrik_1_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/miss-marples-winter-scarf",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587325",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Starlight Hood",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm şiş",
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1191367641/20261224_001048_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1191455758/20261224_091211_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1191459735/Untitled_design__1__1__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/starlight-hood",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:1228428",
+  "source": "ravelry",
+  "categories": [
+   "atki",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Rest Area Shawl/ette",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Stylecraft Head Over Heels Boho",
+   "beden": "VARIABLE - see notes below",
+   "ozellikler": [
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Çift taraflı",
+    "Dokulu",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1189713846/Orange_Pulse_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1189713677/Cover_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1189713845/20261022_115647_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1173704057/Rest_Area_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1189713762/dk_x_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1043167378/20250124_114724_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1189713842/20261022_115620_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goodtogoknits/1044163476/20250128_142008_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/rest-area-shawl-ette",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7584249",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "The Wind Scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.5 mm tığ",
+   "ipAdi": "Lion Brand Wool Ease DK",
+   "beden": "~46\"(Wingspan)x~18\"(Depth); Easily Adaptable",
+   "ozellikler": [
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547146/crocheting-shawl-crochet-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547156/scarf-crocheting-shawl-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547147/crocheted-crochet-triangle-bandana-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547157/crocheted-crochet-pattern-crocheting-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547149/crochet-pattern-shawl-crocheted-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547645/IMG_9638_1_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547152/kerchief-crocheted-scarf-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547161/kerchief-triangle-scarf-crocheted-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547158/crochet-triangle-crocheting-kerchief-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547143/crochet-crocheting-crocheted-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547160/crochet-triangle-bandana-crocheting-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547148/crochet-pattern-shawl-crocheting-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547150/crochet-scarf-pattern-single-crochet-triangle-scarf-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547155/crocheting-scarf-bandana-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547646/IMG_9626_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547145/crocheted-crocheting-triangle-scarf-wind-scarf-darling-jadore_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/DarlingJadore/1187547142/bandana-crochet-triangle-crocheting-wind-scarf-darling-jadore_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/the-wind-scarf",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7546328",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Winter embrace",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Hobbii Tea Time XL",
+   "beden": "Unique size, adjustable 50x180cm",
+   "ozellikler": [
+    "Yetişkin",
+    "Burgulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1158493029/1785656744502_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1158493037/20260802_093721_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1158493028/1785656608669_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1158493041/20260802_093725_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1158493036/20260802_093711_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/winter-embrace",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7509512",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Starlight Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Wool and the Gang The One Merino",
+   "ozellikler": [
+    "Lastik örgü",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1128681341/20260304_173236_1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1128681396/20260304_173434_1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1128843736/20260304_165337_1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1128681418/20260304_164859_1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/matchalattemakes/1128681419/20260304_174515_1__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/starlight-scarf-4",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:800098",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Deep Snow Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Nikke Victor Fingering（中細）",
+   "beden": "14 cm(5.5\") X 160 cm(63\")",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/numaco/415765339/2187224762_0f28f438ef_o_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/deep-snow-scarf",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587243",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Floral Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Pro Lana Cashmere Plus",
+   "beden": "one size",
+   "ozellikler": [
+    "Tek parça"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Roserliu/1191295218/IMG_4665_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Roserliu/1191295217/IMG_4666_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Roserliu/1191295219/IMG_4667_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Roserliu/1191296529/IMG_4239_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/floral-shawl-4",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:1116710",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Crazy cables",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "8.0 mm şiş",
+   "ipAdi": "Borgo de' Pazzi Luna",
+   "beden": "Unique size, scarf measures 40x180cm",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Burgulu",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutahandmade/767721656/IMG_20210221_093225_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Evamarie/945056575/IMG_8807_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Evamarie/945056566/IMG_8806_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Evamarie/945056562/IMG_8805_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutahandmade/767721605/IMG_20210221_093144_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutahandmade/767721361/IMG_20210221_093049_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/crazy-cables-4",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7284701",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Waves scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Cotton Kings Sultan Deluxe",
+   "beden": "One size",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/951990747/20230620_112247_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/951990738/IMG-20230620-WA0036_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/951990736/IMG-20230620-WA0004_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/951990750/20230620_112242_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/951990744/20230719_112444_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/951990746/20230719_112517_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/waves-scarf-17",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587396",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": true,
+  "craft": "tunus",
+  "title": "Koselig Scarf",
+  "labels": {
+   "teknik": "Tunus işi, gagalı şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm gagalı şiş",
+   "ipAdi": "Holst Garn Supersoft",
+   "ozellikler": [
+    "Çift taraflı",
+    "Dikişsiz",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lianneandmum/1191576316/IMG_7757_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lianneandmum/1191576311/IMG_7762_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lianneandmum/1191576313/IMG_7766_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/koselig-scarf",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587399",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Sunburst Granny Square Advent Scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.25 mm tığ",
+   "ipAdi": "Hue Loco Merino Sock",
+   "beden": "13.5\" x 87\"",
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Dokulu",
+    "Granny kare",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665909/IMG_2020_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665922/IMG_1810_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665921/IMG_1802_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665910/IMG_2041_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665920/IMG_2032_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665907/IMG_2047_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665906/IMG_1997_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665908/IMG_1987_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665917/IMG_1822_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190665916/IMG_1817_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190666278/IMG_0603_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190666281/IMG_0638_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190666284/IMG_1204_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Nautikrallcrochet/1190666280/IMG_1216_medium2.JPEG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sunburst-granny-square-advent-scarf",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:931042",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Summer vibes",
+  "labels": {
+   "teknik": "Tığ",
+   "tigSis": "4.5 mm tığ",
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutahandmade/627227453/PSX_20190503_085340_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutahandmade/627227409/PSX_20190503_085223_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutahandmade/627227371/PSX_20190503_085057_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutahandmade/627227320/20190517_094748_0000_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/summer-vibes-3",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7566901",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Everyday scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Hobbii DAILY STITCH WOOL BLEND",
+   "beden": "Unique size, adjustable 47x180cm",
+   "ozellikler": [
+    "Yetişkin",
+    "Burgulu",
+    "Dantelli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1175103540/20261018_110834_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1175103536/20261018_110946_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1175103539/20261018_110840_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Rutaknitsdesign/1175103538/20261018_111000_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/everyday-scarf-9",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587314",
+  "source": "ravelry",
+  "categories": [
+   "atki"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Kis Piros",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Cardiff Cashmere Classic",
+   "beden": "one size",
+   "ozellikler": [
+    "Burgulu",
+    "Dantelli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bandi701/1191404169/IMG_4246_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bandi701/1191404168/IMG_4247_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bandi701/1191404178/IMG_4249_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bandi701/1191404171/IMG_4248_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bandi701/1191404250/IMG_4250_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/kis-piros",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
   "id": "ravelry:7587155",
   "source": "ravelry",
   "categories": [

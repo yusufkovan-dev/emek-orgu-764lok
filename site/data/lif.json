@@ -1,5 +1,114 @@
 [
  {
+  "id": "ravelry:7358599",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "The Dipshcloth",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "beden": "One size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/scrunt24/1007204233/IMG_2917_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheLythamCreative/1007908830/IMG_0829_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mnemoknits/1003069972/IMG_0994_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mnemoknits/1003069970/IMG_3540_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mnemoknits/1003069966/IMG_3543_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mnemoknits/1003069969/IMG_3542_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Mnemoknits/1003069967/IMG_1008_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/the-dipshcloth",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:37713",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Knitted Pot Scrubber",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Kitchen crochet cotton",
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Fiberelf/9164805/scrubbie_001_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/knitted-pot-scrubber",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
+  "id": "ravelry:7587312",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Sunday Supper Dishcloth",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Knit Picks Dishie",
+   "beden": "8 inch square",
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/fabricmkr/1191401052/PXL_20261203_184032329_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/fabricmkr/1191401053/PXL_20261203_191129425_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sunday-supper-dishcloth",
+  "addedAt": "2026-12-26T03:39:40.677Z"
+ },
+ {
   "id": "ravelry:1044975",
   "source": "ravelry",
   "categories": [
