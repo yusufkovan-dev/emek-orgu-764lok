@@ -1,5 +1,140 @@
 [
  {
+  "id": "ravelry:7587629",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Edinburgh slippers",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Rauma Vams",
+   "beden": "From 34 to 47 (EU foot size)",
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Düz örülür",
+    "Çizgili",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/paulainech/1191950516/chausson_edinburgh_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/paulainech/1191950534/chausson_edinburgh_5_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/paulainech/1191951012/chausson_edinburgh_6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/paulainech/1191950515/chausson_edinburgh_4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/paulainech/1191950537/chausson_edinburgh_3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/paulainech/1191950513/chausson_edinburgh_1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/edinburgh-slippers",
+  "addedAt": "2026-12-27T03:10:55.913Z"
+ },
+ {
+  "id": "ravelry:7504974",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Love Me Tender Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Loops & Threads Impeccable Mouline / Solids",
+   "beden": "Women's US Shoe Size 6.5 - 9",
+   "ozellikler": [
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheLavenderChair/1124783220/Love_Me_Tender_Slippers_-_Free_Crochet_Pattern_-_The_Lavender_Chair_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/love-me-tender-slippers",
+  "addedAt": "2026-12-27T03:10:55.913Z"
+ },
+ {
+  "id": "ravelry:619055",
+  "source": "ravelry",
+  "categories": [
+   "patik",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Criss Cross Slipper Boots",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "9.0 mm tığ",
+   "ipAdi": "Bernat Softee Chunky Solids (Super Bulky)",
+   "beden": "Adult size 5-12",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Dokulu",
+    "Tek parça"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/333623420/slippercollege_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/336439785/020_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/333623419/multicollege_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/333624254/Slipperbootslogo_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/333624261/multislippers_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/333624262/greyslippers_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/michelleJmoore/333624328/slippers3_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/criss-cross-slipper-boots",
+  "addedAt": "2026-12-27T03:10:55.913Z"
+ },
+ {
   "id": "ravelry:7584010",
   "source": "ravelry",
   "categories": [
