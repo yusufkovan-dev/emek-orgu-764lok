@@ -1,5 +1,1102 @@
 [
  {
+  "id": "ravelry:27965",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Happy Thanksgiving Placemat",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Bernat Handicrafter Cotton",
+   "beden": "17\" x 11\"",
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnitsByRachel/564045266/1600450109_f7569789ca_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/happy-thanksgiving-placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:27967",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Happy Birthday Placemat",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Bernat Handicrafter Cotton",
+   "beden": "18\" x 11 ¾\"",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnitsByRachel/564052328/1600449853_3d6fae1a55_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/happynifer/86754388/IMGP5114_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/happy-birthday-placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:27968",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Dinner Time Placemat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Bernat Handicrafter Cotton Solids",
+   "beden": "18\" x 11\"",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Aşağıdan yukarı"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnitsByRachel/564088969/1601338020_b1be47fe11_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Kbfirefly/581540112/2890228274_dee7abb72f_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/dinner-time-placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:30781",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Earthly Delights Face Cloths and Placemats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Lion Brand Cotton-Ease 50/50",
+   "beden": "11\"x18\"",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/1/8/1/1810337879/1810337879.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/earthly-delights-face-cloths-and-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:766660",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Mandala Table Mat",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Stylecraft Special Double Knit",
+   "beden": "One Size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CrochetnCreate/654500887/mandala_table_mat-600d_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CrochetnCreate/654500888/mandala_table_mat-600b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CrochetnCreate/654500891/mandala_table_mat-600_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mandala-table-mat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:39162",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Cozy Christmas Cottage Placemat",
+  "labels": {
+   "teknik": "Şiş",
+   "zorluk": 1,
+   "ozellikler": [
+    "Düz örülür",
+    "Dokulu"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnitsByRachel/565534015/2108079849_a37d213806_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnitsByRachel/579908382/2887880070_3e0546d847_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/cozy-christmas-cottage-placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:1032231",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Crazy May Mandala",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Garnstudio DROPS Muskat",
+   "beden": "One size",
+   "zorluk": 2,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/702372101/96852292_326747261629213_3162162864156835840_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/702372102/96584779_3096436260417265_3394485608066842624_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/702372103/96589282_697178617711297_8819276409563250688_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/702372108/96245023_261492411701552_6793140147614384128_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/702372107/96534726_550882659156945_8645814594717089792_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Tirmeli/702733362/395282DD-7A7B-4B66-B91F-C5D36B445108_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KraftKay/702467086/DB4AA256-31B9-4B69-AA09-AAF0D51D51D2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/lynnettelau/702956272/6B7C12A9-82FC-4F7E-8CB5-D154C367AC34_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/patlaurenti/703207499/0A92C7D5-DCAA-477D-BBFA-DBC8428E1042_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Tirmeli/704107061/D14234AB-1E19-4093-BB98-8EE39EF8E4D9_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Tirmeli/703461445/225084A5-4B0C-42B3-A0CB-DEBE7ABB4BBA_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/702372109/96753205_377895006431360_5163517121858109440_n_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/crazy-may-mandala",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:799544",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Filet Squares Placemat",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Lion Brand Heartland",
+   "beden": "Width: 18”, Height: 12”",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ACAofficial/491204910/FiletSquares_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Kelsocrafts/1159892360/20260808_174917_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gwynny7/718449241/03B50C6E-7A80-405E-A88E-1FDE96C7ABD2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gdm78/1159918785/IMG_2131_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/filet-squares-placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:1023703",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Picot Placemat & Doily Set 071",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm tığ",
+   "ipAdi": "Lion Brand Wool Ease Thick & Quick",
+   "beden": "Two Sizes - Placemat/Charger (15” Diameter) & Doily (21” Dia…",
+   "ozellikler": [
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/695971200/IMG_4569_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/978128913/73BEE0C1-4060-44F2-8831-12585D59AAA5_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/695971187/IMG_4572_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/695971193/IMG_4574_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/695971185/IMG_4055_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/695971173/IMG_4053_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/695971174/IMG_4051_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/simplymadebyerin/695971179/IMG_4063_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/picot-placemat--doily-set-071",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:1053278",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Säde Placemats",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Garnstudio DROPS Muskat",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/717134678/98349471_3792437717450543_8572810424246861824_n_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sade-placemats-2",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:18300",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Swirl Placemats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Cascade Yarns ® Cascade 220®",
+   "beden": "one size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dikişli",
+    "Keçeleştirilmiş",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mandaknits/575281477/1187883887_d324f761bf_z_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mandaknits/562780056/1188749886_b71cd986d5_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/swirl-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:39653",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Fall Leaves Ensemble Placemat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Pisgah Yarn & Dyeing Co. Peaches & Creme Solids",
+   "ozellikler": [
+    "Dokulu",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MaileK1P1/565657118/2116738375_78c230e3c0_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fall-leaves-ensemble-placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:22462",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Giant Diamond Place Mats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnVG/567492462/2252785279_5f8e2813c3_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/giant-diamond-place-mats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:1035778",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Sade Placemats",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Garnstudio DROPS Muskat",
+   "beden": "One size",
+   "zorluk": 1,
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/704095761/97148403_242567047178584_4272776050385092608_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/705124162/20200519_204515_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VillaKeiju/705124081/20200519_170854_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sade-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:964428",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Honeybee",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce-orta",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Garnstudio DROPS Safran",
+   "beden": "15 x 15 cm / 6 x 6”, adjustable",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Alleraa/650010395/IMG_20190923_114116_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mistealeaf/936690639/_20230729_153618_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Alleraa/930053848/eBook_cover_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Alleraa/650031357/IMG_20190924_143008_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Alleraa/650205926/IMG_20190925_141051_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/honeybee-6",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:18157",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Winter Placemats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Dale Garn Stork",
+   "beden": "18.5in x 13.5in (47cm x 35 cm)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/khtech/523865488/2764649688_4501f673e0_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/khtech/579711356/2750552160_d4ee000f3c_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/winter-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:1347547",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Penny the Poodle & Placemat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Eden Cottage Yarns® Milburn DK®",
+   "beden": "made for a 750 ml bottle",
+   "ozellikler": [
+    "Dokulu",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SquidneyKnits/934037104/IMG_8399_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SquidneyKnits/934037639/IMG_8430_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SquidneyKnits/934037106/IMG_8482_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SquidneyKnits/934037105/IMG_8455_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SquidneyKnits/934037103/IMG_8357_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SquidneyKnits/934037732/IMG_8559_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/penny-the-poodle--placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:1158256",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Ready, Set Placemats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Purl Soho Blackbird Linen",
+   "beden": "18 inches wide x 13 inches high",
+   "zorluk": 2,
+   "ozellikler": [
+    "Tek parça",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217996/ready-set-placemats-BL-600-29_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217993/ready-set-placemats-BL-600-8_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217994/ready-set-placemats-BL-600-31_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217999/ready-set-placemats-BL-600-35_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217997/ready-set-placemats-BL-600-19_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797218002/ready-set-placemats-BL-600-16_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217995/ready-set-placemats-BL-600-13_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217992/ready-set-placemats-BL-600-11_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/purlsoho/797217998/ready-set-placemats-BL-600-10_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ready-set-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:40849",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Sheaves of Wheat Tablescape",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Pisgah Yarn & Dyeing Co. Peaches & Creme Solids",
+   "ozellikler": [
+    "Dantelli",
+    "Burgulu",
+    "Dokulu",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MaileK1P1/565894626/2134210762_dfc905e608_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sheaves-of-wheat-tablescape",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:40847",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Acorn Lace Tablescape",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Pisgah Yarn & Dyeing Co. Peaches & Creme Solids",
+   "ozellikler": [
+    "Dantelli",
+    "Düz örülür",
+    "Dokulu"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MaileK1P1/565834964/2134178012_da10794784_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/acorn-lace-tablescape",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:15107",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Beaded Placemats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Suss Yarn Cotton",
+   "beden": "11 x 19\"",
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KatrinaVanTassel/522908794/866158044_eb9ec13792_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/beaded-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:760489",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Breakaway Training Wheels",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.25 mm tığ",
+   "ipAdi": "Thorobred 4ply 100% Cotton Mercerized",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Neatles/458564577/Training_Wheels_Closeup_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Neatles/458564542/Mat_on_Stool_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/breakaway-training-wheels",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:867840",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "C2C Placemats",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm tığ",
+   "ipAdi": "Hobbii Rainbow Cotton 8/4",
+   "beden": "11.81 x 15.75 inches (30x40 cm)",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dokulu",
+    "Tek parça",
+    "Çift taraflı",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Hobbii/550562861/dak1-700xauto_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Hobbii/550562856/dak2-700xauto_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Hobbii/550562858/dak3-700xauto_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Hobbii/550562859/dak4-700xauto_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/c2c-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:14274",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Choose Your Own Adventure Placemats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Knit Picks CotLin",
+   "beden": "17.5\" by 12.5\"",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PatriciaO/65087768/IMG_1374_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/curlyqnj/523329782/1447744269_02d85af69a_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/choose-your-own-adventure-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:19643",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Tucker Place Mat ",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Rowan Linen Drape",
+   "beden": "One size",
+   "zorluk": 2,
+   "ozellikler": [
+    "Unisex",
+    "Saçaklı",
+    "Dokulu",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-g.ravelrycache.com/flickr/4/4/4/4447534659/4447534659.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/k1rsty/523185533/2147168126_119fe92013_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tucker-place-mat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:948788",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Blue Horizon",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Garnstudio DROPS Bomull-Lin",
+   "beden": "Single",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Martinscs/639903696/IMG_20190801_100751_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Martinscs/639607618/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Martinscs/587981263/2018-11-29_14.39.24_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/blue-horizon-3",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:1225408",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Unexpected Guest",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.25 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dikişli",
+    "Dikişsiz",
+    "Düz örülür",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AlicePercival/828772685/rainbow_tablemats_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AlicePercival/828772573/rainbow_tablemats_1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/unexpected-guest",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:13481",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Roman Stitch Dishcloth, Mug Rug, Towel, Placemat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "beden": "One Size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dokulu",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/slam889/523336850/831553901_801780b72c_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jamn2knit/523338768/2108042221_1543a7b1fd_b_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/roman-stitch-dishcloth-mug-rug-towel-placemat",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:536568",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "A Leaf in Three Sizes",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "5.0 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitsbyjenn/265846582/sizes_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CoonPrairie/322083983/image_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Osusanna/279735086/FullSizeRender_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/vjbeck/268989078/file0_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knittillathehun/270415367/IMG_6200_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/litlkrazy/266182384/IMAG0282_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitsbyjenn/265846583/coster_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitsbyjenn/265846578/cloth_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitsbyjenn/265846586/setting_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitsbyjenn/265846584/before_block_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitsbyjenn/265846587/mat_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knitsbyjenn/265846580/WIP_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/a-leaf-in-three-sizes",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
+  "id": "ravelry:8631",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Lace-Edged Placemats",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Reynolds Morocco",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/withinwithout/522831740/87637614_e6773fc807_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/withinwithout/522831779/87637964_b005386b4b_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/craptina/575046835/943741262_ed7f19acbb_z_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/lace-edged-placemats",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
   "id": "ravelry:515226",
   "source": "ravelry",
   "categories": [

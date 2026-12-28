@@ -1,5 +1,61 @@
 [
  {
+  "id": "ravelry:240842",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Net Soap Saver and Body Scrubber",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Red Heart Eco-Cotton Blend",
+   "beden": "To fit a 180 grms bar of soap",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Dikişsiz",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CuteLittleCrafts/60782270/DSC00942_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CuteLittleCrafts/60783189/DSC00957_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/CuteLittleCrafts/60783206/DSC00945_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/spookyfish/222967731/13479242614_8e2a69a322_b_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/xeniajoy/342991561/image_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Dulcito/150549023/DSCF0456_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kelleybelly/284199848/IMG_20150209_231223_medium2.jpg"
+   },
+   {
+    "url": "https://images4-h.ravelrycache.com/flickr/2/4/8/24845299732/24845299732.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/marcy250/218989359/2014-03-07_20.52.29_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/net-soap-saver-and-body-scrubber",
+  "addedAt": "2026-12-28T03:43:27.242Z"
+ },
+ {
   "id": "ravelry:7503566",
   "source": "ravelry",
   "categories": [
