@@ -1,5 +1,64 @@
 [
  {
+  "id": "ravelry:7588068",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Ballerina Slippers Chunky",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "10.0 mm şiş",
+   "ipAdi": "Sirdar Alpine",
+   "beden": "EU 35 - 48 (Narrow & Standard)",
+   "ozellikler": [
+    "Yetişkin",
+    "Keçeleştirilmiş"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191829047/20261220_122743_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191827677/20261212_110114-EDIT_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191827925/20261218_125240-EDIT_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191828964/20261220_124149_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191828944/20261220_124304_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191830024/20261220_124626_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191831494/20261218_121224_2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191830979/20261220_133358_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191830949/20261220_141323_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191829091/20261220_121800_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/maymadeknits/1191829013/20261220_123027_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ballerina-slippers-chunky",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
   "id": "ravelry:1370688",
   "source": "ravelry",
   "categories": [

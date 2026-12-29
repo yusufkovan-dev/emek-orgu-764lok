@@ -1,5 +1,167 @@
 [
  {
+  "id": "ravelry:819994",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Welted Spiral Scrubbie",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Ombres)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/indigoace/510006143/6a00d8341d57d053ef01bb09c15783970d-320wi_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/bierdoctor/804561583/EDC26734-00E2-493E-B2F7-CB61AF0EEE6E_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/SheilaOKeefe/603333413/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/smallstash/510216488/IMG_20180316_202153_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/deweez/510590348/Welted_Spiral_Scrubbie_Take_2_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/gardenlily/513513917/FC719935-8E8C-4C93-8134-2CC7F811069C_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/welted-spiral-scrubbie",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
+  "id": "ravelry:819999",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Double Garter Spiral Scrubbie",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Ombres)",
+   "ozellikler": [
+    "Dikişli",
+    "Tek parça",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/indigoace/269429706/IMG_6180_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/double-garter-spiral-scrubbie",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
+  "id": "ravelry:7544247",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Scrub Puck Scrubby",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Loops & Threads Squeaky Clean (Prints / Solids)",
+   "beden": "4\" in diameter",
+   "ozellikler": [
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711097/Website__1200_x_1200_px___38__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711091/Website__1200_x_1200_px___48__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711085/Website__1200_x_1200_px___44__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711084/Website__1200_x_1200_px___41__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711098/Website__1200_x_1200_px___36__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711090/Website__1200_x_1200_px___46__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711093/Website__1200_x_1200_px___50__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711092/Website__1200_x_1200_px___51__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711083/Website__1200_x_1200_px___49__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711089/Website__1200_x_1200_px___52__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/TheCrochetVillage/1156711109/Made_WITH_LOVE-_The_Crochet_Village__6__medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/scrub-puck-scrubby-2",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
+  "id": "ravelry:7588346",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "The Kitchen Classic",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "beden": "one size",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192634643/Screenshot_2026-12-28_at_7.34.08_PM_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192634676/Screenshot_2026-12-28_at_7.34.25_PM_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/the-kitchen-classic",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
   "id": "ravelry:240842",
   "source": "ravelry",
   "categories": [

@@ -1,5 +1,203 @@
 [
  {
+  "id": "ravelry:7587988",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Happy Hat Pattern",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm şiş",
+   "ipAdi": "Purl Soho Super Soft Merino",
+   "beden": "One size (kids)",
+   "ozellikler": [
+    "Çocuk",
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenknitworks/1192364889/View_recent_photos_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenknitworks/1192365273/IMG_3689_medium2.heic"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenknitworks/1192365297/IMG_3583_medium2.heic"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenknitworks/1192365317/IMG_3590_medium2.heic"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/goldenknitworks/1192365281/IMG_3729_medium2.heic"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/happy-hat-pattern",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
+  "id": "ravelry:7440735",
+  "source": "ravelry",
+  "categories": [
+   "atki",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Fun Size Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "mYak Baby Yak Lace",
+   "beden": "One size",
+   "zorluk": 1,
+   "ozellikler": [
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Dokulu"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OlgaPutanoDesigns/1073121387/IMG_1423_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OlgaPutanoDesigns/1073121386/IMG_1424_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OlgaPutanoDesigns/1073121679/IMG_1287_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/OlgaPutanoDesigns/1073121678/IMG_1286_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fun-size-scarf",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
+  "id": "ravelry:7587562",
+  "source": "ravelry",
+  "categories": [
+   "atki",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Be Dazzling Infinity Scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "6.0 mm tığ",
+   "ipAdi": "Lion Brand Landscapes",
+   "beden": "Easily adjustable",
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Dokulu",
+    "Yuvarlak örülür",
+    "Çizgili",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1191853536/il_570xN.7659233419_a1ak_medium2.webp"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1191853522/il_570xN.7659232807_9do5_medium2.webp"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1191853503/il_570xN.7635727201_co91_medium2.webp"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1191853496/il_570xN.7587774728_9qkj_medium2.webp"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1191853513/il_570xN.7635728493_ag0a_medium2.webp"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/be-dazzling-infinity-scarf",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
+  "id": "ravelry:7587800",
+  "source": "ravelry",
+  "categories": [
+   "atki",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Solway Sunset Scarf",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Lion Brand Landscapes",
+   "beden": "Easily adjustable",
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Çift taraflı",
+    "Dokulu",
+    "Granny kare",
+    "Düz örülür",
+    "Çizgili",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161624/il_570xN.8774711220_kc83_medium2.webp"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161636/il_570xN.8822532099_7a4s_medium2.avif"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161615/il_570xN.8774708990_unta_medium2.avif"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161695/il_570xN.8822534529_8fwe_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161684/il_570xN.8822534007_2k6b_medium2.webp"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161673/il_570xN.8822533709_90xj_medium2.avif"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161658/il_570xN.8822533295_f7xt_medium2.avif"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161648/il_570xN.8822532671_2gqd_medium2.avif"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/PFitzmayesDesigns/1192161610/il_570xN.8774708816_nog7_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/solway-sunset-scarf",
+  "addedAt": "2026-12-29T05:07:49.802Z"
+ },
+ {
   "id": "ravelry:7587550",
   "source": "ravelry",
   "categories": [
