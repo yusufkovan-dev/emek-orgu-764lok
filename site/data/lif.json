@@ -1,5 +1,85 @@
 [
  {
+  "id": "ravelry:7588437",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Raised Dashes Dishcloth",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Knit Picks DillyDally",
+   "beden": "Approximately 10\" Square",
+   "ozellikler": [
+    "Tek parça",
+    "Aşağıdan yukarı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KPStaff/1184010081/N17093_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/raised-dashes-dishcloth",
+  "addedAt": "2026-12-30T03:57:39.326Z"
+ },
+ {
+  "id": "ravelry:7587662",
+  "source": "ravelry",
+  "categories": [
+   "lif"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Super Simple Dishcloth",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta",
+   "tigSis": "4.0 mm tığ",
+   "ipAdi": "Lily (Spinrite) Sugar'n Cream The Original (Solids)",
+   "beden": "one size",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010672/5B40F3AD-F90B-4A0A-95E3-0867AD20FA12_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010673/99F1596E-2645-42AF-9A03-B56B62FA963E_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010667/73FE26A4-3737-404F-B373-378AE13A2122_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010674/6B837794-8985-4698-B578-650AA4A85358_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010676/BD63E0D0-7EA1-4258-BD5B-DD7392CF0EB3_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010675/774FBB72-F391-4146-BBA1-78E286C6C798_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010668/93F708AE-BB9F-450D-9262-89C87B5B31A3_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010670/AA578785-C249-4601-907A-0829E2983F93_1_105_c_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/hellosunshine71/1192010671/F367EA9D-B487-41ED-BC05-96B5178DDAB7_1_105_c_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/super-simple-dishcloth-3",
+  "addedAt": "2026-12-30T03:57:39.326Z"
+ },
+ {
   "id": "ravelry:819994",
   "source": "ravelry",
   "categories": [
