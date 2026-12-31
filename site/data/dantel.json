@@ -1,5 +1,36 @@
 [
  {
+  "id": "ravelry:7588416",
+  "source": "ravelry",
+  "categories": [
+   "dantel"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "MARMARA PEARL Mandala",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Red Heart Super Saver (Solids)",
+   "beden": "6.5\", 16\"",
+   "ozellikler": [
+    "Dokulu"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VioVieux/1192752250/IMG_5593_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/VioVieux/1192752219/marmara_pearl_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/marmara-pearl-mandala",
+  "addedAt": "2026-12-31T04:06:46.170Z"
+ },
+ {
   "id": "ravelry:54600",
   "source": "ravelry",
   "categories": [

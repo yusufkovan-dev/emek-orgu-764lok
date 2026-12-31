@@ -1,5 +1,160 @@
 [
  {
+  "id": "ravelry:7588667",
+  "source": "ravelry",
+  "categories": [
+   "atki",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Tender Scarf",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm şiş",
+   "beden": "adjustable length",
+   "ozellikler": [
+    "Kadın",
+    "Bebek",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jally66/1192690981/_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jally66/1192690983/_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jally66/1192690985/_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jally66/1192690979/_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/tender-scarf",
+  "addedAt": "2026-12-31T04:06:46.170Z"
+ },
+ {
+  "id": "ravelry:7588670",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Ribbed Wheat Stitch Balaclava",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.5 mm tığ",
+   "ipAdi": "MJ's Off The Hook Designs  Timeless Tones",
+   "beden": "Toddler (Child, Teen / Adult Small) (Adult M/L, Adult Oversi…",
+   "ozellikler": [
+    "Çocuk",
+    "Yetişkin",
+    "Dokulu",
+    "Tek parça",
+    "Düz örülür",
+    "Genç",
+    "Lastik örgü",
+    "Dikişli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916855/01-ribbed-wheat-balaclava-hero-hood-up_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/kepner/1192997330/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916854/02-ribbed-wheat-balaclava-pdf-video-app-badge_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916852/03-ribbed-wheat-balaclava-app-row-tracker_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916717/04-ribbed-wheat-balaclava-pulled-over-nose_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916716/05-ribbed-wheat-balaclava-cream-sweater_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916718/06-ribbed-wheat-balaclava-side-view-braids_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916519/07-ribbed-wheat-balaclava-pdf-and-app-preview_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916525/08-ribbed-wheat-balaclava-worn-as-cowl_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916524/09-ribbed-wheat-balaclava-back-view_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916520/10-ribbed-wheat-balaclava-supplies_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916363/11-ribbed-wheat-balaclava-laughing-hood-up_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916362/12-ribbed-wheat-balaclava-app-color-planner_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916364/13-ribbed-wheat-balaclava-folded-flat-lay_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/eashton/1192916253/14-ribbed-wheat-balaclava-app-3d-view_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ribbed-wheat-stitch-balaclava",
+  "addedAt": "2026-12-31T04:06:46.170Z"
+ },
+ {
+  "id": "ravelry:7588428",
+  "source": "ravelry",
+  "categories": [
+   "sapka",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Dégradé Beanie",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Alize Burcum Batik",
+   "beden": "48 cm",
+   "ozellikler": [
+    "Çocuk"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnkaBcc/1192501581/20_Degrade_Beanie_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnkaBcc/1192501577/13_Degrade_Beanie_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/AnnkaBcc/1192501578/12_Degrade_Beanie_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/degrade-beanie",
+  "addedAt": "2026-12-31T04:06:46.170Z"
+ },
+ {
   "id": "ravelry:7588422",
   "source": "ravelry",
   "categories": [
