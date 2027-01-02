@@ -1,5 +1,918 @@
 [
  {
+  "id": "ravelry:1161510",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Fibonacci Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Rock the Wool Merino Soft Sock",
+   "beden": "asymmetrical version / symmetrical version",
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Dantelli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/789608172/Bild1_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Bellapate/799595362/IMG_20210806_123939_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/saxophon60/792705974/IMG_1152_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BabslsStrickzeug/799600850/30C499B0-1C2A-4E43-8F2A-79BEFAEE0BFB_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BabslsStrickzeug/795917087/6FCEEA53-26FA-4634-8D97-C28A33040E52_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/789608175/Bild5_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/789608174/Bild2_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/789608177/Bild3_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/789608173/Bild6_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/789608176/Bild4_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/799570089/english_symmetrical_medium2.PNG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/799570098/english_asymmetrical_medium2.PNG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fibonacci-shawl-2",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:827274",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "European Road Trip Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok ince (dantel ipi)",
+   "tigSis": "4.0 mm şiş",
+   "ipAdi": "Jade Sapphire Sylph",
+   "beden": "One Size - 80\" x 24\" tip to tip",
+   "zorluk": 1,
+   "ozellikler": [
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194201/FullSizeRender-3_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194205/FullSizeRender-8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194200/FullSizeRender-5_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194230/FullSizeRender-7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194217/FullSizeRender_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194203/FullSizeRender-10_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194229/FullSizeRender-9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194222/FullSizeRender-6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194198/FullSizeRender-4_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194199/FullSizeRender-2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/EspaceTricot/516194207/FullSizeRender-1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/european-road-trip-shawl",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589000",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Xylem Skeletons",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Circulo Anne",
+   "beden": "adjustable",
+   "ozellikler": [
+    "Kadın",
+    "Genç",
+    "Yetişkin",
+    "Dantelli",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193337630/IMG_1820_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193337629/IMG_1816_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193339119/IMG_1804_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193337633/IMG_1812_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193337631/IMG_1807_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193337632/IMG_1809_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193337635/IMG_1811_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1193337634/IMG_1814_copy_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/LinetteG/1152485359/IMG_7858_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/xylem-skeletons",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:1180617",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Outlander Claire's Carolina Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm tığ",
+   "ipAdi": "Alize Superlana Maxi",
+   "beden": "One Size / Can Be Adjusted",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/handylittleme/811359994/Claire_s_Carolina_Shawl_Crochet_Pattern_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/handylittleme/811360038/Outlander_shawl_crochet_pattern_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/handylittleme/811359924/Crochet_Claire_s_shawl_from_Outlander_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/handylittleme/811359872/Carolina_shawl_crochet_pattern_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/outlander-claires-carolina-shawl",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7543244",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Augustins Accessories No 2",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "5.5 mm şiş",
+   "ipAdi": "Filcolana Tilia",
+   "beden": "Onesize",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin",
+    "Dantelli",
+    "Lastik örgü",
+    "Dokulu",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942727/Billede_20.07.2026__16.51.53_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942731/Billede_11.07.2026__16.05.19__1__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942735/Billede_20.07.2026__16.57.58_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942741/Billede_14.06.2026__19.19.23__2__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942736/Billede_20.07.2026__16.54.48_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942729/Billede_18.07.2026__12.02.44_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942740/Billede_20.07.2026__16.53.56_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942764/IMG_6513_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942732/Billede_20.07.2026__16.51.31_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942774/IMG_6511_medium2.JPG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942728/Billede_20.07.2026__16.55.55_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942742/Billede_11.07.2026__16.09.00_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Augustins/1155942744/Billede_11.07.2026__16.06.17_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/augustins-accessories-no-2",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7429983",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Bridges of Venice",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Expression Fiber Arts Moongleam Fingering",
+   "beden": "32” (81 cm) depth at center, 159” (404 cm) along lower edge,…",
+   "zorluk": 2,
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382598/0-11_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382595/0-20_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382580/0-17_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382599/0-23_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382587/0-22_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382588/0-21_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382593/0-19_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382581/0-18_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382589/0-14_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382596/0-16_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382577/0-15_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382583/0-13_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382578/0-12_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382586/0-10_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382597/0-9_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382579/0-8_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382576/0-6_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382575/0-7_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1064382582/0-5_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/bridges-of-venice",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:1074832",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Diamonds and Triangles Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.0 mm şiş",
+   "ipAdi": "Schibot Garne Soft Socks",
+   "beden": "onesize",
+   "ozellikler": [
+    "Dantelli",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/723836560/Bild9_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/723836602/Bild7_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/723836568/Bild6_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/734419709/WhatsApp_Image_2020-10-09_at_08.33.33_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/knithagoras/723836516/Bild2_medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/diamonds-and-triangles-shawl",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589355",
+  "source": "ravelry",
+  "categories": [
+   "sal",
+   "cocuk"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Ruut Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm şiş",
+   "ipAdi": "Malabrigo Yarn Lace",
+   "beden": "adaptable",
+   "ozellikler": [
+    "Unisex",
+    "Çocuk",
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lellekas1/1193862034/IMG_1518_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lellekas1/1193862032/IMG_1518__1__medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lellekas1/1193862033/IMG_1522_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lellekas1/1193862030/IMG_1524__2__medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Niknic/1175166086/PXL_20261018_144646479_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lellekas1/1193862031/IMG_1528_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lellekas1/1193862331/IMG_1522_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Lellekas1/1193862137/Parandatud_mootudega_kootud_salli_skeem_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Niknic/1185222295/IMG_2218_medium2.JPG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/ruut-shawl",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:1235723",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "A wrap inspired by Claire Fraser, Outlander",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "8.0 mm şiş",
+   "ipAdi": "we are knitters The Petite Wool",
+   "beden": "Unique",
+   "zorluk": 1,
+   "ozellikler": [
+    "Yetişkin"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/weareknitters/850857367/outlander-wrap-third_1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/weareknitters/850857372/outlander-wrap-secondd_1_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/a-wrap-inspired-by-claire-fraser-outlander",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:585979",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Meandering",
+  "labels": {
+   "teknik": "Şiş",
+   "tigSis": "3.25 mm şiş",
+   "ipAdi": "JaggerSpun Zephyr Wool-Silk 2/18 ",
+   "zorluk": 1,
+   "ozellikler": [
+    "Kadın",
+    "Yetişkin",
+    "Dantelli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819083/ravelry_hayley1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819196/ravelry_hayley2_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/mosil1949/718764908/P7243946_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819558/ravelry_ladeva_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819122/ravelry_becky_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819475/ravelry_kathy_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819385/ravelry_eleanor_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819517/ravelry_kim_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/HayleyTS/307819331/ravelry_debbie_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/meandering-4",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:526017",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Outlander Claire's Rent Shall Crocheted",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Orta kalın",
+   "tigSis": "5.0 mm tığ",
+   "ipAdi": "Red Heart Super Saver (Solids)",
+   "zorluk": 1,
+   "ozellikler": [
+    "Dikişli",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ESPCrochets/258329602/P1100478smwmtitle_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ESPCrochets/258329661/P1100475cropwmnotes_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ESPCrochets/258329699/P1100484smwm_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ESPCrochets/258329741/P1100488smwm_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/outlander-claires-rent-shall-crocheted",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589052",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Mitral",
+  "labels": {
+   "teknik": "Tığ",
+   "beden": "Basic version/ Extended version",
+   "ozellikler": [
+    "Unisex",
+    "Genç",
+    "Yetişkin",
+    "Dantelli",
+    "Dokulu",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marcelimania/1193457241/copy_A063067F-56CB-4083-B082-2F076B429CFE_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marcelimania/1193457238/copy_D95CF9E7-F6C0-45B8-8B3C-DCBB4759923E_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marcelimania/1193457232/copy_C9C3E914-35E6-47B3-AA07-AE4A021C521D_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marcelimania/1193457239/copy_74561DB0-B9CA-44C2-B8BE-E83CAB193003_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marcelimania/1193457233/copy_266BD71B-3316-4F2A-BA92-8A8C4097847A_medium2.JPEG"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Marcelimania/1193457227/copy_42EEB4AF-8F99-4FEB-8FC3-D01E247E0098_medium2.JPEG"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mitral",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:916461",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Sorcha Shawl",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.5 mm tığ",
+   "ipAdi": "Adagio Mills Alpaca 4 ply",
+   "beden": "S- 60\" x 27\", L- 80\" x 36\"",
+   "ozellikler": [
+    "Tek parça",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Çizgili"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MummaBear84/613326265/49384910_988029398064296_4674576464333504512_n_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/KnottyKez/616158039/20190116_181138_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/MummaBear84/613326486/50229473_797226467281487_7286860145961730048_n_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/sorcha-shawl",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589104",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "The Reading Room",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.75 mm şiş",
+   "ipAdi": "Stunning String Studio Glitz",
+   "beden": "(4 sizes) 1/2 or 3/4 Circle in Short or Long",
+   "ozellikler": [
+    "Dantelli",
+    "Tek parça",
+    "Dikişsiz",
+    "Yukarıdan aşağı",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WPKnits/1193525200/FINAL_LOGO_Reading_Room_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/the-reading-room",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589175",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Hearthside Shawl",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "İnce",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Any fingering weight or DK from your stash",
+   "beden": "Approximate measurements after blocking. Length 80\" (203 cm)…",
+   "ozellikler": [
+    "Genç",
+    "Yetişkin",
+    "Tek parça",
+    "Dikişsiz",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626555/01-DSC06728_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626568/02-DSC06202_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626556/03-DSC07375_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626560/04-DSC06770_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626558/05-DSC04491_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626581/06-DSC07264_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626561/07-DSC06192_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626583/08-DSC07354_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626567/09-DSC04472_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626559/10-DSC06577_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626574/11-DSC07414_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/WoolandPine/1192626566/12-DSC06527_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/hearthside-shawl",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589232",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Simple Sojourns",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "İnce",
+   "tigSis": "3.5 mm tığ",
+   "ipAdi": "Expression Fiber Arts Moongleam Fingering",
+   "beden": "60” L x 50” H (152.5 cm x 127 cm), blocked",
+   "ozellikler": [
+    "Düz örülür",
+    "Yuvarlak örülür",
+    "Dikişli"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097961/Simple-Sojourns-Crochet-Blanket9782__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097974/Simple-Sojourns-Crochet-Blanket9769__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097990/Simple-Sojourns-Crochet-Blanket9779__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097969/Simple-Sojourns-Crochet-Blanket9772__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097978/Simple-Sojourns-Crochet-Blanket9780__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097958/Simple-Sojourns-Crochet-Blanket9783__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097959/Simple-Sojourns-Crochet-Blanket9792__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097986/Simple-Sojourns-Crochet-Blanket9767__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097970/Simple-Sojourns-Crochet-Blanket9795__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097965/Simple-Sojourns-Crochet-Blanket9787__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097985/Simple-Sojourns-Crochet-Blanket9777__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097966/Simple-Sojourns-Crochet-Blanket9754__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097964/Simple-Sojourns-Crochet-Blanket9786__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191098013/Simple-Sojourns-Crochet-Blanket9759__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097976/Simple-Sojourns-Crochet-Blanket9785__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097994/Simple-Sojourns-Crochet-Blanket9774__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097963/Simple-Sojourns-Crochet-Blanket9755__medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/ExpressionFiber/1191097980/Simple-Sojourns-Crochet-Blanket9757__medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/simple-sojourns",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589210",
+  "source": "ravelry",
+  "categories": [
+   "sal"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Confluence",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Orta ince",
+   "tigSis": "4.5 mm şiş",
+   "ipAdi": "Yarnsmiths (UK) Pebble Haze Prints DK",
+   "beden": "One size",
+   "ozellikler": [
+    "Unisex",
+    "Yetişkin",
+    "Dokulu",
+    "Dikişli",
+    "Yukarıdan aşağı",
+    "Düz örülür",
+    "Erkek",
+    "Kadın"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BrianSmithDesigns/1193697412/ONE_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BrianSmithDesigns/1193697387/TWO_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BrianSmithDesigns/1193697364/THREE_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/BrianSmithDesigns/1193697318/Schematic_master_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/confluence-6",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
   "id": "ravelry:7552159",
   "source": "ravelry",
   "categories": [

@@ -1,5 +1,102 @@
 [
  {
+  "id": "ravelry:7544233",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Women's Slip-On Slippers Extra Thick Sole",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "8.0 mm tığ",
+   "ipAdi": "Bernat Blanket",
+   "beden": "women's shoe size 6-11",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jackiepatterson/1156698652/double_sole_slippers2_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/jackiepatterson/1156698651/double_sole_slippers_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/womens-slip-on-slippers-extra-thick-sole",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:1180381",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Gnome Slippers Knit",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Kalın",
+   "tigSis": "6.0 mm şiş",
+   "ipAdi": "Plymouth Yarn Encore Worsted Solids & Heathers",
+   "beden": "Average women's shoe 6-8",
+   "zorluk": 1,
+   "ozellikler": [
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/amberirk/811197201/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/amberirk/811197104/upload_medium2"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/amberirk/811196826/upload_medium2"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/gnome-slippers-knit",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7588149",
+  "source": "ravelry",
+  "categories": [
+   "patik"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Felted Slippers",
+  "labels": {
+   "teknik": "Tığ",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "5.5 mm tığ",
+   "ipAdi": "Garnstudio DROPS Snow",
+   "beden": "Women’s size 7.5-8 after felting",
+   "ozellikler": [
+    "Yetişkin",
+    "Keçeleştirilmiş",
+    "Yuvarlak örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Stitchedbymarissa/1192484926/slippers-1_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Stitchedbymarissa/1192484927/slippers-2_medium2.jpg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/felted-slippers-23",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
   "id": "ravelry:7588068",
   "source": "ravelry",
   "categories": [

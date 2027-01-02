@@ -1,5 +1,89 @@
 [
  {
+  "id": "ravelry:7588576",
+  "source": "ravelry",
+  "categories": [
+   "paspas"
+  ],
+  "tunisian": false,
+  "craft": "tig",
+  "title": "Mandala Solstício",
+  "labels": {
+   "teknik": "Tığ",
+   "tigSis": "4.0 mm tığ",
+   "ozellikler": []
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JacqueCaetano/1192958032/solsticio_medium2.jpg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JacqueCaetano/1192958183/WhatsApp_Image_2026-12-29_at_21.49.34_medium2.jpeg"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/JacqueCaetano/1192958184/WhatsApp_Image_2026-12-29_at_21.49.34__1__medium2.jpeg"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/mandala-solsticio",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
+  "id": "ravelry:7589256",
+  "source": "ravelry",
+  "categories": [
+   "paspas"
+  ],
+  "tunisian": false,
+  "craft": "sis",
+  "title": "Fjord Mat",
+  "labels": {
+   "teknik": "Şiş",
+   "ipKalinligi": "Çok kalın",
+   "tigSis": "9.0 mm şiş",
+   "ipAdi": "Garnstudio DROPS Snow",
+   "beden": "One size",
+   "ozellikler": [
+    "Çizgili",
+    "Keçeleştirilmiş",
+    "Tek parça",
+    "Düz örülür"
+   ]
+  },
+  "colors": [],
+  "photos": [
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193754795/1_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751184/3_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751190/2_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751181/5_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751196/4_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751178/6_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751177/7_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751179/8_medium2.png"
+   },
+   {
+    "url": "https://images4-a.ravelrycache.com/uploads/Maudderw/1193751191/9_medium2.png"
+   }
+  ],
+  "sourceUrl": "https://www.ravelry.com/patterns/library/fjord-mat",
+  "addedAt": "2027-01-02T03:55:13.812Z"
+ },
+ {
   "id": "ravelry:7587224",
   "source": "ravelry",
   "categories": [
